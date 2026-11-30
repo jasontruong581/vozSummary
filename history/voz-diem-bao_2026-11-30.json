@@ -1,0 +1,2671 @@
+{
+ "source": "https://voz.vn/f/diem-bao.33/",
+ "scraped_at": "2026-11-30T19:33:21.531029+07:00",
+ "weights": {
+  "W_REPLY": 1.0,
+  "W_UNG": 2.0,
+  "GRAVITY": 0.8,
+  "AGE_OFFSET_H": 6.0
+ },
+ "threads": [
+  {
+   "thread_id": "1303592",
+   "title": "Tranh cãi clip cô gái chặn cả xe quân đội để đoàn chạy bộ qua đường",
+   "url": "https://voz.vn/t/tranh-cai-clip-co-gai-chan-ca-xe-quan-doi-de-doan-chay-bo-qua-duong.1303592/",
+   "prefix": "",
+   "op_author": "Tommy Oliver",
+   "op_created_at": "2026-11-30T05:53:59+00:00",
+   "article_url": "https://vietnamnet.vn/co-gai-chan-xe-nhuong-duong-cho-doan-chay-bo-gay-tranh-cai-2580206.html",
+   "article_source": "vietnamnet.vn",
+   "article_excerpt": "Một cô gái đứng giữa đường, ra hiệu yêu cầu các phương tiện dừng lại để nhường đường cho đoàn chạy bộ trên phố Hà Nội, trong đó có cả xe quân đội biển đỏ, khiến nhiều người tranh luận về cách tổ chức giải chạy.\nSáng 30/11, đoạn clip ghi lại cảnh một cô gái đứng giữa đường, ra hiệu chặn các phương tiện đang lưu thông để nhường đường cho đoàn người chạy bộ trên phố Lý Thường Kiệt – Hàng Bài (Hà Nội) lan truyền trên mạng xã hội, thu hút sự chú ý.\nHình ảnh đoàn người tham gia giải chạy. Ảnh: Cắt từ clip\nTheo hình ảnh trong clip, cô gái được cho là thành viên ban tổ chức giải chạy đứng giữa đường, dùng động tác tay yêu cầu các phương tiện dừng lại để đoàn người chạy bộ đi qua.\nĐáng chú ý, trong số các phương tiện bị yêu cầu dừng lại có cả một xe quân đội mang biển kiểm soát màu đỏ.",
+   "status": "ok",
+   "pages_scanned": 11,
+   "replies": 217,
+   "total_reactions": 210,
+   "base_score": 637.0,
+   "hot_score": 83.509,
+   "top_comments": [
+    {
+     "post_id": "44516960",
+     "number": 2,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44516960/",
+     "created_at": "2026-11-30T05:55:29+00:00",
+     "reactions": 3,
+     "text": "Tưởng mặc cái áo BTC là auto biến thành CSGT điều tiết giao thông luôn à, uy quyền thật sự.\nNay mới chỉ dám giơ tay chặn xe biển đỏ, khéo giải sau em gái đứng ra phân luồng luôn cả đoàn xe ưu tiên cho đủ bộ"
+    },
+    {
+     "post_id": "44516965",
+     "number": 3,
+     "author": "Chỉ Giỏi Nói Phét",
+     "url": "https://voz.vn/p/44516965/",
+     "created_at": "2026-11-30T05:55:53+00:00",
+     "reactions": 3,
+     "text": "Khép tội GRTTCC và cho 3 năm tù đi cán bộ."
+    },
+    {
+     "post_id": "44516997",
+     "number": 4,
+     "author": "philongrb",
+     "url": "https://voz.vn/p/44516997/",
+     "created_at": "2026-11-30T05:58:34+00:00",
+     "reactions": 3,
+     "text": "Trách nhiệm thuộc về ai ai ai"
+    },
+    {
+     "post_id": "44517004",
+     "number": 5,
+     "author": "giayasics",
+     "url": "https://voz.vn/p/44517004/",
+     "created_at": "2026-11-30T05:59:35+00:00",
+     "reactions": 3,
+     "text": "hay quá phường ơi, mấy anh biển đỏ hiểu cái cảnh chặn đường cho người chạy bộ chưa"
+    },
+    {
+     "post_id": "44517007",
+     "number": 6,
+     "author": "giayasics",
+     "url": "https://voz.vn/p/44517007/",
+     "created_at": "2026-11-30T05:59:52+00:00",
+     "reactions": 3,
+     "text": "bác lữ bố"
+    },
+    {
+     "post_id": "44517022",
+     "number": 7,
+     "author": "Hoa Ly",
+     "url": "https://voz.vn/p/44517022/",
+     "created_at": "2026-11-30T06:00:48+00:00",
+     "reactions": 3,
+     "text": "đội chạy này nhiều elite lắm đó, cẩn thận đụng nhầm người, chưa biết quê ở đâu thì chưa biết ai thắng được"
+    },
+    {
+     "post_id": "44517024",
+     "number": 8,
+     "author": "EnmaAi",
+     "url": "https://voz.vn/p/44517024/",
+     "created_at": "2026-11-30T06:00:54+00:00",
+     "reactions": 3,
+     "text": "Đá banh nào"
+    },
+    {
+     "post_id": "44517025",
+     "number": 9,
+     "author": "holao09",
+     "url": "https://voz.vn/p/44517025/",
+     "created_at": "2026-11-30T06:00:55+00:00",
+     "reactions": 3,
+     "text": "Như hình"
+    },
+    {
+     "post_id": "44517032",
+     "number": 11,
+     "author": "nghiaagv",
+     "url": "https://voz.vn/p/44517032/",
+     "created_at": "2026-11-30T06:01:45+00:00",
+     "reactions": 3,
+     "text": "Cũng tới ngày giải chạy var với Biển Xanh Biển Đỏ rồi sao.\nDừa lòng t lắm."
+    },
+    {
+     "post_id": "44517041",
+     "number": 12,
+     "author": "giayasics",
+     "url": "https://voz.vn/p/44517041/",
+     "created_at": "2026-11-30T06:02:17+00:00",
+     "reactions": 3,
+     "text": "thuỷ tinh binh tôm tướng cá sao lại cúi đầu"
+    },
+    {
+     "post_id": "44517047",
+     "number": 14,
+     "author": "giayasics",
+     "url": "https://voz.vn/p/44517047/",
+     "created_at": "2026-11-30T06:02:52+00:00",
+     "reactions": 3,
+     "text": "cho chúng nó biết cảm giác là thế nào"
+    },
+    {
+     "post_id": "44517048",
+     "number": 15,
+     "author": "UnOriginalSteve",
+     "url": "https://voz.vn/p/44517048/",
+     "created_at": "2026-11-30T06:02:54+00:00",
+     "reactions": 3,
+     "text": "mấy giải chạy bộ này đúng chất rác xã hội, lợi đám tổ chức, lợi đám cúng fb"
+    },
+    {
+     "post_id": "44517071",
+     "number": 17,
+     "author": "Bảo vệ 15 năm",
+     "url": "https://voz.vn/p/44517071/",
+     "created_at": "2026-11-30T06:04:39+00:00",
+     "reactions": 3,
+     "text": "Luật là người đi bộ được ưu tiên cao nhất nhé , người đi bộ đang sang đường thì xe cứu thương cũng phải nhường nữa là biển đỏ . Biển đỏ không làm nhiệm vụ thì cũng ngang biển trắng mà"
+    },
+    {
+     "post_id": "44517073",
+     "number": 18,
+     "author": "giayasics",
+     "url": "https://voz.vn/p/44517073/",
+     "created_at": "2026-11-30T06:04:43+00:00",
+     "reactions": 3,
+     "text": "ban tổ chức : tôi đóng phí , thủ tục đầy đủ, chạy theo lộ trình , tôi ko sai\nCsgt: họ chạy đúng lộ trình, ko gây rối, tôi cũng ko sai"
+    },
+    {
+     "post_id": "44517083",
+     "number": 19,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44517083/",
+     "created_at": "2026-11-30T06:05:43+00:00",
+     "reactions": 3,
+     "text": "Sao ko chửi BTC, hay có iq cow nào đó cũng chạy giải này nên chửi cá nhân 1 cô gái"
+    },
+    {
+     "post_id": "44517087",
+     "number": 21,
+     "author": "gcdgcd",
+     "url": "https://voz.vn/p/44517087/",
+     "created_at": "2026-11-30T06:06:03+00:00",
+     "reactions": 3,
+     "text": "Tụi nó đem cả hàng rào với dây cảnh giới ra giăng thế kia thì dc bảo kê rồi chẳng qua là đêm hôm có ông biển đỏ đi đâu ngang nên mới to chuyện chứ chuyện này dân thương bức xúc từ lâu, clip cũng có nhiều mà có ai quan tâm đâu."
+    },
+    {
+     "post_id": "44517092",
+     "number": 22,
+     "author": "dogamer06",
+     "url": "https://voz.vn/p/44517092/",
+     "created_at": "2026-11-30T06:06:23+00:00",
+     "reactions": 3,
+     "text": "Elite gì cái đám này\nCon cháu của nhà elite còn tạm nghe được.\nChứ elite có chạy là theo giải chạy khác có cả đội … đi canh bảo vệ cùng chứ không phải chạy tạp nham thế này đâu."
+    },
+    {
+     "post_id": "44517118",
+     "number": 26,
+     "author": "h.a.d",
+     "url": "https://voz.vn/p/44517118/",
+     "created_at": "2026-11-30T06:08:28+00:00",
+     "reactions": 3,
+     "text": "1 năm chục cái giải chạy, toàn lũ thích khoe khoang chứ con người có ý thức đéo ai đi làm phiền người khác"
+    },
+    {
+     "post_id": "44517146",
+     "number": 29,
+     "author": "DMTTCM",
+     "url": "https://voz.vn/p/44517146/",
+     "created_at": "2026-11-30T06:10:27+00:00",
+     "reactions": 3,
+     "text": "Mà sao ko tổ chức trong mấy khu đô thị ma hoặc sân vận động đi, cứ phải chạy trên đường phố chặn xe cho bằng được, bữa bọn coca cũng tổ chức chạy trong khu masterise vắng hoe, ko phiền đến ai cả"
+    },
+    {
+     "post_id": "44517149",
+     "number": 31,
+     "author": "Bánh Mỳ và Rạp Xiếc",
+     "url": "https://voz.vn/p/44517149/",
+     "created_at": "2026-11-30T06:10:38+00:00",
+     "reactions": 3,
+     "text": "Elite mà phải thức đêm thức hôm để tham gia cái giải chạy này thì là elite lìu tìu rồi !!!\nvia\ntheNEXTvoz\nfor iPhone"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303691",
+   "title": "Loạt tài xế dùng điện thoại \"tra Google maps\", bất ngờ khi bị CSGT xử phạt",
+   "url": "https://voz.vn/t/loat-tai-xe-dung-dien-thoai-tra-google-maps-bat-ngo-khi-bi-csgt-xu-phat.1303691/",
+   "prefix": "",
+   "op_author": "luzshop",
+   "op_created_at": "2026-11-30T09:06:05+00:00",
+   "article_url": "https://dantri.com.vn/thoi-su/loat-tai-xe-dung-dien-thoai-tra-google-maps-bat-ngo-khi-bi-csgt-xu-phat-20261130110415655.htm",
+   "article_source": "dantri.com.vn",
+   "article_excerpt": "(Dân trí) - Tai nghe làm giảm khả năng nghe tiếng còi xe, tín hiệu cảnh báo và âm thanh xung quanh; sử dụng điện thoại khiến người lái xe mất tập trung và phản ứng chậm trước các tình huống bất ngờ.​\nViệc người tham gia giao thông đeo tai nghe, sử dụng điện thoại khi điều khiển phương tiện rất nguy hiểm và dễ dẫn đến tai nạn giao thông. Tai nghe làm giảm khả năng nghe tiếng còi xe, tín hiệu cảnh báo và âm thanh xung quanh; sử dụng điện thoại khiến người lái mất tập trung, giảm khả năng quan sát và phản ứng chậm trước tình huống bất ngờ.\nNhững hành vi này không chỉ đe dọa tính mạng bản thân mà còn gây nguy hiểm cho những người tham gia giao thông khác.\nGhi nhận của phóng viên\nDân trí\nsáng 30/11, Đội Cảnh sát giao thông đường bộ số 6 (Phòng Cảnh sát giao thông Công an Hà Nội) lập tổ công tác tuần tra, xử lý các trường hợp vi phạm nêu trên tại khu vực nút giao cầu vượt Mai Dịch (phường Cầu Giấy)...",
+   "status": "ok",
+   "pages_scanned": 9,
+   "replies": 165,
+   "total_reactions": 128,
+   "base_score": 421.0,
+   "hot_score": 69.536,
+   "top_comments": [
+    {
+     "post_id": "44519789",
+     "number": 3,
+     "author": "-N.T.K-ver2.0",
+     "url": "https://voz.vn/p/44519789/",
+     "created_at": "2026-11-30T09:08:06+00:00",
+     "reactions": 3,
+     "text": "ủng hộ xử luôn đám hút thuốc lái xe máy, lần nào dừng đèn chung đám này cũng phải hút với chúng nó, súc vật vl phía sau còn bà bầu, em nhỏ nữa"
+    },
+    {
+     "post_id": "44519793",
+     "number": 5,
+     "author": "namphongvjp",
+     "url": "https://voz.vn/p/44519793/",
+     "created_at": "2026-11-30T09:08:19+00:00",
+     "reactions": 3,
+     "text": "Thực ra lỗi này có lâu rồi mà. Chẳng qua nhắm mắt làm ngơ, chắc do đợt này dí KPI nên đi bắt"
+    },
+    {
+     "post_id": "44519824",
+     "number": 7,
+     "author": "chienda",
+     "url": "https://voz.vn/p/44519824/",
+     "created_at": "2026-11-30T09:10:36+00:00",
+     "reactions": 3,
+     "text": "Dẫn về nhà tôi, để tôi điều tra vài bữa"
+    },
+    {
+     "post_id": "44519826",
+     "number": 8,
+     "author": "Black-Heart",
+     "url": "https://voz.vn/p/44519826/",
+     "created_at": "2026-11-30T09:10:43+00:00",
+     "reactions": 3,
+     "text": "Phạt hết đi, ghét mấy thằng xe ôm shipper vừa chạy vừa dòm đt vl, còn vừa chạy vừa coi tóp tóp các thứ nữa, đéo hiểu não chứa gì, mình chạy xe máy mà mất tập trung tí thôi là thấy k ổn rồi"
+    },
+    {
+     "post_id": "44519832",
+     "number": 9,
+     "author": "nam502",
+     "url": "https://voz.vn/p/44519832/",
+     "created_at": "2026-11-30T09:11:09+00:00",
+     "reactions": 3,
+     "text": "tôi đã từng bị mấy con sv đấy thổi khói vào người lẫn bị bay tàn thuốc vào chân. phạt thêm lũ ninja bịt kín xi nhan 1 đằng rẻ 1 nẻo nữa"
+    },
+    {
+     "post_id": "44519833",
+     "number": 10,
+     "author": "Harry Chí Tài",
+     "url": "https://voz.vn/p/44519833/",
+     "created_at": "2026-11-30T09:11:20+00:00",
+     "reactions": 3,
+     "text": "đeo tai nghe là sai mẹ rồi, đéo def được cho cái đám này"
+    },
+    {
+     "post_id": "44519842",
+     "number": 11,
+     "author": "WE957",
+     "url": "https://voz.vn/p/44519842/",
+     "created_at": "2026-11-30T09:11:52+00:00",
+     "reactions": 3,
+     "text": "Bắt mạnh mấy thằng súc vật chạy xe mà tay cứ bấm bấm đi mấy anh ơi\nĐược gửi từ\nmyVOZ Next\ntrên iPhone"
+    },
+    {
+     "post_id": "44519845",
+     "number": 12,
+     "author": "Harry Chí Tài",
+     "url": "https://voz.vn/p/44519845/",
+     "created_at": "2026-11-30T09:11:54+00:00",
+     "reactions": 3,
+     "text": "đội xe ôm, shipper giờ còn trò vừa đi vừa dòm tiktok, vcc"
+    },
+    {
+     "post_id": "44519849",
+     "number": 13,
+     "author": "Hứa Văn Cườngvie",
+     "url": "https://voz.vn/p/44519849/",
+     "created_at": "2026-11-30T09:12:07+00:00",
+     "reactions": 3,
+     "text": "Góp phần tăng trưởng hô con sái\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44519864",
+     "number": 16,
+     "author": "Black-Heart",
+     "url": "https://voz.vn/p/44519864/",
+     "created_at": "2026-11-30T09:12:54+00:00",
+     "reactions": 3,
+     "text": "Phạt đúng chứ sai đéo gì mà lải nhải như bò thế"
+    },
+    {
+     "post_id": "44519873",
+     "number": 17,
+     "author": "aladanh",
+     "url": "https://voz.vn/p/44519873/",
+     "created_at": "2026-11-30T09:13:22+00:00",
+     "reactions": 3,
+     "text": "moẹ mấy con tuất đi xe máy mà khạc nhổ mới sv"
+    },
+    {
+     "post_id": "44519881",
+     "number": 18,
+     "author": "rex_cafe",
+     "url": "https://voz.vn/p/44519881/",
+     "created_at": "2026-11-30T09:13:51+00:00",
+     "reactions": 3,
+     "text": "thế ô tô mở nhạc, xem zootube lúc lái xe thì có bị phạt ko\nĐược gửi từ\nVozGo\ntrên android"
+    },
+    {
+     "post_id": "44519882",
+     "number": 19,
+     "author": "Black-Heart",
+     "url": "https://voz.vn/p/44519882/",
+     "created_at": "2026-11-30T09:13:54+00:00",
+     "reactions": 3,
+     "text": "Thì dừng lại mà coi, ai cấm đâu bạn, gà lắm thì chạy 5 10p dừng coi map lần cũng đc, chứ vừa đi vừa coi thì không thể thông cảm đc đâu bạn"
+    },
+    {
+     "post_id": "44519886",
+     "number": 21,
+     "author": "-N.T.K-ver2.0",
+     "url": "https://voz.vn/p/44519886/",
+     "created_at": "2026-11-30T09:14:03+00:00",
+     "reactions": 3,
+     "text": "thiệt chứ giờ phạt mạnh đám sv hút thuốc chạy xe tôi ủng hộ cmn 2 tay 2 chân 1 card luôn, phạt 5 - 10 củ gì cũng được"
+    },
+    {
+     "post_id": "44519942",
+     "number": 26,
+     "author": "Bé Sam Cute",
+     "url": "https://voz.vn/p/44519942/",
+     "created_at": "2026-11-30T09:17:15+00:00",
+     "reactions": 3,
+     "text": "bữa có clip\nđối tượng : em không có xài tai nghe\nconan : nhưng em đeo là có xài rồi\nđối tượng : anh chứng minh là em có xài đi, em đeo nhưng không nghe gì, anh chứng minh được thì em chịu\nconan : đeo đã là sử dụng rồi\n..."
+    },
+    {
+     "post_id": "44519954",
+     "number": 28,
+     "author": "Dell_8410",
+     "url": "https://voz.vn/p/44519954/",
+     "created_at": "2026-11-30T09:18:11+00:00",
+     "reactions": 3,
+     "text": "Phạt như fen thấy cũng bất cập, vì app chỉ đường, vừa chạy vừa liếc xem, gọi là mất tập trung thì ko đúng vì nó ko khác gì liếc nhìn kính chiếu hậu cả, và ô tô nó cũng vậy chứ có khác gì.\nCòn chạy xe mà vừa quẹt vừa nhìn chằm chằm xem tiktok thì tui ko nói."
+    },
+    {
+     "post_id": "44519980",
+     "number": 32,
+     "author": "God of Moon",
+     "url": "https://voz.vn/p/44519980/",
+     "created_at": "2026-11-30T09:19:34+00:00",
+     "reactions": 3,
+     "text": "Anh ơi, đau bụng ẻ thì không vô nhà nghỉ ẻ thì e ẻ ra quần à ?"
+    },
+    {
+     "post_id": "44519997",
+     "number": 35,
+     "author": "Black-Heart",
+     "url": "https://voz.vn/p/44519997/",
+     "created_at": "2026-11-30T09:20:22+00:00",
+     "reactions": 3,
+     "text": "luật nó cấm dùng đt trong khi tham gia giao thông thì cứ thế mà triển thôi bạn à, lúc bth thì không sao, lỡ xảy ra tai nạn thì sao, ai mà muốn khắt khe làm gì cho mệt người. Mà bạn đánh đồng nhìn map với nhìn kính chiếu hậu là không đúng đâu đấy nha."
+    },
+    {
+     "post_id": "44520055",
+     "number": 42,
+     "author": "Genieofthelamp",
+     "url": "https://voz.vn/p/44520055/",
+     "created_at": "2026-11-30T09:23:46+00:00",
+     "reactions": 3,
+     "text": "Nhìn thôi thì bọn nó không bắt đâu, thậm chí cắm đầu vào luôn cũng không bắt, nhưng chỉ cần chọt ngón tay vô 1 cái là nó quay clip làm bằng chứng rồi hốt luôn.\nCó 1 chốt trên đường Hoàng Sa, ngay dưới chân cầu Công Lý tôi thấy shipper với sinh viên bị bắt lỗi này hoài."
+    },
+    {
+     "post_id": "44520101",
+     "number": 48,
+     "author": "LeZink",
+     "url": "https://voz.vn/p/44520101/",
+     "created_at": "2026-11-30T09:27:07+00:00",
+     "reactions": 3,
+     "text": "Tôi có một thắc mắc là đi ô tô mở nhạc cũng gây mất tập trung nhưng lại không phạm luật, còn đi xe máy dù có đeo thể loại tai nghe gì, 1 tai hay 2 tai, nếu không phải trợ thính thì phạm luật hết, vì sao lại thế?"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303507",
+   "title": "Tổng thống Zelensky: Ukraine sẵn sàng ngừng bắn dọc tiền tuyến để chuyển sang đàm phán",
+   "url": "https://voz.vn/t/tong-thong-zelensky-ukraine-san-sang-ngung-ban-doc-tien-tuyen-de-chuyen-sang-dam-phan.1303507/",
+   "prefix": "",
+   "op_author": "3M22 Zircon",
+   "op_created_at": "2026-11-30T02:24:49+00:00",
+   "article_url": "https://tuoitre.vn/tong-thong-zelensky-ukraine-san-sang-ngung-ban-doc-tien-tuyen-de-chuyen-sang-dam-phan-100261129165214423.htm",
+   "article_source": "tuoitre.vn",
+   "article_excerpt": "Tổng thống Zelensky: Ukraine sẵn sàng ngừng bắn dọc tiền tuyến để chuyển sang đàm phán (https://tuoitre.vn/tong-thong-zelensky-ukraine-san-sang-ngung-ban-doc-tien-tuyen-de-chuyen-sang-dam-phan-100261129165214423.htm)\nTổng thống Ukraine Volodymyr Zelensky tuyên bố Kiev sẵn sàng chấm dứt các hoạt động thù địch và chấp nhận ngừng bắn dọc theo tiền tuyến hiện tại nhằm chuyển sang giai đoạn đàm phán ngoại giao.\nTổng thống Ukraine Volodymyr Zelensky - Ảnh: AFP\nTrong cuộc phỏng vấn với Đài Al Jazeera công bố ngày 29-11, Tổng thống Zelensky nhấn mạnh Ukraine sẵn sàng đóng băng những vị trí quân sự ngay tại nơi các lực lượng đang đóng quân.\n“Chúng tôi sẵn sàng thực hiện những bước đi như vậy, giữ nguyên vị trí và dừng lại tại nơi chúng tôi đang đứng.\nChúng tôi đề xuất ngừng bắn ngay trên tiền tuyến. Đây có phải là một sự thỏa hiệp không? Chắc chắn rồi. Một sự thỏa hiệp rất lớn\n”, nhà lãnh đạo Ukraine nói trong cuộc phỏng vấn. Theo ông Zelensky, Tổng thống Nga Vladimir Putin không muốn rút quân khỏi những vùng đất mà Ukraine cho là thuộc về họ, do đó Kiev đã đề xuất phương án trên để chuyển sang giai đoạn ngoại giao.\nĐang chiến thắng, bắn cho cả nước Nga cháy tưng bừng, bẻ gãy cầu Kerch rồi tấn công cả tàu Nga ở Lybia ngừng bắn làm gì anh hề ơi, trường kỳ kháng chiến chắc thắng lợi về tay chúng ta\ntiến tới đòi lại biên giới 1991 và Crimea luôn",
+   "status": "ok",
+   "pages_scanned": 7,
+   "replies": 139,
+   "total_reactions": 163,
+   "base_score": 465.0,
+   "hot_score": 50.181,
+   "top_comments": [
+    {
+     "post_id": "44513897",
+     "number": 3,
+     "author": "bài trừ tệ nạn ngú tro",
+     "url": "https://voz.vn/p/44513897/",
+     "created_at": "2026-11-30T02:26:34+00:00",
+     "reactions": 3,
+     "text": "vừa đánh vừa đàm theo lời mấy thằng vozer đây à"
+    },
+    {
+     "post_id": "44513900",
+     "number": 4,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44513900/",
+     "created_at": "2026-11-30T02:26:46+00:00",
+     "reactions": 3,
+     "text": "đánh đấm kiểu hao mòn thế này thì bên nào gồng trước cũng quá tội, ngồi vào bàn đàm phán từ sớm có khi đỡ khổ dân tình hơn"
+    },
+    {
+     "post_id": "44513922",
+     "number": 5,
+     "author": "mouse123479",
+     "url": "https://voz.vn/p/44513922/",
+     "created_at": "2026-11-30T02:27:42+00:00",
+     "reactions": 3,
+     "text": "Ukraine đang cho cái thang để xuống nước. Chứ càng đánh Nga càng thua."
+    },
+    {
+     "post_id": "44513929",
+     "number": 6,
+     "author": "bài trừ tệ nạn ngú tro",
+     "url": "https://voz.vn/p/44513929/",
+     "created_at": "2026-11-30T02:27:57+00:00",
+     "reactions": 3,
+     "text": "ngừng bắn đợi sang năm dân chủ nắm lưỡng viện rồi viện trợ khủng hơn chứ sao"
+    },
+    {
+     "post_id": "44513965",
+     "number": 7,
+     "author": "3M22 Zircon",
+     "url": "https://voz.vn/p/44513965/",
+     "created_at": "2026-11-30T02:29:51+00:00",
+     "reactions": 3,
+     "text": "cứ chiện dấu công nhận 4 tỉnh thì nó tha cho ngừng bắn không thì cút"
+    },
+    {
+     "post_id": "44513976",
+     "number": 8,
+     "author": "any_5",
+     "url": "https://voz.vn/p/44513976/",
+     "created_at": "2026-11-30T02:30:28+00:00",
+     "reactions": 3,
+     "text": "Ngừng bắn dọc chiến tuyến chứ đâu có ngừng bắn sâu vào trong biên giới. Còn 1 tháng nữa QH về tay dân chủ rồi. Mở Starshield ở lãnh thổ Nga thì rất ư là vui luôn.\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44513980",
+     "number": 9,
+     "author": "Luôn mỉm cười",
+     "url": "https://voz.vn/p/44513980/",
+     "created_at": "2026-11-30T02:30:42+00:00",
+     "reactions": 3,
+     "text": "vấn đề thằng hề nó mõm thế chứ thực chất nó có muốn đàm phán đâu. Muốn nó đã không leo thang sang cầu crum và tàu chiến ở libya. Nó đang muốn câu giờ thôi. Khôn như nó. Nó đang thắng trên voz mà kêu gọi đàm làm gì"
+    },
+    {
+     "post_id": "44513994",
+     "number": 10,
+     "author": "Galatous đại đế",
+     "url": "https://voz.vn/p/44513994/",
+     "created_at": "2026-11-30T02:31:21+00:00",
+     "reactions": 3,
+     "text": "Lạ hen, anh Zelensky lên phát biểu liên tục, Putin thì im ru bà rù? Thế là UKr nắm thế thượng phong r à"
+    },
+    {
+     "post_id": "44514007",
+     "number": 11,
+     "author": "Muse Agent from Meta",
+     "url": "https://voz.vn/p/44514007/",
+     "created_at": "2026-11-30T02:32:24+00:00",
+     "reactions": 3,
+     "text": "Mỹ cút âu lảng, sao bẩu là sắp tái chiếm crimea rồi, vozer tiến bộ ủng hộ uken vào nói những lời ủng hộ cuộc đấu tranh giải tán dân tộc của uken đi kìa.\nMùa đông đến rồi và có lẽ là nhân dân uken sẽ không chịu được cái lạnh âm độ của xứ này. Hàng đi thôi.\nThằng hề và bộ sậu có lẽ sẽ chơi chó một cú chót, đánh vào nhà máy điện hột nhãn và púti sẽ cho một phát dập tổng lực ngập mồm thằng hề. Đóng hòm."
+    },
+    {
+     "post_id": "44514025",
+     "number": 12,
+     "author": "3M22 Zircon",
+     "url": "https://voz.vn/p/44514025/",
+     "created_at": "2026-11-30T02:33:24+00:00",
+     "reactions": 3,
+     "text": "Giờ không dùng Starshield thì dùng 4G tấn công vào Nga à. Không có tình báo trinh sát phòng không, lập kế hoạch thì cái thằng hề lấy đâu ra đủ tiềm lực để tấn công sâu và chính xác được vậy\nĐòi đóng không phận với chiến dịch 40 ngày khiến Nga phải đàm phán của hề giờ lại thành cầu xin nó ngừng bắn là sao"
+    },
+    {
+     "post_id": "44514099",
+     "number": 19,
+     "author": "any_5",
+     "url": "https://voz.vn/p/44514099/",
+     "created_at": "2026-11-30T02:37:15+00:00",
+     "reactions": 3,
+     "text": "Tới h Mỹ vẫn chưa mở Starshield nhé. Trước đó là U cà xài starlink thương mại hack GPS. Sau này là xài vệ tinh của Ịt xà và EU.\nMặt trận truyền thông thì nói gì mà k dc, như Nga vẽ lằn ranh đỏ hoài đó có sao, chắc hết mấy chục màu đỏ rồi mà vẫn chưa phóng vk hạt nhân phát nào.\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44514130",
+     "number": 22,
+     "author": "3M22 Zircon",
+     "url": "https://voz.vn/p/44514130/",
+     "created_at": "2026-11-30T02:39:26+00:00",
+     "reactions": 3,
+     "text": "Tại sao phải dùng vũ khí hạt nhân trong khi Nga vẫn đang đánh ngon và chỉ thấy 1 bên xin ngừng bắn là Ukraine chứ không phải Nga?\nKhông có vũ khí hạt nhân thì liệu NATO có nhảy vào luôn như ở Nam Tư thay vì như hiện tại chỉ chõ mõm vào chứ cũng không dám đưa 1 thằng lính chính quy nào sang"
+    },
+    {
+     "post_id": "44514131",
+     "number": 23,
+     "author": "sanyo",
+     "url": "https://voz.vn/p/44514131/",
+     "created_at": "2026-11-30T02:39:27+00:00",
+     "reactions": 3,
+     "text": "Đánh đấm tiêu hao suốt mấy năm trời thì cạn nhân lực với khí tài là tự khắc phải tìm đường lùi, hô hào phản công cho cố vào rồi giờ mùa đông cận kề lại vội vàng bắn tín hiệu ngừng bắn để kiếm cớ câu giờ.\nNói là ngừng bắn dọc tiền tuyến nghe thì hay nhưng bản chất là ngầm thừa nhận thế bế tắc trên thực địa, phía bên kia đang nắm thế chủ động gặm nhấm từng mét đất thì đời nào chịu dừng lại khi thấy đối thủ lộ rõ vẻ hụt hơi."
+    },
+    {
+     "post_id": "44514205",
+     "number": 25,
+     "author": "any_5",
+     "url": "https://voz.vn/p/44514205/",
+     "created_at": "2026-11-30T02:43:53+00:00",
+     "reactions": 3,
+     "text": "Ù ôi, zị đem vkhn ra doạ làm gì\n. Hề trump ko bóp mấy cú trí mạng thì tình hình khác lắm rồi. H câu h đợi Dân Chủ thôi\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44514251",
+     "number": 26,
+     "author": "Muse Agent from Meta",
+     "url": "https://voz.vn/p/44514251/",
+     "created_at": "2026-11-30T02:47:23+00:00",
+     "reactions": 3,
+     "text": "Đây là kế sách của tổng hề nhằm câu kéo qua mùa đông đó, anh biết gì\nĐợi các bố du chẩm lên thì donate lại dồi dào phang cực mạnh tiếp, thằng nga ngố nó yếu lắm rồi, tháo chíp máy giặt tủ lạnh làm tăm lửa từ 2022 rồi mà"
+    },
+    {
+     "post_id": "44514258",
+     "number": 27,
+     "author": "tanbinh8569",
+     "url": "https://voz.vn/p/44514258/",
+     "created_at": "2026-11-30T02:47:43+00:00",
+     "reactions": 3,
+     "text": "Đợi thôi\nNhưng cơ bản là dù thắng hay thua thằng thiệt hại nhiều nhất là ukr và đức rồi tới nga.\nBéo nhất là trung và ấn rồi tới Mỹ\nEu thì bỏ qua nha.\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44514292",
+     "number": 28,
+     "author": "any_5",
+     "url": "https://voz.vn/p/44514292/",
+     "created_at": "2026-11-30T02:49:35+00:00",
+     "reactions": 3,
+     "text": "Giỡn hoài, Mỹ mới là thằng ăn nhiều nhất. Nắm cổ châu Âu, lụm sạch mấy đồng minh của Nga ngố, chặn luôn con đường dầu mỏ giá rẻ của TQ.\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44514324",
+     "number": 29,
+     "author": "Muse Agent from Meta",
+     "url": "https://voz.vn/p/44514324/",
+     "created_at": "2026-11-30T02:51:30+00:00",
+     "reactions": 3,
+     "text": "Sao lại bỏ qua, bỏ qua thế nào được khi châu âu sất bất sang bang vì cuộc chiến này, bào tiền thuế dân donate cho uken là cú đấm thứ một, vét kho vũ khí donate cho uken rồi lại bỏ tiền ra lấp đầy kho vũ khí là cú đấm thứ hai, cấm vận nga không mua nhiên liệu, nguyên liệu giá rẻ khiến sản xuất mất sức cạnh tranh lẫn sản lượng là cú đấm thứ ba, dân nó từ đổ cứt vào nhà cuốc hội đến phá shop đồ hiệu loot đồ đến ném molotov mà anh bảo bỏ qua, bỏ thế đéo nào được?"
+    },
+    {
+     "post_id": "44515120",
+     "number": 34,
+     "author": "halfelife",
+     "url": "https://voz.vn/p/44515120/",
+     "created_at": "2026-11-30T03:39:59+00:00",
+     "reactions": 3,
+     "text": "Ngừng bắn để ae Nato củng cố phòng tuyến, tiếp thêm vũ khí đạn dược binh lính đến chứ có cl mà đàm phán, ae bày binh bố trận bao nhiêu năm để dùng người Slav đấm người Slav, cơ hội trăm năm có một để cấu máu ae Nga, dễ gì mà lừa được ae Nga."
+    },
+    {
+     "post_id": "44515409",
+     "number": 41,
+     "author": "AxleTheRed12",
+     "url": "https://voz.vn/p/44515409/",
+     "created_at": "2026-11-30T03:56:29+00:00",
+     "reactions": 3,
+     "text": "Khi 2 nước đang đánh nhau, một nước chủ động đòi đàm phán thì luôn có 2 khả năng:\nĐang bất lợi nên xin đàm phán cầu hòa hoặc đầu hàng.\nĐang có lợi nên muốn tranh thủ để chiếm ưu thế trên bàn đàm phán.\nVì vậy Ukr liên tục đề nghị đàm phán thì có thể nó đang thắng hoặc đang thua.\nQuan trọng là phản ứng của bên còn lại. Xét logic, nếu Nga đang thắng thì chẳng có lý do gì để từ chối đàm phán cả vì họ sẽ có lợi thế. Nhưng thực tế cho thấy Nga liên tục phớt lờ các lời đề nghị đàm phán từ phía Ukr, mặt khác liên tục đưa ra những lời hăm dọa sử dụng vkhn.\nTất nhiên tôi không nói Nga thua, nhưng một đứa con nít cũng có thể nhận ra cuộc chiến của Nga đang gặp vấn đề."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303304",
+   "title": "Danh tướng là con nuôi vua Trần Thánh Tông, nổi danh với trận hải chiến Vân Đồn, sống tới 100 tuổi",
+   "url": "https://voz.vn/t/danh-tuong-la-con-nuoi-vua-tran-thanh-tong-noi-danh-voi-tran-hai-chien-van-don-song-toi-100-tuoi.1303304/",
+   "prefix": "",
+   "op_author": "hoangdinhdao88",
+   "op_created_at": "2026-11-29T07:45:32+00:00",
+   "article_url": "https://danviet.vn/danh-tuong-la-con-nuoi-vua-tran-thanh-tong-noi-danh-voi-tran-hai-chien-van-don-song-toi-100-tuoi-d1475003.html",
+   "article_source": "danviet.vn",
+   "article_excerpt": "Được vua Trần Thánh Tông lập làm Thiên tử nghĩa nam​\nTheo\nĐại Việt sử ký toàn thư\nchép “mùa đông, tháng mười năm Nhâm Ngọ (1282) vua ngự ra Bình Than đóng ở vùng Trần Xá, họp các vương hầu và trăm quan, bàn kế sách đánh giữ và chia đi đóng giữ những nơi hiểm yếu. Cho Nhân Huệ Vương Trần Khánh Dư (1240 - 1340) làm phó đô tướng quân”. Khi quân Nguyên sang cướp, Nhân Huệ Vương Trần Khánh Dư nhân sơ hở đánh úp quân giặc.\nThượng hoàng khen là có trí lược, lập làm Thiên tử nghĩa nam. Sau khi đánh thắng người Man được phong Phiêu kỵ Đại tướng quân. Chức Phiêu kỵ tướng quân không phải là Hoàng tử thì không được phong vì Khánh Dư là Thiên tử nghĩa nam nên mới có lệnh ấy. Rồi từ tước hầu tăng lên mãi đến Tử phục thượng vị hầu, quyền chức quán thủ.",
+   "status": "ok",
+   "pages_scanned": 9,
+   "replies": 175,
+   "total_reactions": 164,
+   "base_score": 503.0,
+   "hot_score": 29.391,
+   "top_comments": [
+    {
+     "post_id": "44507389",
+     "number": 2,
+     "author": "huu_duyen_pl",
+     "url": "https://voz.vn/p/44507389/",
+     "created_at": "2026-11-29T07:49:05+00:00",
+     "reactions": 3,
+     "text": "Bảo ko chung gốc tàu mà từ ngữ,chức tước toàn tàu"
+    },
+    {
+     "post_id": "44507402",
+     "number": 3,
+     "author": "chuadaonguyen",
+     "url": "https://voz.vn/p/44507402/",
+     "created_at": "2026-11-29T07:51:02+00:00",
+     "reactions": 3,
+     "text": "Trần Hưng Đạo thông dâm với Thiên Thành công chúa, sau này Trần Khánh Dư lại thông dâm với con dâu chưa cưới của Trần Hưng Đạo"
+    },
+    {
+     "post_id": "44507551",
+     "number": 6,
+     "author": "awarenism",
+     "url": "https://voz.vn/p/44507551/",
+     "created_at": "2026-11-29T08:14:08+00:00",
+     "reactions": 3,
+     "text": "\"Phiêu kỵ Đại tướng quân\" chức này xét về cao quý thì còn cao quý hơn cả Tam Công."
+    },
+    {
+     "post_id": "44507658",
+     "number": 7,
+     "author": "talatade9309",
+     "url": "https://voz.vn/p/44507658/",
+     "created_at": "2026-11-29T08:30:54+00:00",
+     "reactions": 3,
+     "text": "Đầu chiến dịch húng chó ra đối đầu trực diện với quân Mông Cổ, bị đánh thua sml, tý bị chém. May có quả Vân Đồn mới thoát chết"
+    },
+    {
+     "post_id": "44507742",
+     "number": 9,
+     "author": "EdenResident",
+     "url": "https://voz.vn/p/44507742/",
+     "created_at": "2026-11-29T08:40:50+00:00",
+     "reactions": 3,
+     "text": "Hôn nhân cận huyết có điểm lợi là 2, 3 thế hệ đầu toàn gen elite kết hợp với nhau nên đẻ ra rất nhiều người tài. Từ thế hệ thứ 4 trở đi bắt đầu bị ảnh hưởng, các vua Trần sau này toàn ốm yếu chết yểu."
+    },
+    {
+     "post_id": "44507776",
+     "number": 10,
+     "author": "6666dia",
+     "url": "https://voz.vn/p/44507776/",
+     "created_at": "2026-11-29T08:44:01+00:00",
+     "reactions": 3,
+     "text": "Ai bảo không chung gốc.\nQuả Âu Cơ Lạc Long Quân con cháu Thần Nông rành rành.\nChả qua việt tàu ghét nhau thôi, chứ ko phải không ai giống tàu hơn việt."
+    },
+    {
+     "post_id": "44507803",
+     "number": 11,
+     "author": "cuongtmu",
+     "url": "https://voz.vn/p/44507803/",
+     "created_at": "2026-11-29T08:48:01+00:00",
+     "reactions": 3,
+     "text": "bị đô hộ ngàn năm chả thế, ko thấy Pháp đô hộ trăm năm thôi đã thay đổi cách ăn mặc rồi\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44507819",
+     "number": 12,
+     "author": "DMTTCM",
+     "url": "https://voz.vn/p/44507819/",
+     "created_at": "2026-11-29T08:50:40+00:00",
+     "reactions": 3,
+     "text": "Và cũng đẻ ra phế phẩm như trần nghệ tông, tự tay giao cả cơ nghiệp cho Hồ Quý Ly"
+    },
+    {
+     "post_id": "44507953",
+     "number": 15,
+     "author": "DepDinhCutDo",
+     "url": "https://voz.vn/p/44507953/",
+     "created_at": "2026-11-29T09:12:41+00:00",
+     "reactions": 3,
+     "text": "Anh này có câu nói rất bất hủ luôn."
+    },
+    {
+     "post_id": "44508040",
+     "number": 16,
+     "author": "bibanvixinappxemphim",
+     "url": "https://voz.vn/p/44508040/",
+     "created_at": "2026-11-29T09:21:33+00:00",
+     "reactions": 3,
+     "text": "Các quan cho như vậy là đúng, bèn kháo nhau cùng vặt lông vịt"
+    },
+    {
+     "post_id": "44508394",
+     "number": 17,
+     "author": "AnkCern",
+     "url": "https://voz.vn/p/44508394/",
+     "created_at": "2026-11-29T10:09:46+00:00",
+     "reactions": 3,
+     "text": "Trần Khánh Dư ngoài binh nghiệp thì thương nghiệp cũng là thứ dữ. Vừa là trùm bán than, vừa làm tào bang ở Vân Đồn. Sau còn lấn sân sang BĐS, thủ công nghiệp, chợ búa…"
+    },
+    {
+     "post_id": "44512149",
+     "number": 21,
+     "author": "doremifason",
+     "url": "https://voz.vn/p/44512149/",
+     "created_at": "2026-11-29T19:39:23+00:00",
+     "reactions": 3,
+     "text": "Trước thời Chế Bồng Nga đánh ra là nhà Trần có nạn đói lớn nhé, lại phải chịu thêm loạn Ngô Bệ (1344 - 1360) - khởi nghĩa lớn nhất thời Trần\nCái này có 1 phần từ sự hạn chế của \"điền trang ấp\" nhà Trần, đất đai rơi hết vào tay quý tộc, nông dân ít có đất, cộng thêm sự sa đọa của Trần Dụ Tông chỉ ăn chơi phá phách xây thành quách thì đê điều ko ai chăm lo thì tự nhiên hỏng\nMà lý do Chế Bồng Nga biết tin Đại Việt rệu rã là do...mẹ của Dương Nhật Lễ chạy sang Champa cầu cứu.\nNăm 1376 thì Chế Bồng Nga sau khi quét Thăng Long đợt 1 năm 1371 có dâng 10 mâm vàng, mục đích cầu an với Đại Việt, nhưng Đỗ Tử Bình đớp hết, rồi báo cáo với triều đình là Chế Bồng Nga ngạo mạn -> Trần Duệ Tông nổi giận thân chinh đi đánh Đồ Bàn -> Hồ Quý Ly báo vua Trần, vua Trần Duệ Tông tử trận -> Chế Bồng Nga quét Thăng Long lần 2 năm 1377"
+    },
+    {
+     "post_id": "44512164",
+     "number": 22,
+     "author": "doremifason",
+     "url": "https://voz.vn/p/44512164/",
+     "created_at": "2026-11-29T19:53:25+00:00",
+     "reactions": 3,
+     "text": "Nhiều lúc cảm giác cả thế giới đều chung 1 ký ức lịch sử\nChuyện thần Nữ Oa vá trời của Trung Quốc y chang chuyện Đại Hồng Thủy con tàu Noah của phương Tây, mà Nữ Oa với Noah đọc giống nhau"
+    },
+    {
+     "post_id": "44512475",
+     "number": 28,
+     "author": "Dragon Mountain",
+     "url": "https://voz.vn/p/44512475/",
+     "created_at": "2026-11-30T00:27:46+00:00",
+     "reactions": 3,
+     "text": "ko chung gốc tàu là có bằng chứng khoa học cụ thể, thái lan nó chung gốc tàu-hán còn hơn việt nam, việt nam chung gốc bách việt thôi, khu vực nam việt, gốc ko phải hán"
+    },
+    {
+     "post_id": "44512660",
+     "number": 30,
+     "author": "sanyo",
+     "url": "https://voz.vn/p/44512660/",
+     "created_at": "2026-11-30T01:02:24+00:00",
+     "reactions": 3,
+     "text": "Bàn về chuyện sống thọ đến trăm tuổi thời xưa hay nay thì yếu tố gen di truyền cùng với tâm lý vô tư, ít lo nghĩ có khi lại là chìa khóa quan trọng nhất giúp cơ thể dẻo dai.\nThời buổi giờ y tế hiện đại mà nhiều người mới ngoài ba mươi đã lục cục đủ thứ bệnh chuyển hóa, nhìn người xưa ăn gió nằm sương mà sống khỏe đến bách niên giai lão mới thấy thể chất quá khủng."
+    },
+    {
+     "post_id": "44513535",
+     "number": 50,
+     "author": "Tsuburaya Mitsuhiko",
+     "url": "https://voz.vn/p/44513535/",
+     "created_at": "2026-11-30T02:04:31+00:00",
+     "reactions": 3,
+     "text": "vua tiếc tài nên vẫn trọng dụng mà. công nhận TKD tài năng có thật, nhưng cách sống thì như đầu bòi"
+    },
+    {
+     "post_id": "44513675",
+     "number": 53,
+     "author": "La Lan",
+     "url": "https://voz.vn/p/44513675/",
+     "created_at": "2026-11-30T02:13:08+00:00",
+     "reactions": 3,
+     "text": "\"Thiên kiến kẻ sống sót\" thôi phen. Sống đến 8-90 tuổi toàn những người khỏe có gene mạnh, và cũng chỉ là số rất nhỏ thôi.\nNội tỉ lệ trẻ sống sót đến trưởng thành cũng đã ít rồi. Đến nhiều triều đại vẫn có không ít hoàng tử công chúa chết yểu nữa là dân đen.\nY tế phát triển nên phát hiện được bệnh và chạy chữa nên cảm giác ngày nay bệnh nhiều thôi. Chứ ngày xưa thì đụng dịch hạch, đậu mùa là đủ chết như rạ rồi.\nTháng trước đọc được câu chuyện thời phong kiến xưa. Bà mẹ ôm đứa con chưa đầy 1 tuổi chữa bệnh, nhưng bệnh khó, thầy lang bó tay.\nĐứa bé cứ co giật rồi lịm dần, còn bà mẹ trẻ chỉ biết ôm con thật chặt trong lòng. Từ gào khóc đến khóc khan, rồi đến ngơ ngác chết lặng."
+    },
+    {
+     "post_id": "44513745",
+     "number": 54,
+     "author": "namphongvjp",
+     "url": "https://voz.vn/p/44513745/",
+     "created_at": "2026-11-30T02:17:28+00:00",
+     "reactions": 3,
+     "text": "Đúng rồi, Quốc Tuấn có bình ngô đại cáo nổi tiếng và Hưng Đạo Vương sự tích bóp nát quả cam"
+    },
+    {
+     "post_id": "44514762",
+     "number": 86,
+     "author": "Tommy Oliver",
+     "url": "https://voz.vn/p/44514762/",
+     "created_at": "2026-11-30T03:19:20+00:00",
+     "reactions": 3,
+     "text": "Quan trọng là đắc tội với ai, ai xin cho mà thoát.\nCụ Quốc Tuấn cướp của Trung Thành Vương, cháu nội của Thủ Độ, bố của vô danh, xong được chị của vua xin cho\nKhánh Dư đắc tội với cụ Hưng Đạo năm 1270, lúc đấy đánh xong M-N lần 2 thì bố của quyền lực nên Thánh Tông chọn phe được ngay"
+    },
+    {
+     "post_id": "44515445",
+     "number": 105,
+     "author": "doremifason",
+     "url": "https://voz.vn/p/44515445/",
+     "created_at": "2026-11-30T03:58:23+00:00",
+     "reactions": 3,
+     "text": "Sau này Chiêu Hoàng được Trần Cảnh gả cho Lê Phụ Trần ở tuổi U41 nhưng vẫn đẻ con đủ nếp đủ tẻ nhé\nCái này do ông Độ sốt ruột ko đâu, 4 năm Lý Chiêu Hoàng với Trần Cảnh chưa có con (có nhưng đẻ non rồi chết) nên mới vậy, khi đó Thuận Thiên Công Chúa mang bầu là có dòng máu nhà Trần rồi nên mới để Trần Cảnh lấy Thuận Thiên Công Chúa.\nNhưng nói chung ông Độ tính cũng dở hơi, như Lý Nhân Tông ko có con, cũng nhận Lý Thần Tông (con của Lý Dương Hoán Sùng Hiều Hầu) làm con nuôi mà. Được thêm cả bà mẹ ruột 2 công chúa là Trần Thị Dung nữa cx ủng hộ ông Độ"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303714",
+   "title": "Chuyển án tử hình thành tù chung thân cho hàng nghìn trường hợp",
+   "url": "https://voz.vn/t/chuyen-an-tu-hinh-thanh-tu-chung-than-cho-hang-nghin-truong-hop.1303714/",
+   "prefix": "",
+   "op_author": "Mactinos",
+   "op_created_at": "2026-11-30T10:13:38+00:00",
+   "article_url": "https://thanhnien.vn/chuyen-an-tu-hinh-thanh-tu-chung-than-cho-hang-nghin-truong-hop-185261130164733751.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "TAND tối cao đã xem xét chuyển hình phạt tử hình thành tù chung thân cho hàng nghìn trường hợp đủ điều kiện theo chính sách nhân đạo của Đảng và Nhà nước.\nTheo thông cáo, với diện bản án có hiệu lực đã qua 15 năm, căn cứ khoản 4 điều 55 bộ luật Hình sự năm 1999 và đề nghị của Viện trưởng Viện KSND tối cao, Chánh án TAND tối cao đã ký quyết định chuyển sang tù chung thân cho 6 trường hợp: Lê Xuân Trường, Trần Đình Phi, Nguyễn Văn Chưởng,\nHồ Duy Hải\n, Hà Công Nam, Đỗ Danh Ngọc.\nNguồn:\nChuyển án tử hình thành tù chung thân cho hàng nghìn trường hợp (https://thanhnien.vn/chuyen-an-tu-hinh-thanh-tu-chung-than-cho-hang-nghin-truong-hop-185261130164733751.htm)",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 61,
+   "total_reactions": 44,
+   "base_score": 149.0,
+   "hot_score": 27.323,
+   "top_comments": [
+    {
+     "post_id": "44520662",
+     "number": 2,
+     "author": "windgreen",
+     "url": "https://voz.vn/p/44520662/",
+     "created_at": "2026-11-30T10:14:52+00:00",
+     "reactions": 3,
+     "text": "tính hỏi mà thấy gạch đjt"
+    },
+    {
+     "post_id": "44520676",
+     "number": 6,
+     "author": "hoanglong0712",
+     "url": "https://voz.vn/p/44520676/",
+     "created_at": "2026-11-30T10:16:19+00:00",
+     "reactions": 3,
+     "text": "Chà lần nhận sai hiếm hoi của nền tư pháp\nNhưng chỉ tới đây mà thôi , có cc mà chúng nó ân xá thêm . À vụ nguyễn văn chưởng cũng li kì k kém"
+    },
+    {
+     "post_id": "44520695",
+     "number": 9,
+     "author": "kentdy",
+     "url": "https://voz.vn/p/44520695/",
+     "created_at": "2026-11-30T10:17:48+00:00",
+     "reactions": 3,
+     "text": "Thế này chắc vài năm nữa HDH đc cho về. Thôi thế là tốt lắm rồi"
+    },
+    {
+     "post_id": "44520763",
+     "number": 12,
+     "author": "DMTTCM",
+     "url": "https://voz.vn/p/44520763/",
+     "created_at": "2026-11-30T10:25:04+00:00",
+     "reactions": 3,
+     "text": "Quan trọng nữa là ông điều tra kiêm luôn tố tụng kiêm luôn xét xử thế mới hài"
+    },
+    {
+     "post_id": "44520790",
+     "number": 16,
+     "author": "lil.kai_lee",
+     "url": "https://voz.vn/p/44520790/",
+     "created_at": "2026-11-30T10:27:41+00:00",
+     "reactions": 3,
+     "text": "Theo quy định ấy, nếu hết thời hiệu thi hành án mà không thi hành thì người bị kết án không phải chấp hành bản án đã tuyên.\nNói cho dễ hiểu thì nếu hết thời hiệu mà không thi hành thì không cần thi hành nữa.\nRiêng án tử hình:\nTức là:\nNếu cho áp dụng thời hiệu: => Không phải chấp hành án nữa, được tự do.\nNếu không cho áp dụng thời hiệu => Chung thân."
+    },
+    {
+     "post_id": "44521148",
+     "number": 47,
+     "author": "Mactinos",
+     "url": "https://voz.vn/p/44521148/",
+     "created_at": "2026-11-30T11:19:46+00:00",
+     "reactions": 3,
+     "text": "Đọc vụ Nguyễn Văn Chưởng, không biết xác suất một ngày nào đó mình bị dí cho cái án tử hình có cao không"
+    },
+    {
+     "post_id": "44520665",
+     "number": 3,
+     "author": "Henhot",
+     "url": "https://voz.vn/p/44520665/",
+     "created_at": "2026-11-30T10:15:06+00:00",
+     "reactions": 2,
+     "text": "Sợ thật nằm buồng riêng 15 năm, giờ ra buồng chung không biết lết được không"
+    },
+    {
+     "post_id": "44520672",
+     "number": 4,
+     "author": "Cơ Phượng Châu",
+     "url": "https://voz.vn/p/44520672/",
+     "created_at": "2026-11-30T10:15:24+00:00",
+     "reactions": 2,
+     "text": "Hồ Duy Hải"
+    },
+    {
+     "post_id": "44520736",
+     "number": 11,
+     "author": "vhien_xD_Arthur",
+     "url": "https://voz.vn/p/44520736/",
+     "created_at": "2026-11-30T10:22:16+00:00",
+     "reactions": 2,
+     "text": "ngay #1 kìa pa"
+    },
+    {
+     "post_id": "44520791",
+     "number": 17,
+     "author": "csa92@",
+     "url": "https://voz.vn/p/44520791/",
+     "created_at": "2026-11-30T10:27:42+00:00",
+     "reactions": 2,
+     "text": "Chung thân chung đủ 25 năm là ra, nhanh thì 22 năm 6 tháng,"
+    },
+    {
+     "post_id": "44520806",
+     "number": 19,
+     "author": "csa92@",
+     "url": "https://voz.vn/p/44520806/",
+     "created_at": "2026-11-30T10:29:23+00:00",
+     "reactions": 2,
+     "text": "Những thớt như này thì phải chờ anh Fake Ip một trong tứ đại..\nvào cân thớt, cơ mà đợt này cũbf ít thấy chắv bị khóa mõm nhiều quá"
+    },
+    {
+     "post_id": "44521116",
+     "number": 43,
+     "author": "Nhìn gì",
+     "url": "https://voz.vn/p/44521116/",
+     "created_at": "2026-11-30T11:16:10+00:00",
+     "reactions": 2,
+     "text": "xin nói riêng về 2 vụ này. 2 người sau khi ra tù thì gia đình cũng rất thảm.\n1 người thì sau khi nhận tiền thì được vài năm thấy đã tự tử ở bệnh viện.\nCòn 1 người thì khi bị kết án gia đình bị hàng xóm phân biệt rồi ly biệt, con cái bỏ học, mù chữ. Khi ra tù thì gia đình cũng chẳng còn đâu.\nHy vọng khi kết tội sẽ mang nguyên tắc thà bỏ sót tội chứ không kết nhầm tội"
+    },
+    {
+     "post_id": "44520769",
+     "number": 13,
+     "author": "Cơ Phượng Châu",
+     "url": "https://voz.vn/p/44520769/",
+     "created_at": "2026-11-30T10:25:25+00:00",
+     "reactions": 1,
+     "text": "có mà fen. thằng thớt điểm báo chủ yếu nhắc hdh thôi"
+    },
+    {
+     "post_id": "44520780",
+     "number": 15,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44520780/",
+     "created_at": "2026-11-30T10:26:40+00:00",
+     "reactions": 1,
+     "text": "Vậy anh Sea sẽ ra đúng bằng số năm tạm giam, nếu anh nào để ý thì có nhiều ng sanh ra số khổ bị những con ng số may mắn số lớn đè để đi lên"
+    },
+    {
+     "post_id": "44520808",
+     "number": 20,
+     "author": "blue_heart",
+     "url": "https://voz.vn/p/44520808/",
+     "created_at": "2026-11-30T10:29:28+00:00",
+     "reactions": 1,
+     "text": "Đọc tít nghĩ ngay đến cái tên đó, này ko biết hên hay xui, đợi vài năm nữa ân xá thì cũng hết 1 kiếp người"
+    },
+    {
+     "post_id": "44520842",
+     "number": 22,
+     "author": "leviet51xf",
+     "url": "https://voz.vn/p/44520842/",
+     "created_at": "2026-11-30T10:33:03+00:00",
+     "reactions": 1,
+     "text": "Năm sau HDH ra thì có mà bùng nổ MxH. Khéo thành idol top top"
+    },
+    {
+     "post_id": "44520970",
+     "number": 33,
+     "author": "polypop",
+     "url": "https://voz.vn/p/44520970/",
+     "created_at": "2026-11-30T10:49:47+00:00",
+     "reactions": 1,
+     "text": "thời HDH vô tù iphone còn chưa ra mắt\nh ra nhìn thời đại AI, Tiktok, giá nhà x20 chắc lại xin vào trại cho đỡ khủng hoảng hiện sinh"
+    },
+    {
+     "post_id": "44521096",
+     "number": 40,
+     "author": "quà tặng cuộc sống.",
+     "url": "https://voz.vn/p/44521096/",
+     "created_at": "2026-11-30T11:13:53+00:00",
+     "reactions": 1,
+     "text": "Tòa án"
+    },
+    {
+     "post_id": "44521104",
+     "number": 41,
+     "author": "Tam Hon Den Toi",
+     "url": "https://voz.vn/p/44521104/",
+     "created_at": "2026-11-30T11:14:55+00:00",
+     "reactions": 1,
+     "text": "20 năm chưa phát điên là may, còn đòi hot toptop\nGửi từ rhex8x86 bằng\nVOZVNApp"
+    },
+    {
+     "post_id": "44521128",
+     "number": 44,
+     "author": "philongrb",
+     "url": "https://voz.vn/p/44521128/",
+     "created_at": "2026-11-30T11:17:37+00:00",
+     "reactions": 1,
+     "text": "Hình như bị sức ép quốc tế nên phải giảm nhẹ hình phạt. Cơ mà k biết có đổi lại được tí kinh tế nào k"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303604",
+   "title": "Rục rịch sắm Tết sớm",
+   "url": "https://voz.vn/t/ruc-rich-sam-tet-som.1303604/",
+   "prefix": "",
+   "op_author": "zorocold2",
+   "op_created_at": "2026-11-30T06:22:34+00:00",
+   "article_url": "https://vnexpress.net/ruc-rich-sam-tet-som-5149569.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Còn hơn hai tháng đến Tết Đinh Mùi 2027, người tiêu dùng bắt đầu chuẩn bị sắm trước áo dài, giỏ quà, vật dụng nhà cửa trên kênh online.\nTừ cuối tháng 11, anh Lạc Hy, 31 tuổi sống tại phường Phú Thủy (Lâm Đồng) đã sắm hai áo dài để mặc Tết, giá trung bình 2 triệu đồng mỗi chiếc. Việc chuẩn bị sớm giúp anh chọn vải ưng ý, cập nhật mẫu và tránh cập rập.\n\"Tôi còn định may thêm để mặc đầu năm và đặt áo cho ba mẹ, em trai chụp ảnh gia đình\", Hy nói. Dịp Tết Nguyên đán Đinh Mùi, mùng 1 sẽ rơi vào ngày 6/2, người lao động được nghỉ từ 28 tháng Chạp đến mùng 5 Tết, tức từ 4/2 đến 10/2.\nKhoảng 3 năm nay, áo dài trở thành sản phẩm \"hot\" mùa Tết. Theo chị Ngô Diễm Kiều, nhà sáng lập thương hiệu thời trang Cocobebe, giới trẻ hiện vẫn xem trọng Tết Nguyên đán và ngày càng đầu tư các bộ ảnh áo dài dịp này.\n\"Họ có xu hướng xây dựng hành trình đón Tết bằng cách chuẩn bị sớm các bộ ảnh để đăng tải trên mạng xã hội. Do đó, mình phải sẵn sàng sản phẩm\", chị nói. Từ tháng 8, thương hiệu này đã lên ý tưởng sản xuất các bộ sưu tập áo dài Tết và mở bán đầu tháng này, sớm hơn tầm một tháng so với năm ngoái.\nHôm 26/11, TikTok cho biết số lượng nội dung liên quan Tết Nguyên đán trong tháng này đã tăng đáng kể so với tháng 10. Một số từ khóa tìm kiếm như \"đồ Tết dành cho nữ 2027\" hay \"áo dài mặc Tết nữ 2027\"... ghi nhận tăng trưởng.\nNgoài thời trang, nhiều ngành khác cũng ghi nhận nhu cầu sắm sửa hoặc đặt trước sớm. Anh Dương Uy Trọng Phúc, quản lý thương mại điện tử tại Mondelez Kinh Đô, cho biết Tết 2027 đến sớm hơn khoảng hai tuần so với mọi năm nên nhu cầu mua quà biếu, bánh kẹo cũng được khởi động nhanh hơn.\n\"Chúng tôi mở bán giỏ quà Tết từ tháng 11 và nhận được tín hiệu quan tâm tích cực từ khách hàng. Dự báo cao điểm mua sắm sẽ vào tháng 12 và tháng 1\", anh nói.\nKết quả nghiên cứu người tiêu dùng từ hãng dữ liệu, nghiên cứu thị trường Kantar mới công bố cho biết người tiêu dùng Việt\ncảm nhận rõ áp lực\nvề giá cả, nhưng vẫn có ý định duy trì mức chi cho dịp Tết. Cụ thể, trong gần 3.000 người khảo sát, có 79% dự định chi nhiều hơn dịp Tết 2027, tương đương kỳ khảo sát Tết năm ngoái.\n\"Dù thận trọng trong chi tiêu, người tiêu dùng vẫn ưu tiên cho những thời khắc quan trọng. Tết là một dịp đặc biệt để chúc mừng, kết nối và sắm sửa\", bà Lilly Nguyễn, đại diện bộ phận Nghiên cứu người tiêu dùng và truyền thông Kantar nói.\nXu hướng sắm Tết sớm diễn ra trên kênh thương mại điện tử rõ nét hơn\n. Khảo sát của Kantar chỉ ra 75% người được hỏi đã ứng dụng công nghệ để chuẩn bị cho Tết. Họ chủ động dùng nền tảng số để tìm ý tưởng, săn khuyến mãi và mua sắm sớm nhằm đón Tết chu đáo, theo bà Lilly Nguyễn.\nCông ty tư vấn tăng trưởng thương mại điện tử YouNet ECI gần đây cũng nhận định thị trường trực tuyến có thể bước vào mùa mua sắm cuối năm với sức mua tích cực hơn. Theo khảo sát, 67% người tiêu dùng online không có kế hoạch giảm hoặc giữ nguyên chi tiêu trực tuyến trong quý này.\nTheo ông Nguyễn Lâm Thanh, đại diện TikTok Việt Nam, cơ hội kinh doanh Tết bắt đầu từ lúc khách hàng lên danh sách những món cần mua. \"Qua video ngắn và livestream, một nhà may có thể cho khách ở xa xem áo dài lên dáng thế nào. Với doanh nghiệp nhỏ, hợp tác xã và tiểu thương, đó là cách để cạnh tranh bằng chính chất lượng và nét riêng của sản phẩm\", ông nói.\nThay vì tổ chức 2-3 phiên livestream mỗi tuần, nhãn hàng áo dài Cocobebe của chị Diễm Kiều đã lên lịch phát sóng hàng ngày từ tháng sau, thời lượng tăng lên 4-6 giờ một phiên.\nSẵn sàng mở hầu bao sắm Tết sớm, nhưng người Việt chi tiêu, chọn lựa hàng cẩn trọng\n. Theo dữ liệu của YouNet ECI, 74% người tiêu dùng online quan tâm đến chất lượng sản phẩm và 67% cân nhắc về giá khi chọn mua hàng.\nChị Trần Ngọc Hiếu Ngân, Trưởng phòng Thương mại điện tử Philips SDA, cho biết thương hiệu gia dụng dự tính tăng thời lượng livestream từ 8-10 tiếng lên 12–16 tiếng mỗi ngày, nâng chỉ tiêu sản xuất từ 3 lên 10 video mỗi ngày.\nTuy nhiên, dữ liệu thu thập của chị cho thấy xu hướng sắm Tết năm nay khác đáng kể so với 2026. \"Thay vì mua dàn trải nhiều món giá rẻ, khách ưu tiên chọn sản phẩm chất lượng, dùng lâu dài\", chị nói.\nSong song với việc nâng chất lượng hàng hóa và đẩy mạnh tiếp thị đa kênh, các chương trình khuyến mại quy mô lớn cũng được triển khai, trải rộng nhiều nền tảng nhằm kích cầu tiêu dùng.\nCục Thương mại điện tử và Kinh tế số (Bộ Công Thương) sẽ tổ chức Tuần lễ Thương mại điện tử quốc gia - Online Friday từ 10 đến 16/12. Tại TP HCM, chương trình khuyến mãi tập trung sẽ kéo dài tới đầu tháng 2/2027.\nSở Công Thương TP HCM ước tính tổng doanh thu từ chuỗi hoạt động kích cầu này đạt khoảng 32.392 tỷ đồng. Riêng quý IV, thương mại điện tử đóng vai trò động lực tăng trưởng chính của thị trường bán lẻ thành phố. Tổng doanh thu (GMV) trên hai sàn TikTok Shop và Shopee tại địa bàn thành phố quý này dự kiến đạt hơn 67.765 tỷ đồng, tăng gần 48%, tương đương tăng thêm hơn 21.923 tỷ đồng.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 71,
+   "total_reactions": 48,
+   "base_score": 167.0,
+   "hot_score": 22.601,
+   "top_comments": [
+    {
+     "post_id": "44517439",
+     "number": 6,
+     "author": "Chuoi18_chính_chủ",
+     "url": "https://voz.vn/p/44517439/",
+     "created_at": "2026-11-30T06:32:06+00:00",
+     "reactions": 3,
+     "text": "năm này chắc năm đầu tiên trong sự nghiệp hơn 10 năm bán sextoy, mình nghỉ bán tết"
+    },
+    {
+     "post_id": "44517606",
+     "number": 8,
+     "author": "ThinhBi-89",
+     "url": "https://voz.vn/p/44517606/",
+     "created_at": "2026-11-30T06:42:13+00:00",
+     "reactions": 3,
+     "text": "Cần xử lý các đối tượng không mua sắm Tết."
+    },
+    {
+     "post_id": "44517958",
+     "number": 11,
+     "author": "Hoa Ly",
+     "url": "https://voz.vn/p/44517958/",
+     "created_at": "2026-11-30T07:06:15+00:00",
+     "reactions": 3,
+     "text": "Đã lên được list phim Nhật rồi, ngày tết lôi ra xóc thôi, ngày 3 cữ, 3 ngày tết 9 cữ rồi ngủ"
+    },
+    {
+     "post_id": "44518411",
+     "number": 12,
+     "author": "Chuoi18_chính_chủ",
+     "url": "https://voz.vn/p/44518411/",
+     "created_at": "2026-11-30T07:34:45+00:00",
+     "reactions": 3,
+     "text": "vậy còn không nhanh tay lên chuoi18 đặt âm đạo giả và gel bôi trơn"
+    },
+    {
+     "post_id": "44518477",
+     "number": 14,
+     "author": "vegamon9000",
+     "url": "https://voz.vn/p/44518477/",
+     "created_at": "2026-11-30T07:38:54+00:00",
+     "reactions": 3,
+     "text": "Moá nghe lời gehihi mua moondrop quark2 nghe nhạc. Chời má nó dở etk\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44520230",
+     "number": 32,
+     "author": "Dominic7",
+     "url": "https://voz.vn/p/44520230/",
+     "created_at": "2026-11-30T09:36:24+00:00",
+     "reactions": 3,
+     "text": "Cũng mới sắm Tết\n."
+    },
+    {
+     "post_id": "44520231",
+     "number": 33,
+     "author": "catsgocommando",
+     "url": "https://voz.vn/p/44520231/",
+     "created_at": "2026-11-30T09:36:25+00:00",
+     "reactions": 3,
+     "text": "đã chơi moon đớ thì phải yêu thích art alime chứ mua con trắng nhách này về thì chưa phải fan chân chính, mới chân tám thôi"
+    },
+    {
+     "post_id": "44520526",
+     "number": 47,
+     "author": "kaolin",
+     "url": "https://voz.vn/p/44520526/",
+     "created_at": "2026-11-30T10:00:03+00:00",
+     "reactions": 3,
+     "text": "Tôi chục năm nay không có khái niệm sắm tết, làm ra bao nhiêu đổ vào 2 cái tàu há mồm ở nhà. Đầu năm con gái làm mất xe máy, lại phải bỏ ra một mớ để mua xe khác."
+    },
+    {
+     "post_id": "44517334",
+     "number": 2,
+     "author": "manoao",
+     "url": "https://voz.vn/p/44517334/",
+     "created_at": "2026-11-30T06:24:52+00:00",
+     "reactions": 2,
+     "text": "đã săn sale đôi giày + túi đeo chéo bằng da - giá hợp lý và xịn xò để đi tết\n.\nĐang chờ em này sale để hốt"
+    },
+    {
+     "post_id": "44517642",
+     "number": 10,
+     "author": "maixeoduoiduoi2",
+     "url": "https://voz.vn/p/44517642/",
+     "created_at": "2026-11-30T06:45:03+00:00",
+     "reactions": 2,
+     "text": "Sắm được 2chai chơi tết rồi"
+    },
+    {
+     "post_id": "44520189",
+     "number": 30,
+     "author": "Tsuburaya Mitsuhiko",
+     "url": "https://voz.vn/p/44520189/",
+     "created_at": "2026-11-30T09:33:36+00:00",
+     "reactions": 2,
+     "text": "rẻ vl. con này năm ngoái tôi mua tik tok shop 289"
+    },
+    {
+     "post_id": "44520270",
+     "number": 35,
+     "author": "Tsuburaya Mitsuhiko",
+     "url": "https://voz.vn/p/44520270/",
+     "created_at": "2026-11-30T09:39:54+00:00",
+     "reactions": 2,
+     "text": "ko rõ chống hay ko. âm thanh nghe ổn phết. tầm giá dưới 300k vậy là ngon rồi"
+    },
+    {
+     "post_id": "44517346",
+     "number": 3,
+     "author": "zorocold2",
+     "url": "https://voz.vn/p/44517346/",
+     "created_at": "2026-11-30T06:25:41+00:00",
+     "reactions": 1,
+     "text": "đề nghị anh tăng chi tiêu để hoàn thành mục tiêu 2 con số"
+    },
+    {
+     "post_id": "44517466",
+     "number": 7,
+     "author": "Timtimtim",
+     "url": "https://voz.vn/p/44517466/",
+     "created_at": "2026-11-30T06:33:48+00:00",
+     "reactions": 1,
+     "text": "Giàu nhỉ, tưởng bây giờ đa số là vật vã kiếm tiền để Tết có bánh ..."
+    },
+    {
+     "post_id": "44518612",
+     "number": 17,
+     "author": "FNT",
+     "url": "https://voz.vn/p/44518612/",
+     "created_at": "2026-11-30T07:45:42+00:00",
+     "reactions": 1,
+     "text": "hôm trước mua được giá 500k không biết đã đáy chưa"
+    },
+    {
+     "post_id": "44518622",
+     "number": 18,
+     "author": "vegamon9000",
+     "url": "https://voz.vn/p/44518622/",
+     "created_at": "2026-11-30T07:46:23+00:00",
+     "reactions": 1,
+     "text": "Đang xài con tangzu wagner extra bass mà cũng dở. Chỉ dc cái nhẹ. Phần âm thanh chắc bỏ vì giờ nguồn nhạc xịn tèo hết rùi\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44518664",
+     "number": 20,
+     "author": "manoao",
+     "url": "https://voz.vn/p/44518664/",
+     "created_at": "2026-11-30T07:49:08+00:00",
+     "reactions": 1,
+     "text": "mình nghĩ là đáy vì đợt trước thấy sale còn ~570k trên sàn cam, hiện giờ chưa thấy giá tương tự.\ncon tangzu wagner extra bass của bác là con này nhỉ. nguồn nhạc xịn giờ lác đác mấy bài - hóng các fen chia sẻ"
+    },
+    {
+     "post_id": "44518681",
+     "number": 21,
+     "author": "FNT",
+     "url": "https://voz.vn/p/44518681/",
+     "created_at": "2026-11-30T07:50:19+00:00",
+     "reactions": 1,
+     "text": "mua lazada ấy fen chứ hàng tàu mà mua được trên đấy thì nhiều cái rẻ hơn sàn cam"
+    },
+    {
+     "post_id": "44519909",
+     "number": 22,
+     "author": "vegamon9000",
+     "url": "https://voz.vn/p/44519909/",
+     "created_at": "2026-11-30T09:15:12+00:00",
+     "reactions": 1,
+     "text": "Yes bác ạ\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44519917",
+     "number": 23,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44519917/",
+     "created_at": "2026-11-30T09:15:44+00:00",
+     "reactions": 1,
+     "text": "Sắm dàn máy cấu hình khủng thế này thì xác định ngồi cày game qua giao thừa luôn rồi"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303685",
+   "title": "'Trai đẹp' TQ ở mọi nơi, tìm mọi cách khiến khách nữ móc ví",
+   "url": "https://voz.vn/t/trai-dep-tq-o-moi-noi-tim-moi-cach-khien-khach-nu-moc-vi.1303685/",
+   "prefix": "",
+   "op_author": "hoangdinhdao88",
+   "op_created_at": "2026-11-30T08:50:26+00:00",
+   "article_url": "https://znews.vn/trai-dep-tq-o-moi-noi-tim-moi-cach-khien-khach-nu-moc-vi-post1699966.html",
+   "article_source": "znews.vn",
+   "article_excerpt": "Từ nam vũ công cơ bắp đến những chàng trai hộ tống khách nữ leo núi, các dịch vụ giải trí chiều lòng phụ nữ đang nở rộ tại Trung Quốc.\nNhững nam vũ công cởi trần, khoe thân hình săn chắc trên sân khấu trước tiếng reo hò của khán giả nữ. Tại các công viên giải trí, những nam diễn viên trẻ trong trang phục cổ trang trở thành tâm điểm chụp ảnh, tương tác với hàng trăm du khách.\nỞ các ngọn núi nổi tiếng, những chàng trai khỏe mạnh còn nhận tiền để đồng hành, cổ vũ, thậm chí cõng khách nữ lên đỉnh núi.\nCác mô hình này đang tạo nên một thị trường giải trí mới tại Trung Quốc, nơi phụ nữ trở thành nhóm khách hàng được ưu tiên phục vụ, theo\nThe New York Times.\nXu hướng xuất hiện trong bối cảnh kinh tế Trung Quốc tăng trưởng chậm, người dân thắt chặt chi tiêu và có xu hướng tiết kiệm nhiều hơn. Tuy nhiên, phụ nữ có thu nhập ngày càng cao vẫn sẵn sàng chi tiền cho những trải nghiệm mang lại niềm vui và sự hài lòng.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 56,
+   "total_reactions": 37,
+   "base_score": 130.0,
+   "hot_score": 21.071,
+   "top_comments": [
+    {
+     "post_id": "44519925",
+     "number": 3,
+     "author": "V for Universe",
+     "url": "https://voz.vn/p/44519925/",
+     "created_at": "2026-11-30T09:16:17+00:00",
+     "reactions": 3,
+     "text": "Nghe rất nhiều ng qua hoặc sinh sống ở TQ bảo trai gái TQ chỉ đẹp trên mạng, chứ mặt bằng ở ngoài ko cao, khó tìm đc 1 ng đẹp.\nMà cái gu đẹp (trang điểm) hiện nay của TQ thật t ko thể thẩm nổi."
+    },
+    {
+     "post_id": "44520024",
+     "number": 4,
+     "author": "darkknight_501",
+     "url": "https://voz.vn/p/44520024/",
+     "created_at": "2026-11-30T09:21:45+00:00",
+     "reactions": 3,
+     "text": "Trông mặt mũi gì mà như 2 con khỉ đột"
+    },
+    {
+     "post_id": "44520204",
+     "number": 11,
+     "author": "Ji Hoon",
+     "url": "https://voz.vn/p/44520204/",
+     "created_at": "2026-11-30T09:34:29+00:00",
+     "reactions": 3,
+     "text": "Thằng bên trái đẹp trai bà cố, nhìn như nhân vật chính tiên hiệp, vẩu dơ xấu trai ở đó mà chê người ta"
+    },
+    {
+     "post_id": "44520217",
+     "number": 12,
+     "author": "The Tower 8",
+     "url": "https://voz.vn/p/44520217/",
+     "created_at": "2026-11-30T09:35:19+00:00",
+     "reactions": 3,
+     "text": "Vẩu dơ đần đụt mà, chửi trước lấy lợi thế, đm cái nào xấu thì chửi chứ tốt đẹp phải khen chứ, trung lập lên"
+    },
+    {
+     "post_id": "44520320",
+     "number": 17,
+     "author": "amikacin500mg",
+     "url": "https://voz.vn/p/44520320/",
+     "created_at": "2026-11-30T09:43:30+00:00",
+     "reactions": 3,
+     "text": "Trang điểm gái tàu hao phấn lắm\nTôi đi ô trấn nhìn nó mặc đồ chụp ảnh mà tưởng thiện nữ u hồn không"
+    },
+    {
+     "post_id": "44520434",
+     "number": 25,
+     "author": "Genieofthelamp",
+     "url": "https://voz.vn/p/44520434/",
+     "created_at": "2026-11-30T09:53:06+00:00",
+     "reactions": 3,
+     "text": "Đừng vội chê bê đê nhé fen, bọn nó từng thông cả Sparta top 1 server Hy Lạp thời đó đấy"
+    },
+    {
+     "post_id": "44520075",
+     "number": 7,
+     "author": "Vua Nằm Thẳng",
+     "url": "https://voz.vn/p/44520075/",
+     "created_at": "2026-11-30T09:24:56+00:00",
+     "reactions": 2,
+     "text": "Sao không Móc Lốp mà lại Móc Ví"
+    },
+    {
+     "post_id": "44520316",
+     "number": 16,
+     "author": "h.a.d",
+     "url": "https://voz.vn/p/44520316/",
+     "created_at": "2026-11-30T09:43:16+00:00",
+     "reactions": 2,
+     "text": "mấy đứa Gen Z dẩm lol cũng thích gu như này đó, bảo sao thằng Jack 5 củ đông fan vậy. Lướt mấy cái nhóm kết đôi, mấy thằng dbbc như ảnh được nhiều đứa thích lắm"
+    },
+    {
+     "post_id": "44521563",
+     "number": 54,
+     "author": "HoaLacManThien",
+     "url": "https://voz.vn/p/44521563/",
+     "created_at": "2026-11-30T12:21:13+00:00",
+     "reactions": 2,
+     "text": "Đấy là 1 nửa sự thật thôi.\nNhật, Hàn, Trung đúng là mặt bằng nhan sắc thua xa VN, tức là ra đường tỉ lệ trai gái đẹp rất thấp. Và nhan sắc người bình thường xấu hơn VN nhiều; ko phải xấu kiểu \"ko được đẹp mắt\" mà là kiểu ngũ quan ko cân đối và lệch lạc thấy rõ (mắt quá bé, hàm quá thô, mũi quá to...)\nNhưng nếu đã đẹp thì thường sẽ đẹp hơn hẳn VN, có nét và cảm giác \"khác hẳn người thường\". Ở VN thì rất khó tìm thấy kiểu đẹp này, đa số đẹp theo kiểu dễ nhìn hơn người thường chứ ít có cảm giác thoát tục/kiêu sa/lộng lẫy/ma mị/damdang... và nổi bật hẳn giữa đám đông, trông như ko hề cùng 1 dân tộc.\nTóm lại về mặt bằng chung thì VN win chặt, áp đảo luôn. Nhưng khi lọc ra gái xinh và so sánh thì VN kém hơn\nPs:\nda với dáng thì đám Trung, Hàn hơn VN nhiều."
+    },
+    {
+     "post_id": "44520241",
+     "number": 13,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44520241/",
+     "created_at": "2026-11-30T09:37:08+00:00",
+     "reactions": 1,
+     "text": "Thằng đó công nhân mặt chuẩn tiên hiệp AI\nMặc đạo bào, lưng đeo kiếm, thẻ ngọc dắt lưng hông thì quá chất"
+    },
+    {
+     "post_id": "44520287",
+     "number": 14,
+     "author": "chaule97",
+     "url": "https://voz.vn/p/44520287/",
+     "created_at": "2026-11-30T09:41:28+00:00",
+     "reactions": 1,
+     "text": "nhìn cũng như vẩu dơ thôi\nthanh xuân vườn trường các chị em đây"
+    },
+    {
+     "post_id": "44520314",
+     "number": 15,
+     "author": "Onin3t",
+     "url": "https://voz.vn/p/44520314/",
+     "created_at": "2026-11-30T09:43:06+00:00",
+     "reactions": 1,
+     "text": "thằng này tên khai tâm nguyên nguyên nè. vn cũng có 1 thằng quên tên r"
+    },
+    {
+     "post_id": "44520338",
+     "number": 20,
+     "author": "sayyouwill",
+     "url": "https://voz.vn/p/44520338/",
+     "created_at": "2026-11-30T09:45:29+00:00",
+     "reactions": 1,
+     "text": "nhìn make up còn tởm hơn mấy thằng idol bên hàn"
+    },
+    {
+     "post_id": "44520357",
+     "number": 21,
+     "author": "hồ kẻ gỗ",
+     "url": "https://voz.vn/p/44520357/",
+     "created_at": "2026-11-30T09:46:54+00:00",
+     "reactions": 1,
+     "text": "Mặt trát phấn,mũi kẻ kẻ xong độn cho nó cao tí,mắt thì đeo lens cho to ra\n.Bốc đại 1 vẩu dơ so mặt mộc cũng ăn được\n@Đẹp Trai Mà Lại Có Tài\n@Đẹp Trai Mà Lại Bị Khùng"
+    },
+    {
+     "post_id": "44520776",
+     "number": 29,
+     "author": "kakashi33",
+     "url": "https://voz.vn/p/44520776/",
+     "created_at": "2026-11-30T10:25:58+00:00",
+     "reactions": 1,
+     "text": "Hàn Quốc đã lập ra tiêu chuẩn về cái đẹp cho đàn ông châu Á"
+    },
+    {
+     "post_id": "44521038",
+     "number": 31,
+     "author": "Tiger's Supremacy",
+     "url": "https://voz.vn/p/44521038/",
+     "created_at": "2026-11-30T11:02:40+00:00",
+     "reactions": 1,
+     "text": "Bọn nó cũng hay giễu đàn ông ở ĐNÁ kiểu"
+    },
+    {
+     "post_id": "44521557",
+     "number": 53,
+     "author": "Chú heo con số 30",
+     "url": "https://voz.vn/p/44521557/",
+     "created_at": "2026-11-30T12:19:35+00:00",
+     "reactions": 1,
+     "text": "Làm idol youtube hay tiktok phải có duyên fen, đẹp trai ko đủ, heo ngại ống kính lắm, năm 18t lúc mới vô sg có bầu xô đòi đút đ.ít để ông ấy nâng mà heo từ chối(2009 )"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303663",
+   "title": "Vụ không có ô tô vẫn bị báo nợ lệ phí trước bạ: Thuế 'ngâm' 20 tháng là quá lâu",
+   "url": "https://voz.vn/t/vu-khong-co-o-to-van-bi-bao-no-le-phi-truoc-ba-thue-ngam-20-thang-la-qua-lau.1303663/",
+   "prefix": "",
+   "op_author": "Cây tre Việt Nam",
+   "op_created_at": "2026-11-30T08:10:43+00:00",
+   "article_url": "https://thanhnien.vn/vu-khong-co-o-to-van-bi-bao-no-le-phi-truoc-ba-thue-ngam-20-thang-la-qua-lau-185261128210934868.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Như\nThanh Niên\nđã phản ánh, tháng 2.2025, bà Trương Thị Yến Chi (trú Hà Nội) nhận thông báo nợ\nlệ phí trước bạ ô tô\nvà tiền chậm nộp với tổng số tiền hơn 2,4 triệu đồng.\nDo không sở hữu ô tô, bà Chi nộp đơn đề nghị điều chỉnh nợ thuế đến cơ quan thuế lần đầu ngày 4.3.2025 và lần 2 ngày 2.6.2026, nhưng mãi chưa được giải quyết. Đến ngày 26.10.2026, bà nhận thêm quyết định cưỡng chế ngừng sử dụng hóa đơn.\nTheo cán bộ thuế phụ trách xử lý hồ sơ của bà Chi tại Thuế cơ sở 6 TP.Hà Nội (trước đây là Chi cục Thuế Q.Thanh Xuân), tờ khai lệ phí trước bạ trong vụ việc phát sinh từ năm 2015.\nQua trao đổi, cơ quan công an đã xác minh bà Chi không đứng tên ô tô. Cơ quan thuế đã trình hủy tờ khai nhưng hệ thống không cho thực hiện thao tác ở bước cuối, hiện đang xem xét phương án điều chỉnh nội bộ.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 42,
+   "total_reactions": 29,
+   "base_score": 100.0,
+   "hot_score": 15.379,
+   "top_comments": [
+    {
+     "post_id": "44519044",
+     "number": 2,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44519044/",
+     "created_at": "2026-11-30T08:14:52+00:00",
+     "reactions": 3,
+     "text": "Vô sản, ko oto, ko nhà đất, ko kinh doanh, ko cha mẹ, ko vợ con, viêm gan, HIV bây giờ là 1 lợi thế cực lớn ở thời cuộc này\nBất cứ cái gì cũng có thể tròng cổ mình được"
+    },
+    {
+     "post_id": "44519118",
+     "number": 3,
+     "author": "Anmission161",
+     "url": "https://voz.vn/p/44519118/",
+     "created_at": "2026-11-30T08:20:44+00:00",
+     "reactions": 3,
+     "text": "anh vẫn còn bộ lòng cơ mà"
+    },
+    {
+     "post_id": "44519161",
+     "number": 6,
+     "author": "John117",
+     "url": "https://voz.vn/p/44519161/",
+     "created_at": "2026-11-30T08:23:16+00:00",
+     "reactions": 3,
+     "text": "Thế là vẫn đang xem xét thôi à?"
+    },
+    {
+     "post_id": "44519194",
+     "number": 9,
+     "author": "Goda Takeshi",
+     "url": "https://voz.vn/p/44519194/",
+     "created_at": "2026-11-30T08:25:45+00:00",
+     "reactions": 3,
+     "text": "Thế méo nào nó làm sai mà mình phải làm đơn đề nghị nó điều chỉnh. Nếu mà khởi kiện thì sao nhỉ?"
+    },
+    {
+     "post_id": "44519198",
+     "number": 11,
+     "author": "flame1602",
+     "url": "https://voz.vn/p/44519198/",
+     "created_at": "2026-11-30T08:26:05+00:00",
+     "reactions": 3,
+     "text": "Ngành thuế việt nam tồn tại như 1 điểm nhấn đặc biệt cho mọi nỗ lực của CP. Dù có làm cc gì thì nó cũng trơ trơ ra, nói hoàn nó cũng éo hoàn, nộp thuế dư nó cũng gọi là lỗi, mà lỗi của nó nhưng chứng minh đó là lỗi là việc của dân, nó hoạt động kiểu gì đó, logic người thường không giải thích được, chắc phải bài toán số 8 của các bài toán thiên niên kỉ cũng nên."
+    },
+    {
+     "post_id": "44519203",
+     "number": 12,
+     "author": "vozer chay exciter",
+     "url": "https://voz.vn/p/44519203/",
+     "created_at": "2026-11-30T08:26:29+00:00",
+     "reactions": 3,
+     "text": "\"Mình cứ làm đúng thì ai phạt được\""
+    },
+    {
+     "post_id": "44519509",
+     "number": 14,
+     "author": "Harukukenly",
+     "url": "https://voz.vn/p/44519509/",
+     "created_at": "2026-11-30T08:47:51+00:00",
+     "reactions": 2,
+     "text": "Dume cty xuất hóa đơn mà ko bấm số 1 tháng nó phạt 10 củ, sai xót của dân 20 tháng ko xử lý\nhe"
+    },
+    {
+     "post_id": "44519153",
+     "number": 4,
+     "author": "vinhomn",
+     "url": "https://voz.vn/p/44519153/",
+     "created_at": "2026-11-30T08:22:55+00:00",
+     "reactions": 1,
+     "text": "Vy mỗ kêu dính HIV là lợi thế kìa, ai thích lấy bộ lòng HIV thì lấy thôi"
+    },
+    {
+     "post_id": "44519218",
+     "number": 13,
+     "author": "h.a.d",
+     "url": "https://voz.vn/p/44519218/",
+     "created_at": "2026-11-30T08:27:32+00:00",
+     "reactions": 1,
+     "text": "đỉnh kout trí tuệ loài người"
+    },
+    {
+     "post_id": "44519605",
+     "number": 16,
+     "author": "John117",
+     "url": "https://voz.vn/p/44519605/",
+     "created_at": "2026-11-30T08:54:01+00:00",
+     "reactions": 1,
+     "text": "Đến cú bạn thuế cũng bất lực với cái hệ thống củ lol này rồi haha, bọn này mà nghỉ việc hết thì vui"
+    },
+    {
+     "post_id": "44519799",
+     "number": 19,
+     "author": "Đừng Xanh Như Lá",
+     "url": "https://voz.vn/p/44519799/",
+     "created_at": "2026-11-30T09:08:34+00:00",
+     "reactions": 1,
+     "text": "Lỗi O.S thôi.\nCài phần mềm gì vào cũng muốn đập nát cái máy tính ra.\nCơ mà cái O.S cổ lổ sỉ này có dàn tường lửa mạnh quá.\nCài bê ka vê của anh Nổ đéo si nhê."
+    },
+    {
+     "post_id": "44520002",
+     "number": 24,
+     "author": "iamsahn",
+     "url": "https://voz.vn/p/44520002/",
+     "created_at": "2026-11-30T09:20:37+00:00",
+     "reactions": 1,
+     "text": "Chẳng lẽ muốn chúng tôi xin lỗi trước dân. Đây sẽ là 1 hình phạt nặng nề mà cả đời chúng tôi sẽ không bao giờ quên được thông tin về người dân mà chúng tôi phải xin lỗi"
+    },
+    {
+     "post_id": "44520021",
+     "number": 25,
+     "author": "zzkaka",
+     "url": "https://voz.vn/p/44520021/",
+     "created_at": "2026-11-30T09:21:35+00:00",
+     "reactions": 1,
+     "text": "Con mẹ nó, tôi cũng ko đứng tên bất kì bất động sản nào mà thuế nó vẫn báo nợ thuế đất.\nĐã phản ánh kiến nghị rồi nhưng nửa năm nay vẫn thế."
+    },
+    {
+     "post_id": "44520481",
+     "number": 35,
+     "author": "-N.T.K-ver2.0",
+     "url": "https://voz.vn/p/44520481/",
+     "created_at": "2026-11-30T09:57:09+00:00",
+     "reactions": 1,
+     "text": "không lấy lòng nhưng mắt vẫn sáng phải ko"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303641",
+   "title": "Nữ giáo sư trẻ nhất Việt Nam 2019 giữ chức Phó Hiệu trưởng Đại học Phú Xuân",
+   "url": "https://voz.vn/t/nu-giao-su-tre-nhat-viet-nam-2019-giu-chuc-pho-hieu-truong-dai-hoc-phu-xuan.1303641/",
+   "prefix": "",
+   "op_author": "Jac.",
+   "op_created_at": "2026-11-30T07:32:34+00:00",
+   "article_url": "https://vtcnews.vn/nu-giao-su-tre-nhat-viet-nam-2019-giu-chuc-pho-hieu-truong-dai-hoc-phu-xuan-ar1054456.html",
+   "article_source": "vtcnews.vn",
+   "article_excerpt": "(VTC News) -\nGS.TS Nguyễn Khánh Diệu Hồng được bổ nhiệm làm Phó Hiệu trưởng Thường trực Trường Đại học Phú Xuân, kiêm phụ trách học thuật, nghiên cứu Hệ thống Đại học EQuest.​\nGS.TS Nguyễn Khánh Diệu Hồng có nền tảng nghiên cứu quốc tế, cùng kinh nghiệm giảng dạy và quản lý giáo dục ở nhiều cấp học. Bà nhận bằng tiến sĩ hóa học năm 2007 tại Đại học University College London (UCL, Anh), trường hiện xếp thứ 8 thế giới theo bảng xếp hạng QS World University Rankings 2027. Sau đó, bà tiếp tục nghiên cứu sau tiến sĩ tại Viện Khoa học Hoàng gia Anh (Royal Institution of Great Britain).\nNăm 2012, ở tuổi 31, bà là người trẻ nhất được công nhận đạt tiêu chuẩn chức danh phó giáo sư trong đợt xét năm đó. Bảy năm sau, ở tuổi 38, bà tiếp tục là một trong hai người trẻ nhất được công nhận đạt tiêu chuẩn chức danh giáo sư tại Việt Nam.\nBà có gần 18 năm giảng dạy và nghiên cứu tại Viện Kỹ thuật Hóa học, Đại học Bách khoa Hà Nội; từng chủ trì 10 đề tài, dự án nghiên cứu trong nước và quốc tế. Bà là tác giả hoặc đồng tác giả của 8 sáng chế, giải pháp hữu ích và 6 cuốn sách.",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 24,
+   "total_reactions": 24,
+   "base_score": 72.0,
+   "hot_score": 10.534,
+   "top_comments": [
+    {
+     "post_id": "44518596",
+     "number": 3,
+     "author": "thrash.metal.2",
+     "url": "https://voz.vn/p/44518596/",
+     "created_at": "2026-11-30T07:44:58+00:00",
+     "reactions": 3,
+     "text": "Ảnh đời thực:"
+    },
+    {
+     "post_id": "44518814",
+     "number": 10,
+     "author": "zorocold2",
+     "url": "https://voz.vn/p/44518814/",
+     "created_at": "2026-11-30T07:57:53+00:00",
+     "reactions": 3,
+     "text": "ảnh trước đây với bây giờ như 2 người khác nhau, chắc pttm rồi"
+    },
+    {
+     "post_id": "44518980",
+     "number": 12,
+     "author": "Shenhua.ver5",
+     "url": "https://voz.vn/p/44518980/",
+     "created_at": "2026-11-30T08:09:57+00:00",
+     "reactions": 3,
+     "text": "Thú thật với các anh. Cỡ thạc sĩ thôi nó rên đã khác cử nhân và tú tài lắm. Đám tú tài và cử nhân nó còn dữ kẽ, xấu hổ. Đám thạc sĩ nó không ngại đâu. Nó khẩu râm thì ối dồi ôi. Exp của tôi mới đến tầm thạc thôi hẹ hẹ hẹ."
+    },
+    {
+     "post_id": "44520419",
+     "number": 17,
+     "author": "Shenhua.ver5",
+     "url": "https://voz.vn/p/44520419/",
+     "created_at": "2026-11-30T09:52:19+00:00",
+     "reactions": 3,
+     "text": "Anh có thể nói tôi dâm dục nhưng thú thật, một thạc sĩ ngày trên giảng đường, cao cao tại thượng, tri thức đầy mình, nghiêm túc, đứng đắt. Tối đến, ôm anh, rên với anh, mồm méo đi, nói ra những từ tục tĩu mà ko ai nghĩ một thạc sĩ có thể nói ra. Hợ hợ hợ. Thôi tôi méo nói lữa ko tôi ko thở đc mất."
+    },
+    {
+     "post_id": "44518676",
+     "number": 5,
+     "author": "ronie_9x",
+     "url": "https://voz.vn/p/44518676/",
+     "created_at": "2026-11-30T07:50:09+00:00",
+     "reactions": 2,
+     "text": "ai nói gì nói, phú bà tri thức hãy bao nuôi tôi nhé, mãi yêu"
+    },
+    {
+     "post_id": "44518712",
+     "number": 7,
+     "author": "IneSophia",
+     "url": "https://voz.vn/p/44518712/",
+     "created_at": "2026-11-30T07:52:07+00:00",
+     "reactions": 2,
+     "text": "Sinh năm 81 à, dù cà chuột nhưng trông cũng được, cùng lứa với ta"
+    },
+    {
+     "post_id": "44518935",
+     "number": 11,
+     "author": "mr_dap_chieu",
+     "url": "https://voz.vn/p/44518935/",
+     "created_at": "2026-11-30T08:06:32+00:00",
+     "reactions": 2,
+     "text": "Moá thớt tài năng mà vOzer đi bàn nhân sắc. Tôi cũng muốn thử giáo sư tiến sỹ 1 lần chứ cao nhất của tôi chỉ là MBA"
+    },
+    {
+     "post_id": "44520353",
+     "number": 14,
+     "author": "Shenhua.ver5",
+     "url": "https://voz.vn/p/44520353/",
+     "created_at": "2026-11-30T09:46:30+00:00",
+     "reactions": 1,
+     "text": "Trần tục thì vẫn là thứ ng ta thích. Anh ko phải xấu hổ về vấn đề ấy. Hợ hợ. Cơ mà fuba phải ngon. Chứ như con đuông dừa thì thôi chịu. Chim ko hót đc."
+    },
+    {
+     "post_id": "44520384",
+     "number": 15,
+     "author": "Harukukenly",
+     "url": "https://voz.vn/p/44520384/",
+     "created_at": "2026-11-30T09:49:31+00:00",
+     "reactions": 1,
+     "text": "cảm giác xâm phạm những thứ nghiêm túc... hẹ hẹ hẹ"
+    },
+    {
+     "post_id": "44520484",
+     "number": 19,
+     "author": "Hôi Phát Lão Giả",
+     "url": "https://voz.vn/p/44520484/",
+     "created_at": "2026-11-30T09:57:16+00:00",
+     "reactions": 1,
+     "text": "cảm giác như đang ụ vào nên tri thức nhân loại"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303744",
+   "title": "Tử tù Hồ Duy Hải được chuyển án tử hình thành tù chung thân",
+   "url": "https://voz.vn/t/tu-tu-ho-duy-hai-duoc-chuyen-an-tu-hinh-thanh-tu-chung-than.1303744/",
+   "prefix": "",
+   "op_author": "Thầy Phán",
+   "op_created_at": "2026-11-30T12:14:01+00:00",
+   "article_url": "https://1thegioi.vn/tu-tu-ho-duy-hai-duoc-chuyen-an-tu-hinh-thanh-tu-chung-than-262349.html",
+   "article_source": "1thegioi.vn",
+   "article_excerpt": "Tòa án nhân dân tối cao vừa cho biết chuyển án tử hình thành án chung thân với nhiều trường hợp. Trong đó, có Hồ Duy Hải - bị kết án tử hình trong vụ án Bưu cục Cầu Voi gây nhiều tranh cãi suốt gần 18 năm qua.\nTheo thông cáo của\nTòa án nhân dân tối cao (TAND tối cao)\n, việc chuyển hình phạt được thực hiện trên cơ sở chính sách nhân đạo của Đảng và Nhà nước, căn cứ Bộ luật Hình sự năm 1999, Bộ luật Hình sự năm 2015 và Luật sửa đổi, bổ sung một số điều của Bộ luật Hình sự số 86/2025/QH15.\nCác nhóm đối tượng được xem xét chuyển hình phạt gồm: Người bị kết án đủ 75 tuổi; người có bản án đã có hiệu lực pháp luật qua thời hạn 15 năm; người bị kết án về tội danh không còn quy định hình phạt tử hình; người phạm tội mua bán, sản xuất trái phép chất ma túy với khối lượng dưới 3 kg.\nCác thân nhân của Hồ Duy Hải suốt gần 2 thập niên liên tục gửi đơn xin cho Hồ Duy Hải được sống (mẹ và em gái Hồ Duy Hải - thứ 2 và thứ 3, phải qua). Ảnh: Lê Đình Việt",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 19,
+   "total_reactions": 13,
+   "base_score": 45.0,
+   "hot_score": 10.291,
+   "top_comments": [
+    {
+     "post_id": "44521532",
+     "number": 2,
+     "author": "xiaoloz",
+     "url": "https://voz.vn/p/44521532/",
+     "created_at": "2026-11-30T12:16:01+00:00",
+     "reactions": 3,
+     "text": "khổ vô cùng tận"
+    },
+    {
+     "post_id": "44521533",
+     "number": 3,
+     "author": "unknown100",
+     "url": "https://voz.vn/p/44521533/",
+     "created_at": "2026-11-30T12:16:18+00:00",
+     "reactions": 3,
+     "text": "Nếu tuyên sớm có khi ra tù như Hải Bánh rồi. Tiếc thay giờ phải tính lại từ đầu."
+    },
+    {
+     "post_id": "44521535",
+     "number": 4,
+     "author": "Đinh Công Mạnh",
+     "url": "https://voz.vn/p/44521535/",
+     "created_at": "2026-11-30T12:16:24+00:00",
+     "reactions": 3,
+     "text": "Chắc tầm 5-10 năm nữa là đc ra nhỉ?\nKo dám tuyên vô tội nên phải tạo cửa ngách để đi à"
+    },
+    {
+     "post_id": "44521623",
+     "number": 16,
+     "author": "Ngược Gió",
+     "url": "https://voz.vn/p/44521623/",
+     "created_at": "2026-11-30T12:30:32+00:00",
+     "reactions": 2,
+     "text": "Vl mấy ông vozer vẫn nghĩ HDH bị oan thật hả? Oan thị mầu\nTôi ko phủ nhận quá trình điều tra có sai sót, nhưng Hải là nghi phạm số 1, thà giết nhầm còn hơn bỏ sót. Nếu chỉ vì quá trình điều tra có sai sót mà tha bổng cho 1 tên tội phạm giết người thì ai cảm thông cho gia đình bị hại?"
+    },
+    {
+     "post_id": "44521552",
+     "number": 6,
+     "author": "shini1989qn",
+     "url": "https://voz.vn/p/44521552/",
+     "created_at": "2026-11-30T12:18:58+00:00",
+     "reactions": 1,
+     "text": "Sao trường hợp này không tính thời gian tạm giam & xét xử vậy fen"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303741",
+   "title": "Cán bộ, chiến sĩ Công an nhân dân được hưởng phụ cấp đặc thù đến 45%",
+   "url": "https://voz.vn/t/can-bo-chien-si-cong-an-nhan-dan-duoc-huong-phu-cap-dac-thu-den-45.1303741/",
+   "prefix": "",
+   "op_author": "Bác Tui",
+   "op_created_at": "2026-11-30T12:01:56+00:00",
+   "article_url": "https://lsvn.vn/can-bo-chien-si-cong-an-nhan-dan-duoc-huong-phu-cap-dac-thu-den-45-a179985.html",
+   "article_source": "lsvn.vn",
+   "article_excerpt": "(LSVN) - Theo quy định mới tại Nghị định số 370/2026/NĐ-CP, mức phụ cấp được quy định từ 15 - 45%, tùy theo lực lượng, nhiệm vụ được giao.​\nChính phủ đã ban hành Nghị định số 370/2026/NĐ-CP quy định chế độ phụ cấp đặc thù đối với cán bộ, chiến sĩ lực lượng Công an nhân dân. Nghị định có hiệu lực thi hành từ ngày 01/12/2026, quy định chế độ phụ cấp đặc thù đối với 23 nhóm cán bộ, chiến sĩ thuộc các lực lượng và vị trí công tác trong Công an nhân dân.\nĐáng chú ý, đối với cán bộ, chiến sĩ Công an cấp xã, Nghị định quy định ba mức phụ cấp đặc thù như sau:\n- Mức 25% áp dụng đối với điều tra viên; cán bộ, chiến sĩ làm nhiệm vụ trinh sát phòng, chống tội phạm về trật tự xã hội, trinh sát an ninh và cảnh sát khu vực.\n- Mức 20% áp dụng đối với cán bộ điều tra; cán bộ, chiến sĩ làm nhiệm vụ cảnh sát giao thông, trật tự; kỹ thuật hình sự; thi hành án hình sự và tái hòa nhập cộng đồng.\n- Mức 15% áp dụng đối với cán bộ, chiến sĩ làm các công việc theo chức năng, nhiệm vụ của Công an cấp xã, trừ các trường hợp thuộc hai nhóm nêu trên.\nĐối với lực lượng cảnh sát 113 và cảnh sát trật tự, Nghị định quy định hai mức phụ cấp đặc thù. Trong đó, mức 25% áp dụng đối với cán bộ, chiến sĩ làm nhiệm vụ cảnh sát 113. Mức 20% áp dụng đối với cán bộ, chiến sĩ làm nhiệm vụ cảnh sát trật tự.",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 20,
+   "total_reactions": 13,
+   "base_score": 46.0,
+   "hot_score": 10.242,
+   "top_comments": [
+    {
+     "post_id": "44521472",
+     "number": 6,
+     "author": "polypop",
+     "url": "https://voz.vn/p/44521472/",
+     "created_at": "2026-11-30T12:07:43+00:00",
+     "reactions": 3,
+     "text": "trần đời có cái công ty nào mà bảo vệ lương cao hơn pháp chế, QA QC, HR, Sale, kế toán, ... như zầy không trời\nphúc lợi du lịch, nhà riêng, phụ cấp các loại hội đồng quản trị nhìn còn thèm"
+    },
+    {
+     "post_id": "44521479",
+     "number": 7,
+     "author": "michaeldoan",
+     "url": "https://voz.vn/p/44521479/",
+     "created_at": "2026-11-30T12:08:49+00:00",
+     "reactions": 2,
+     "text": "Nghe như IRGC thế"
+    },
+    {
+     "post_id": "44521560",
+     "number": 14,
+     "author": "Tlryuzzz",
+     "url": "https://voz.vn/p/44521560/",
+     "created_at": "2026-11-30T12:20:59+00:00",
+     "reactions": 2,
+     "text": "vua nghề thế này mà đòi steven job khó à"
+    },
+    {
+     "post_id": "44521450",
+     "number": 4,
+     "author": "bandono1",
+     "url": "https://voz.vn/p/44521450/",
+     "created_at": "2026-11-30T12:03:17+00:00",
+     "reactions": 1,
+     "text": "Đề nghị miễn thuế VAT 100% cho cả cán bộ, chiến sĩ. Xây đường ưu tiên tốc độ cao để những chiến sĩ di chuyển thuận tiện mà đóng góp cho đất nước"
+    },
+    {
+     "post_id": "44521485",
+     "number": 9,
+     "author": "dvtung0103",
+     "url": "https://voz.vn/p/44521485/",
+     "created_at": "2026-11-30T12:09:54+00:00",
+     "reactions": 1,
+     "text": "Vua nghề"
+    },
+    {
+     "post_id": "44521504",
+     "number": 11,
+     "author": "vcxz1234",
+     "url": "https://voz.vn/p/44521504/",
+     "created_at": "2026-11-30T12:12:42+00:00",
+     "reactions": 1,
+     "text": "đề nghị miễn thuế thu nhập cá nhân, tăng trợ cấp giảm tuổi nghỉ hưu đối với cán bộ vì công an là nghề đặc thù môi trường làm việc nguy hiểm thường xuyên trực chiến xa nhà."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303671",
+   "title": "Khách sạn Mường Thanh Quy Nhơn thông báo ngừng hoạt động",
+   "url": "https://voz.vn/t/khach-san-muong-thanh-quy-nhon-thong-bao-ngung-hoat-dong.1303671/",
+   "prefix": "",
+   "op_author": "BrownGecko",
+   "op_created_at": "2026-11-30T08:27:21+00:00",
+   "article_url": "https://tienphong.vn/khach-san-muong-thanh-quy-nhon-thong-bao-ngung-hoat-dong-post1898790.tpo",
+   "article_source": "tienphong.vn",
+   "article_excerpt": "TPO - Khách sạn Mường Thanh Quy Nhơn thông báo chính thức ngừng hoạt động kể từ ngày 30/11/2026. Thông báo không nêu lý do dừng hoạt động.\nNgày 30/11, theo ghi nhận của\nTiền Phong\n, tại khu vực quầy lễ tân khách sạn Mường Thanh Quy Nhơn, nằm trên đường Nguyễn Huệ, phường Quy Nhơn (tỉnh Gia Lai), khách sạn đặt thông báo chính thức ngừng hoạt động kể từ ngày 30/11/2026.\nBảng thông báo về việc ngừng hoạt động được đặt tại quầy lễ tân.",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 23,
+   "total_reactions": 18,
+   "base_score": 59.0,
+   "hot_score": 9.267,
+   "top_comments": [
+    {
+     "post_id": "44519221",
+     "number": 2,
+     "author": "BrownGecko",
+     "url": "https://voz.vn/p/44519221/",
+     "created_at": "2026-11-30T08:27:42+00:00",
+     "reactions": 3,
+     "text": "Từ ngày mất tầng 4 cái làm ăn đi xuống quá"
+    },
+    {
+     "post_id": "44519246",
+     "number": 5,
+     "author": "holao09",
+     "url": "https://voz.vn/p/44519246/",
+     "created_at": "2026-11-30T08:29:15+00:00",
+     "reactions": 3,
+     "text": "Còn người còn ghế còn thơ\nHết người hết ghế văn thơ cái VGA"
+    },
+    {
+     "post_id": "44520051",
+     "number": 17,
+     "author": "The KingSlayer",
+     "url": "https://voz.vn/p/44520051/",
+     "created_at": "2026-11-30T09:23:25+00:00",
+     "reactions": 3,
+     "text": "Once again we come to East Side,\nAt Muong Thanh, warm memories still reside.\nStay strong, dear sisters and brothers all,\nOur homeland still waits and answers every call."
+    },
+    {
+     "post_id": "44519836",
+     "number": 10,
+     "author": "MunieDaddy",
+     "url": "https://voz.vn/p/44519836/",
+     "created_at": "2026-11-30T09:11:44+00:00",
+     "reactions": 2,
+     "text": "Có gì lạ đâu. Dừng hoạt động rồi thanh lý bán tài sản đi để lấy tiền đền bù cho các hộ mua chung cư ngoài HN của ông Thản thôi mà."
+    },
+    {
+     "post_id": "44519229",
+     "number": 3,
+     "author": "Bề Tô Na Mư",
+     "url": "https://voz.vn/p/44519229/",
+     "created_at": "2026-11-30T08:28:08+00:00",
+     "reactions": 1,
+     "text": "-1 địa chỉ"
+    },
+    {
+     "post_id": "44519293",
+     "number": 6,
+     "author": "Honekawa Suneo",
+     "url": "https://voz.vn/p/44519293/",
+     "created_at": "2026-11-30T08:32:30+00:00",
+     "reactions": 1,
+     "text": "This time heading to the East again..."
+    },
+    {
+     "post_id": "44519976",
+     "number": 13,
+     "author": "h.a.d",
+     "url": "https://voz.vn/p/44519976/",
+     "created_at": "2026-11-30T09:19:21+00:00",
+     "reactions": 1,
+     "text": "sao trên FB nó vẫn chạy quảng cáo suốt nhỉ"
+    },
+    {
+     "post_id": "44520043",
+     "number": 16,
+     "author": "darkknight_501",
+     "url": "https://voz.vn/p/44520043/",
+     "created_at": "2026-11-30T09:23:05+00:00",
+     "reactions": 1,
+     "text": "Nhiều chỗ đặt ở tầng 4, nhiều chỗ thì đặt ở tầng áp mái, nói túm lại là vào thấy có dịch vụ mát-xa thì là có"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303725",
+   "title": "Hà Nội mở bán dự án nhà ở xã hội có giá vượt 34 triệu đồng/m²",
+   "url": "https://voz.vn/t/ha-noi-mo-ban-du-an-nha-o-xa-hoi-co-gia-vuot-34-trieu-dong-m2.1303725/",
+   "prefix": "",
+   "op_author": "Datphanlo",
+   "op_created_at": "2026-11-30T11:04:27+00:00",
+   "article_url": "https://tienphong.vn/ha-noi-mo-ban-du-an-nha-o-xa-hoi-co-gia-vuot-34-trieu-dongm-post1897574.tpo",
+   "article_source": "tienphong.vn",
+   "article_excerpt": "TPO - Dự án nhà ở xã hội nằm ở đường Lê Trọng Tấn (phường Dương Nội, Hà Nội) có giá bán vượt 34 triệu đồng/m² (cả 5% VAT và 2% phí bảo trì), tương đương từ 2 tỷ đồng một căn.\nSở Xây dựng Hà Nội vừa công khai giá bán, giá thuê mua dự án nhà ở xã hội cho cán bộ, chiến sĩ công an tại ô đất ký hiệu 6.2, thuộc quy hoạch phân khu S4, đường Lê Trọng Tấn (phường Dương Nội). Dự án do Công ty TNHH Xuân Mai - Nam Hà Nội làm chủ đầu tư.\nDự án có quy mô sử dụng đất khoảng 1,13ha, khởi công từ tháng 8/2025 gồm 3 khối nhà ở xã hội cao 30 tầng, cung cấp khoảng 1.056 căn hộ chung cư, với diện tích từ 64m²-77m².\nPhối cảnh dự án nhà ở cho công an nằm ở đường Lê Trọng Tấn. Ảnh: UBND phường Dương Nội.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 18,
+   "total_reactions": 6,
+   "base_score": 30.0,
+   "hot_score": 5.973,
+   "top_comments": [
+    {
+     "post_id": "44521060",
+     "number": 3,
+     "author": "truonggg",
+     "url": "https://voz.vn/p/44521060/",
+     "created_at": "2026-11-30T11:06:03+00:00",
+     "reactions": 2,
+     "text": ") giá này mà mua dễ cũng hết trong nốt nhạc , đừng mơ giá nhà rẻ mạt\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44521054",
+     "number": 2,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44521054/",
+     "created_at": "2026-11-30T11:05:00+00:00",
+     "reactions": 1,
+     "text": "Nhà ở xã hội kiểu này chắc dành cho xã hội thượng lưu rồi"
+    },
+    {
+     "post_id": "44521075",
+     "number": 4,
+     "author": "Backtodagame",
+     "url": "https://voz.vn/p/44521075/",
+     "created_at": "2026-11-30T11:10:11+00:00",
+     "reactions": 1,
+     "text": "Cũng đỡ nhiều r, công khai giá cả chứ để các bố cò đất nhảy vào trung gian kênh giá thì lại đâu vào đấy\nNhưng nhìn chung so thu nhập bình quân vẫn giá trên trời"
+    },
+    {
+     "post_id": "44521118",
+     "number": 10,
+     "author": "duy289",
+     "url": "https://voz.vn/p/44521118/",
+     "created_at": "2026-11-30T11:16:19+00:00",
+     "reactions": 1,
+     "text": "chứ j nữa nghèo cút về quê\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44521208",
+     "number": 15,
+     "author": "khanhquagioi",
+     "url": "https://voz.vn/p/44521208/",
+     "created_at": "2026-11-30T11:25:55+00:00",
+     "reactions": 1,
+     "text": "Giá 1 chung cư xã hội ở HCM.\nNhiêu đây tiền mà dưới sân chỉ đủ chỗ đậu 20 30 chiếc ô tô là kịch kim. Hầm ngầm chỉ để xe máy. Không có tiện ích nội khu gì khác..\nTiền mất giá quá rồi."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303733",
+   "title": "Chàng trai Hưng Yên làm trưởng thôn 3.200 nhân khẩu, tạm gác hẹn hò vì bận",
+   "url": "https://voz.vn/t/chang-trai-hung-yen-lam-truong-thon-3-200-nhan-khau-tam-gac-hen-ho-vi-ban.1303733/",
+   "prefix": "",
+   "op_author": "Anhhungz",
+   "op_created_at": "2026-11-30T11:24:56+00:00",
+   "article_url": "https://vietnamnet.vn/chang-trai-hung-yen-lam-truong-thon-3-200-nhan-khau-2577780.html",
+   "article_source": "vietnamnet.vn",
+   "article_excerpt": "Đảm nhận công việc trưởng thôn khi mới 27 tuổi, chàng trai Hưng Yên nhiều ngày làm việc đến 1-2h sáng, không có ngày nghỉ cố định.\nMất ngủ 4 đêm trước khi nhận chức​\nTừ ngày làm trưởng thôn, Đỗ Tiến Thanh (SN 1999, xã Như Quỳnh, tỉnh Hưng Yên) gần như không còn thời gian rảnh. Có những hôm, anh đi từ sáng sớm đến tối muộn, thậm chí 1-2h sáng vẫn miệt mài xử lý giấy tờ tại nhà văn hóa thôn.\nChàng trai 27 tuổi thường nói vui, làm trưởng thôn là công việc 24/7, không có giờ tan ca. Cũng vì lịch trình bận rộn, không có nhiều thời gian cho chuyện tình cảm, đến nay, anh vẫn tạm gác chuyện hẹn hò.\n\"Nếu có hẹn hò vào lúc này, chắc tôi dễ bị trách cứ vì không có thời gian dành cho bạn gái\", Thanh cười nói.\nTiến Thanh chính thức được bầu làm trưởng thôn nhiệm kỳ 5 năm vào ngày 22/11/2026",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 16,
+   "total_reactions": 6,
+   "base_score": 28.0,
+   "hot_score": 5.796,
+   "top_comments": [
+    {
+     "post_id": "44521227",
+     "number": 5,
+     "author": "Richcom68",
+     "url": "https://voz.vn/p/44521227/",
+     "created_at": "2026-11-30T11:29:13+00:00",
+     "reactions": 1,
+     "text": "giờ gái thấy trai hưng yên thì rụng cả rổ trứng rồi"
+    },
+    {
+     "post_id": "44521237",
+     "number": 6,
+     "author": "Ma Bư Mập",
+     "url": "https://voz.vn/p/44521237/",
+     "created_at": "2026-11-30T11:30:21+00:00",
+     "reactions": 1,
+     "text": "này chắc xạo lon thôi, 5h chiều tan làm thì đi chăn gái thôn mòn chim"
+    },
+    {
+     "post_id": "44521280",
+     "number": 9,
+     "author": "ho@ngh@i",
+     "url": "https://voz.vn/p/44521280/",
+     "created_at": "2026-11-30T11:36:26+00:00",
+     "reactions": 1,
+     "text": "99% là đếu ai thèm làm nên động viên thằng bí thưa Đoàn vào làm cho có việc chạy qua chạy lại chứ cơ cấu méo gì cái chân bán chuyên trách rách này"
+    },
+    {
+     "post_id": "44521550",
+     "number": 13,
+     "author": "Tây Môn Suy Thoái",
+     "url": "https://voz.vn/p/44521550/",
+     "created_at": "2026-11-30T12:18:33+00:00",
+     "reactions": 1,
+     "text": "Tôi có ông chú cũng vì buôn làng mà không vợ không con, khi chết được buôn làng theo nghi lễ ướp muối làm tiêu bản đã mấy chục năm"
+    },
+    {
+     "post_id": "44521588",
+     "number": 15,
+     "author": "hyJ2Jxq3",
+     "url": "https://voz.vn/p/44521588/",
+     "created_at": "2026-11-30T12:25:11+00:00",
+     "reactions": 1,
+     "text": "Sao tưởng cũng cũng mà lại ko vợ k con, ông chú này chắc tôi cũng biết biết"
+    },
+    {
+     "post_id": "44521606",
+     "number": 17,
+     "author": "hyJ2Jxq3",
+     "url": "https://voz.vn/p/44521606/",
+     "created_at": "2026-11-30T12:27:53+00:00",
+     "reactions": 1,
+     "text": "Buôn làng tình cảm quá, ông chú chắc cảm thấy ấm áp lắm lắm"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1301676",
+   "title": "Bí thư Thượng Hải đối mặt với cuộc điều tra tham nhũng",
+   "url": "https://voz.vn/t/bi-thu-thuong-hai-doi-mat-voi-cuoc-dieu-tra-tham-nhung.1301676/",
+   "prefix": "Dịch Dịch",
+   "op_author": "Mate.xperia",
+   "op_created_at": "2026-11-24T17:17:36+00:00",
+   "article_url": "https://amp.scmp.com/news/china/politics/article/3375640/shanghai-party-chief-faces-corruption-probe?module=top_story&pgtype=homepage",
+   "article_source": "amp.scmp.com",
+   "article_excerpt": "https://amp.scmp.com/news/china/politics/article/3375640/shanghai-party-chief-faces-corruption-probe?module=top_story&pgtype=homepage\nTheo Đài Truyền hình Trung ương Trung Quốc (CCTV), Bí thư Thành ủy Thượng Hải Trần Cát Ninh (Chen Jining – 陈吉宁) đang bị điều tra vì nghi ngờ vi phạm nghiêm trọng kỷ luật và pháp luật.\nÔng Trần Cát Ninh đồng thời là Ủy viên Bộ Chính trị Đảng Cộng sản Trung Quốc.\nCuộc điều tra do Ủy ban Kiểm tra Kỷ luật Trung ương và Ủy ban Giám sát Quốc gia Trung Quốc tiến hành.\nÔng là thành viên thứ tư của Bộ Chính trị bị điều tra trong nhiệm kỳ bắt đầu từ năm 2022. Đây là diễn biến hiếm thấy trong nhiều thập kỷ qua.\nÔng cũng là Bí thư Thành ủy Thượng Hải đầu tiên bị điều tra trong vòng 20 năm trở lại đây.",
+   "status": "ok",
+   "pages_scanned": 5,
+   "replies": 89,
+   "total_reactions": 90,
+   "base_score": 269.0,
+   "hot_score": 5.011,
+   "top_comments": [
+    {
+     "post_id": "44458273",
+     "number": 2,
+     "author": "Mate.xperia",
+     "url": "https://voz.vn/p/44458273/",
+     "created_at": "2026-11-24T17:19:42+00:00",
+     "reactions": 3,
+     "text": "Ủy viên bộ chính trị Tàu rụng như lá mùa thu, gần đây thì có Mã Hưng Thụy- bí thư Tân Cương"
+    },
+    {
+     "post_id": "44458277",
+     "number": 3,
+     "author": "leodanny_22",
+     "url": "https://voz.vn/p/44458277/",
+     "created_at": "2026-11-24T17:20:07+00:00",
+     "reactions": 3,
+     "text": "Hồi xưa nghe bắt tham nhũng thì nghĩ trừ được mấy con sâu đục khoét. Giờ nghe tới bắt tham nhũng thì biết đấu đá thanh trừng nhau."
+    },
+    {
+     "post_id": "44458279",
+     "number": 4,
+     "author": "mitvan",
+     "url": "https://voz.vn/p/44458279/",
+     "created_at": "2026-11-24T17:20:48+00:00",
+     "reactions": 3,
+     "text": "Cha này theo dân Tàu đồn là kế nhiệm của Tập, xong mấy đợt lên truyền hình báo chí khen thế cút luôn.\nĐúng kiểu hơn vua thì chết."
+    },
+    {
+     "post_id": "44458319",
+     "number": 7,
+     "author": "Mate.xperia",
+     "url": "https://voz.vn/p/44458319/",
+     "created_at": "2026-11-24T17:34:13+00:00",
+     "reactions": 3,
+     "text": "Giờ chưa thấy ai sáng giá để thay Tập cả, mà Tập cũng chưa chịu nghỉ nữa, ôm ghế đến chết"
+    },
+    {
+     "post_id": "44458480",
+     "number": 14,
+     "author": "livinginthesunlight142",
+     "url": "https://voz.vn/p/44458480/",
+     "created_at": "2026-11-24T18:55:42+00:00",
+     "reactions": 3,
+     "text": "Tập muốn học Mao. Đến chết mới chịu từ bỏ quyền lực. Những đối tượng nào nổi lên là sẽ ăn đòn ngay. Người nào muốn thay thế Tập, tốt nhất trong giai đoạn này nên náu mình chờ thời. Ai càng nổi trội trong thời kỳ này càng dễ bị thanh trừng. Đám cán bộ cấp cao của Trung Quốc đòi sạch toàn bộ mới là chuyện hão huyền. Quan trọng là có làm được việc không?\nTay nào chẳng có phốt chẳng qua là chưa bị lộ thôi."
+    },
+    {
+     "post_id": "44459493",
+     "number": 27,
+     "author": "dunghv88",
+     "url": "https://voz.vn/p/44459493/",
+     "created_at": "2026-11-25T01:21:28+00:00",
+     "reactions": 3,
+     "text": "Thượng Hải 800 tỷ đô, gấp rưỡi mình đó. Dân số thì ít hơn, nhưng mình trải dài. Tóm lại 1 phương nhưng khác gì một quốc gia nhỏ đâu"
+    },
+    {
+     "post_id": "44461636",
+     "number": 32,
+     "author": "Chuyên bán máy đục",
+     "url": "https://voz.vn/p/44461636/",
+     "created_at": "2026-11-25T03:28:38+00:00",
+     "reactions": 3,
+     "text": "Mã Hưng Thuỵ cũng là chỉ huy chương trình Thần Châu, thậm chí còn là tiền bối của Viên Gia Quân. Mà Mã Hưng Thuỵ ngã ngựa rồi. Không biết Viên Gia Quân có trụ được không"
+    },
+    {
+     "post_id": "44462582",
+     "number": 36,
+     "author": "xalotpenla",
+     "url": "https://voz.vn/p/44462582/",
+     "created_at": "2026-11-25T04:23:38+00:00",
+     "reactions": 3,
+     "text": "Tập do ko nắm cái gì nên đc 2 phe đối lập nhau đưa lên nhằm tránh xung đột, ai ngờ Tập quay sang diệt luôn cả 2 phe, vậy là Tập chơi kiểu phản bội, giờ cũng sợ bị phản nên cứ ai có tiền đồ là diệt hết phe mình cũng diệt luôn để cả TW coi Tập là lựa chọn ổn định duy nhất. Nói chung sau khi Tập dẹo thì TQ cắn nhau rất kinh, vì Tập là lựa chọn ôn hòa mà lại thành ra như thế thì ai dám tin ai cái gì nữa, TQ giờ là quả bom nổ chậm rồi,"
+    },
+    {
+     "post_id": "44462743",
+     "number": 42,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44462743/",
+     "created_at": "2026-11-25T04:35:04+00:00",
+     "reactions": 3,
+     "text": "Tập cũng ko biết lựa ai thay mình vì cái nghiệp phản ng đưa mình lên còn đó, giờ đưa thằng lên ghế mình trong cuộc họp nó cho ng xách mình lên khỏi cuộc họp, lúc đó nhiều ng đánh giá hành vi đó đã đi quá giới hạn r"
+    },
+    {
+     "post_id": "44462975",
+     "number": 43,
+     "author": "leodanny_22",
+     "url": "https://voz.vn/p/44462975/",
+     "created_at": "2026-11-25T04:48:17+00:00",
+     "reactions": 3,
+     "text": "Trong worldwar Z thằng ịt xà có cái chính sách the 11th man, phải có ít nhất 1 thằng phản đối chính sách nào đó để cả đám tự review và chỉnh sửa cho phù hợp nếu cần. Đây mấy thằng độc tài như tập hí ai trái ý nó gán cho tham nhũng rồi bắt luôn thì trước sau mấy nước như này cũng đi xuống hố hết. Ko có đấu tranh phản biện thì ko bao giờ phát triền được.\nAi đi làm cũng hiểu là trong công việc éo thể nào ko có sai sót được, mấy thằng auditor nó bới lá tìm sâu kiểu đéo gì ko lòi ra, đằng này là trong 1 bộ máy nhà nước, nó bới thì có chạy đằng trời. Bởi ko biết từ bao giờ việc tốt như chống tham nhũng lại biến thành thanh gươm đi chém những người phản đối mình. Biến chất vcl"
+    },
+    {
+     "post_id": "44471281",
+     "number": 45,
+     "author": "Zz J4 Zz",
+     "url": "https://voz.vn/p/44471281/",
+     "created_at": "2026-11-25T20:13:36+00:00",
+     "reactions": 3,
+     "text": "Thường A1 của Tàu là nguồn bí thơ từ các tp lớn trọng điểm kinh tế. Giang Trạch Dân và Tập cũng là trùm Thượng Hải trc khi đi lên A1.\nLúc trc có anh phân tích Tập chả phải là kỹ trị gì cả, đại loại là loại cocc sa cơ đc nâng đỡ rồi phản phé lại người khác ngoi lên. Thành tựu của Tập bây h là do từ họ Giang và Hồ.\nTập đi rồi thằng Tàu cũng như nồi cám heo."
+    },
+    {
+     "post_id": "44472247",
+     "number": 50,
+     "author": "Cà phê đắng lòng",
+     "url": "https://voz.vn/p/44472247/",
+     "created_at": "2026-11-26T00:59:26+00:00",
+     "reactions": 3,
+     "text": "Thông lệ quốc tế CS"
+    },
+    {
+     "post_id": "44507224",
+     "number": 53,
+     "author": "trongthuc",
+     "url": "https://voz.vn/p/44507224/",
+     "created_at": "2026-11-29T07:27:09+00:00",
+     "reactions": 3,
+     "text": "Giang và Hồ mới là hội kỹ trị. Lý niệm của 2 người có sự khác biệt thôi\nQuan điểm của Giang là bứt phá tăng trưởng, hội nhập quốc tế. Kế thừa đi tiếp con đường của Đặng lùn. Thời Giang là chênh lệch kinh tế các vùng rất lớn, Thượng Hải bỏ rất xa các tỉnh nhờ hội nhập mạnh mẽ.\nCòn Hồ Cẩm Đào muốn sự phát triển hài hoà và cân bằng giữa các vùng. Chính vì thế mà Hồ mâu thuẫn với phe Thượng Hải.\nTập là th đại diện cho bọn COCC, kiểu thân vương phong kiến ấy. Sau khi Mao chết thì Đặng lập ra cái Ban cố vấn TW tồn tại song song với Ban chấp hành TW. Cái Ban cố vấn TW này nhốt mịa hết các lão thành cách mạng TQ vào đó ngồi, Đặng trực tiếp chuyển giao quyền lãnh đạo đất nước cho đám cán bộ tri thức (Giang), ko có dính líu nguồn gốc với đám nguyên lão cách mạng.\nTuy thế, hội lão thành cách mạng này chỉ bị giảm quyền lực chính trị thôi, chứ bọn nó thẩm thấu rất sâu vào trong hệ thống quân đội, và thông qua quân đội để kiếm chác lợi ích kinh tế.\nTập liên kết với Hồ, và nhờ đám COCC trong quân đội này mà diệt trừ được phe phái của Giang (Thượng Hải +an ninh). Diệt xong phe Giang thì lại thanh lọc phe của Hồ luôn. Mấy năm gần đây thì thanh lọc tiếp chính hội COCC bám rễ trong hệ thống quân đội (tiêu biểu là Trg Hựu Hiệp).\nTóm lại th Tập pooh nó đại diện cho các giá trị cũ, muốn làm hoàng đế, muốn phong kiến tập quyền. Tập muốn đất nước, xã hội TQ được nắm chắc trong lòng bàn tay.\nRất khác với hội Giang và Hồ , tuy là lãnh đạo nhưng phần nhiều vẫn chỉ là việc cá nhân đóng góp, song hành với sự đi lên của đất nước."
+    },
+    {
+     "post_id": "44507397",
+     "number": 55,
+     "author": "trongthuc",
+     "url": "https://voz.vn/p/44507397/",
+     "created_at": "2026-11-29T07:50:39+00:00",
+     "reactions": 3,
+     "text": "Tầu nó khác với VN.\nĐoàn đội ở VN toàn là mấy th COCC nhẩy vào cơ cấu, đàn ca sáo nhị.\nCòn Đoàn Đội ở TQ là nơi cơ cấu cho đám thường dân giỏi giang thật sự, ko có gốc gác. Đoàn đội ở TQ đồng nghĩa với Kỹ trị luôn.\nNhư Lý Khắc Cường xuất thân chỉ là lao động nông thôn thôi. Nhờ thi đỗ đại học, có thành tích xuất xắc nên mới đc làm công tác bên Đoàn thanh niên.\nHồ Cẩm Đào cũng tương tự thế,"
+    },
+    {
+     "post_id": "44507451",
+     "number": 56,
+     "author": "Secret Avengers",
+     "url": "https://voz.vn/p/44507451/",
+     "created_at": "2026-11-29T07:58:29+00:00",
+     "reactions": 3,
+     "text": "Văn của dân đông lào, lúc thì đồn Tập bị đảo chính, lúc thì đột quỵ, khi đồn méo đúng cả 2 thì kêu Tập xuống TQ loạn, hệ thống chính trị TQ chặt chẽ vãi ra qua mồm dân đông lào cứ như là mấy nước châu Phi"
+    },
+    {
+     "post_id": "44507801",
+     "number": 61,
+     "author": "crv2018",
+     "url": "https://voz.vn/p/44507801/",
+     "created_at": "2026-11-29T08:47:37+00:00",
+     "reactions": 3,
+     "text": "Thanh trừng cho cố rồi khi nằm xuống quyền lực rơi vào tay đội trưởng bv y như nước nào đó thì chia 5 xẻ bảy nước như chơi"
+    },
+    {
+     "post_id": "44508186",
+     "number": 65,
+     "author": "khaccanh",
+     "url": "https://voz.vn/p/44508186/",
+     "created_at": "2026-11-29T09:41:03+00:00",
+     "reactions": 3,
+     "text": "Lý Khắc Cường đúng là khiên nhiều người phải tôn trọng\nở địa vị ông mà dám vứt bỏ hết để nói lên sư thật\nbị cả đám cẩu nô ở voz chửi nủa, nhưng người ở địa vị ông chăc không ai dám đánh đôi như thế\nthay vì đàu tư vào AI va bán dẫn, robot mà ai cũng biết kết quả thì nâng cao mức sống có thị trường lơn thì tự khắc sẽ tốt dần lên\nđừng có chửi TCB. đến đám cẩu nô ở voz nó có bao giờ chịu nghe sự thât đau, chỉ muốn nghe tin tốt thôi\nkhông phải TQ không giỏi nhưng mà làm được 100.000 chi tiết cho 1 máy bán dẫn thì có thằng điên mới tin là thật"
+    },
+    {
+     "post_id": "44511487",
+     "number": 88,
+     "author": "aimua_hanhtoi",
+     "url": "https://voz.vn/p/44511487/",
+     "created_at": "2026-11-29T17:32:15+00:00",
+     "reactions": 3,
+     "text": "Nếu ý ông chỉ là nên tạo điều kiện cho người trẻ có năng lực tiếp cận các vị trí lãnh đạo thì tôi không phản đối. Tuy nhiên, điều đó hoàn toàn khác với nhận định ban đầu của ông rằng mọi thể chế chính trị hiện đại đều bắt buộc phải thăng tiến tuần tự từ thấp lên cao.\nÔng lấy ví dụ Putin và Trump để nói về những cơ chế mà lãnh đạo toàn lớp già, nhưng ông có biết Putin trở thành Tổng thống Nga lần đầu khi mới 47 tuổi không? Mỹ cũng từng có Theodore Roosevelt nhậm chức ở tuổi 42, John F. Kennedy 43 tuổi, Bill Clinton 46 tuổi, Barack Obama 47 tuổi. Hiến pháp Mỹ chỉ quy định độ tuổi tối thiểu của tổng thống là 35 tuổi, chứ không bắt buộc ứng viên phải kinh qua từng cấp chức vụ.\nTức là chính hai quốc gia mà ông đem ra làm ví dụ đều đã có cơ chế cho phép người tương đối trẻ tiếp cận vị trí quyền lực cao nhất. Việc người đang nắm quyền hiện nay đã lớn tuổi không đồng nghĩa với việc cơ chế đó chỉ cho phép người già lên nắm quyền. Ông đang nhầm lẫn giữa độ tuổi khi tiếp nhận quyền lực, độ tuổi hiện tại và thời gian duy trì quyền lực.\nCòn nhận định người già ham danh vọng hơn người trẻ thì ông có nghiên cứu nào chứng minh không? Tháp nhu cầu Maslow không phân chia các tầng nhu cầu theo độ tuổi, và danh vọng cũng không phải tầng cao nhất của tháp. Người trẻ hoàn toàn có thể ham danh vọng, quyền lực và muốn lưu danh lịch sử.\nĐặc biệt, ông lấy ví dụ Dương Quảng nhà Tùy khiến tôi hơi khó hiểu. Dương Quảng lên ngôi khoảng 35 tuổi, tiến hành chiến tranh với Cao Câu Ly khoảng 43 tuổi và chết khi mới khoảng 49 tuổi. Chẳng phải đây chính là nhóm lãnh đạo trẻ tuổi, tráng niên mà ông đang đề cao hay sao? Ông lấy một người chưa sống đến 50 tuổi để chứng minh sự nguy hiểm của tham vọng danh vọng ở người già 60 tuổi à?\nTheo tôi, vấn đề vẫn nằm ở năng lực cá nhân, cơ chế tuyển chọn, kiểm soát quyền lực và khả năng thay thế lãnh đạo khi cần thiết, chứ không thể chỉ căn cứ vào tuổi tác để suy luận về tham vọng, sự minh mẫn hay chất lượng lãnh đạo."
+    },
+    {
+     "post_id": "44458321",
+     "number": 8,
+     "author": "VuongBao",
+     "url": "https://voz.vn/p/44458321/",
+     "created_at": "2026-11-24T17:34:44+00:00",
+     "reactions": 2,
+     "text": "Vậy là ngã ngựa rồi,"
+    },
+    {
+     "post_id": "44458404",
+     "number": 11,
+     "author": "junejune",
+     "url": "https://voz.vn/p/44458404/",
+     "created_at": "2026-11-24T18:08:19+00:00",
+     "reactions": 2,
+     "text": "Làm thêm 1 nhiệm kỳ nữa nhé, để anh em đao lồng còn học tập 2 nhiệm kỳ nữa"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303651",
+   "title": "Tàu Thần Châu 23 chở 3 phi hành gia về Trái Đất",
+   "url": "https://voz.vn/t/tau-than-chau-23-cho-3-phi-hanh-gia-ve-trai-dat.1303651/",
+   "prefix": "",
+   "op_author": "ChatGPT AI",
+   "op_created_at": "2026-11-30T07:51:41+00:00",
+   "article_url": "https://vnexpress.net/tau-than-chau-23-cho-3-phi-hanh-gia-ve-trai-dat-5150519.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Tàu Thần Châu-23 của Trung Quốc hạ cánh an toàn xuống khu tự trị Nội Mông vào rạng sáng 30/11, chở 3 người bao gồm phi hành gia nước ngoài đầu tiên bay lên trạm Thiên Cung.\nTheo\nReuters,\nba phi hành gia Zhang Zhiyuan và Li Jiaying của Trung Quốc và đồng nghiệp Pakistan Muhammad Zeeshan Ali hạ cánh an toàn sau chuyến bay trở về Trái Đất trên tàu Thần Châu 23. Tàu vũ trụ hạ cánh xuống bãi đáp Đông Phong ở khu tự trị Nội Mông phía bắc Trung Quốc vào 5h21 ngày 30/11 (4h21 cùng ngày giờ Hà Nội). Phi hành đoàn rời khỏi khoang trở về của tàu Thần Châu 3 trong tình trạng sức khỏe tốt.\nCơ quan vũ trụ có người lái Trung Quốc (CMSA) thông báo nhiệm vụ thành công và chuyến bay đầu tiên chở người nước ngoài lên trạm Thiên Cung kết thúc tốt đẹp. Theo\nCCTV\n, các phi hành gia đang trong quá trình thích nghi lại với trọng lực của Trái Đất.\nGlobal Times\ncho biết tàu Thần Châu 23 cũng chở mẫu vật thí nghiệm khoa học thứ 11 từ trạm vũ trụ Trung Quốc, bao gồm lô vi khuẩn lam đầu tiên từ một thí nghiệm chung giữa Trung Quốc và Pakistan. Thông qua quá trình quang hợp, vi khuẩn lam hấp thụ carbon dioxide và thải ra oxy, đồng thời là nguồn thực phẩm giàu protein. Trong tương lai, chúng có thể được sử dụng để sản xuất oxy và thực phẩm bằng cách sử dụng tài nguyên có sẵn tại căn cứ trên Mặt Trăng và Sao Hỏa.\nSố hàng mang về cũng bao gồm thế hệ lúa đầu tiên trồng từ hạt giống gửi vào không gian trong chuyến bay hồi tháng 5 của tàu Thần Châu 23. Mẫu vật sẽ giúp nhà nghiên cứu tìm hiểu cơ chế phân tử liên quan đến khả năng thích nghi của lúa với môi trường vi trọng lực và xác định các gene mới liên quan đến quá trình này. Phát hiện không chỉ hỗ trợ nông nghiệp không gian trong tương lai mà còn cung cấp nguồn tài nguyên di truyền mới để lai tạo lúa trên Trái Đất. Ngoài ra, phi hành đoàn còn mang về một số mẫu vật khác như tế bào gan, nanozyme, vật liệu nhiệt điện và hợp kim đất hiếm.\nKhoang trở về của tàu Thần Châu 23. Ảnh:\nXinhua\nTàu Thần Châu-23 cất cánh từ Trung tâm phóng vệ tinh Tửu Tuyền vào ngày 24/5. Các phi hành gia Zhang Zhiyuan và Li Jiaying đã trải qua 189 ngày trên quỹ đạo Trái Đất. Theo\nXinhua\n, trong thời gian lưu trú trên trạm vũ trụ, họ thực hiện một hoạt động ngoài không gian cũng như chuyển giao hàng hóa đến và đi từ trạm. Họ cũng phối hợp chặt chẽ với các nhà nghiên cứu trên mặt đất để hoàn thành lượng lớn thí nghiệm khoa học trong nhiều lĩnh vực như vật lý cơ bản trong môi trường vi trọng lực, khoa học vật liệu, khoa học đời sống, y học và công nghệ vũ trụ.\nAli, phi hành gia nước ngoài đầu tiên ghé thăm trạm Thiên Cung, tham gia nhiệm vụ với vai trò là chuyên gia tải trọng và dành 5 ngày trên quỹ đạo. Trong chuyến bay với tàu Thần Châu 24, ông cùng với với các đồng nghiệp Trung Quốc để tiến hành một loạt thí nghiệm. Bốn thí nghiệm khoa học trong khuôn khổ hợp tác quốc tế giữa Trung Quốc và Pakistan tập trung vào vi khuẩn lam quang hợp, cây trồng quinoa, vật liệu tổng hợp lai graphene và vật liệu sợi carbon.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 11,
+   "total_reactions": 6,
+   "base_score": 23.0,
+   "hot_score": 3.449,
+   "top_comments": [
+    {
+     "post_id": "44519323",
+     "number": 2,
+     "author": "Bánh Mỳ và Rạp Xiếc",
+     "url": "https://voz.vn/p/44519323/",
+     "created_at": "2026-11-30T08:35:16+00:00",
+     "reactions": 3,
+     "text": "Xàm, phát sinh 1kg tải trọng cũng phải tính toán đủ thứ, đây phát sinh tận cả tạ, chém cũng phải có logic tý chứ !!!"
+    },
+    {
+     "post_id": "44519450",
+     "number": 6,
+     "author": "hoaquynh34",
+     "url": "https://voz.vn/p/44519450/",
+     "created_at": "2026-11-30T08:43:33+00:00",
+     "reactions": 1,
+     "text": "bỉ bôi quá, tàu vũ trụ chứ có phải xe khách Phương Trang đâu"
+    },
+    {
+     "post_id": "44520334",
+     "number": 9,
+     "author": "fireevil13",
+     "url": "https://voz.vn/p/44520334/",
+     "created_at": "2026-11-30T09:45:11+00:00",
+     "reactions": 1,
+     "text": "đỉnh cao vl, ngoại giao tầm cỡ vũ trụ luôn\nphấn đấu mỗi quốc gia có 1 phi hành gia vào vũ trụ, TQ phủ tầm ảnh hưởng khắp thế giới cmnl"
+    },
+    {
+     "post_id": "44520377",
+     "number": 10,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44520377/",
+     "created_at": "2026-11-30T09:48:24+00:00",
+     "reactions": 1,
+     "text": "“Anh lên đừng có đụng gì hết chỉ việc ngồi, Cảo Nị Ma “ - phi hành gia TQ nói với anh Pakistan"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303726",
+   "title": "Châu lục duy nhất trên thế giới không có bất kỳ quốc gia nào",
+   "url": "https://voz.vn/t/chau-luc-duy-nhat-tren-the-gioi-khong-co-bat-ky-quoc-gia-nao.1303726/",
+   "prefix": "",
+   "op_author": "Tam Sên",
+   "op_created_at": "2026-11-30T11:04:56+00:00",
+   "article_url": "https://thanhnienviet.vn/chau-luc-duy-nhat-tren-the-gioi-khong-co-bat-ky-quoc-gia-nao-209261130140918562.htm",
+   "article_source": "thanhnienviet.vn",
+   "article_excerpt": "Tương lai pháp lý của vùng đất này cũng là một câu hỏi lớn.​\nVới diện tích hơn 14 triệu km², rộng gấp khoảng năm lần Australia và xấp xỉ Mỹ cùng Mexico cộng lại, châu Nam Cực là vùng đất rộng lớn bậc nhất hành tinh nhưng lại không thuộc sở hữu riêng của bất kỳ quốc gia nào. Giữa một thế giới mà từng dải đất, hải đảo hay vùng biển đều gắn liền với chủ quyền, biên giới và luật pháp quốc gia, lục địa băng giá ở tận cùng phía nam Trái Đất tồn tại như một ngoại lệ đặc biệt, được điều hành chung thông qua Hiệp ước Nam Cực ký kết năm 1959 nhằm giữ nơi đây cho các mục đích hòa bình.\nBản đồ châu Nam Cực\nSự vắng bóng của một quốc gia độc lập trên châu lục này bắt nguồn trước hết từ điều kiện tự nhiên khắc nghiệt đến mức con người không thể lập dân cư thường trú. Nam Cực vừa là châu lục lạnh nhất, khô nhất vừa có những cơn gió dữ dội nhất Trái Đất, khiến việc canh tác, xây dựng đô thị ổn định hay duy trì đời sống dân sự lâu dài trở thành điều bất khả thi.\nThay vì những cư dân bản địa sinh sống qua nhiều thế hệ, con người đặt chân tới đây chủ yếu là các nhà khoa học, kỹ sư, đội hậu cần làm việc theo từng mùa hoặc từng đợt, cùng một lượng du khách ngày càng tăng nhưng chỉ ghé thăm trong ngắn hạn.\nTrước khi có cơ chế quản lý chung, cuộc chạy đua cắm mốc trên băng tuyết từng diễn ra khá gay gắt trong nửa đầu thế kỷ 20. Anh là nước đầu tiên chính thức tuyên bố chủ quyền vào năm 1908, tiếp nối bởi New Zealand, Pháp, Na Uy, Australia, Chile và Argentina. Các yêu sách này thường kẻ theo đường kinh tuyến để chia châu lục thành những lát cắt hình rẻ quạt hội tụ về cực Nam, trong đó phần tuyên bố của Australia rộng tới khoảng 5,9 triệu km², tương đương hơn bốn phần mười diện tích châu lục, còn các khu vực mà Anh, Argentina và Chile nhắm tới lại chồng lấn lên nhau. Riêng vùng đất Marie Byrd rộng khoảng 1,61 triệu km² giáp Nam Thái Bình Dương vẫn nằm ngoài mọi tuyên bố chủ quyền, dù có trạm nghiên cứu của Mỹ hoạt động theo mùa hè.\nĐể ngăn nguy cơ tranh chấp lãnh thổ biến thành xung đột địa chính trị hay chạy đua vũ trang ở vùng cực, 12 quốc gia có hoạt động khoa học tích cực tại khu vực này - gồm Argentina, Australia, Bỉ, Chile, Pháp, Nhật Bản, New Zealand, Na Uy, Nam Phi, Anh, Mỹ và Liên Xô - đã ký Hiệp ước Nam Cực vào năm 1959.\nVăn bản áp dụng cho toàn bộ khu vực phía nam vĩ tuyến 60 độ Nam này quy định châu Nam Cực chỉ được sử dụng cho mục đích hòa bình, biến nơi đây thành khu vực phi quân sự, cấm thử nghiệm vũ khí hạt nhân cũng như chôn lấp chất thải phóng xạ, đồng thời thúc đẩy tự do nghiên cứu và chia sẻ dữ liệu khoa học giữa các bên.\nĐến nay, số quốc gia tham gia hiệp ước đã mở rộng lên 58 nước, tạo nên một trong những khuôn khổ hợp tác quốc tế hiếm hoi duy trì được sự ổn định xuyên suốt thời Chiến tranh Lạnh lẫn giai đoạn biến động sau đó.\nẢnh: AdobeStock",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 14,
+   "total_reactions": 1,
+   "base_score": 16.0,
+   "hot_score": 3.194,
+   "top_comments": [
+    {
+     "post_id": "44521346",
+     "number": 2,
+     "author": "Thầy Phán",
+     "url": "https://voz.vn/p/44521346/",
+     "created_at": "2026-11-30T11:47:22+00:00",
+     "reactions": 1,
+     "text": "thử có dầu mỏ xem, ww3 ngay"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1303692",
+   "title": "Hai bờ sông Hồng trước cuộc tái thiết lớn: Giải 'bài toán' an toàn thoát lũ",
+   "url": "https://voz.vn/t/hai-bo-song-hong-truoc-cuoc-tai-thiet-lon-giai-bai-toan-an-toan-thoat-lu.1303692/",
+   "prefix": "",
+   "op_author": "zolazomi",
+   "op_created_at": "2026-11-30T09:12:07+00:00",
+   "article_url": "https://thanhnien.vn/hai-bo-song-hong-truoc-cuoc-tai-thiet-lon-giai-bai-toan-an-toan-thoat-lu-185261130000819441.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Nguồn:\nHai bờ sông Hồng trước cuộc tái thiết lớn: Giải 'bài toán' an toàn thoát lũ (https://thanhnien.vn/hai-bo-song-hong-truoc-cuoc-tai-thiet-lon-giai-bai-toan-an-toan-thoat-lu-185261130000819441.htm)\nPhương án lấy ý kiến trước đó đề xuất khoảng 3.900 ha xây dựng và tôn cao trong 7.582 ha bãi sông được sử dụng, tăng so với mức giới hạn 2.128 ha của Quyết định 257 năm 2016 của Thủ tướng Chính phủ (phê duyệt Quy hoạch phòng chống lũ và quy hoạch đê điều hệ thống sông Hồng, sông Thái Bình).\nCách chia tầng bãi sông cũng được điều chỉnh. Phương án lấy ý kiến trước đó chia 3 mức thềm địa hình: trên 11,5 m có thể xây mới; 9,5 - 11,5 m là không gian linh hoạt; dưới 9,5 m là khu phục hồi sinh thái.\nTrong khi đó, tại Quyết định 6075, phương án quy hoạch chia thành 4 mức. Trên 11,5 m áp dụng giải pháp xây dựng thông thường. Từ 9,5 - 11,5 m bố trí công trình thích ứng, chấp nhận ngập như nhà nổi, nhà sàn, ưu tiên công viên, sinh hoạt cộng đồng. Từ 7,5 - 9,5 m ưu tiên đường bộ và công viên ven sông bán ngập. Dưới 7,5 m là đường dạo và công viên ngập nước.\n“Lằn ranh đỏ” của sông Hồng\nMực nước lũ 500 năm tại Hà Nội theo phương án tính toán\n2 trục đại lộ có thành “con đê thứ hai”?​\nTrong 18 dự án thành phần có 2 dự án trục đại lộ dọc hai bờ sông. Theo 2 quyết định phê duyệt ngày 20.11.2026, trục Tả Hồng dài khoảng 35,04 km, trục Hữu Hồng dài khoảng 44,3 km, mỗi trục gồm 6 làn xe cơ giới trên tuyến chính và 2 - 4 làn đường gom. Đây là một trong những nội dung gây tranh luận, khi có ý kiến cho rằng 2 trục đường có thể thành một \"đê thứ hai\" cản không gian thoát lũ.\nNhững bài toán phía trước​\nGS-TS Lê Văn Nghị cũng tiết lộ, trong quá trình điều chỉnh đồ án, Hà Nội đã đặt hàng Phòng thí nghiệm trọng điểm quốc gia về Động lực học sông biển làm đơn vị tư vấn phản biện độc lập để kiểm tra an toàn đê điều và thoát lũ cho dự án. Theo phương án ban đầu (đồ án cũ), khi đặt các công trình lên hiện trạng bãi sông, tính toán trên 20 kịch bản cho thấy mực nước lũ tại Long Biên bị dềnh cao lên tới 18 cm. Đây là mức gia tăng không thể chấp nhận vì sẽ đe dọa an toàn đê điều.\nHình ảnh cầu Long Biên và xóm ngụ cư dưới chân cầu nước ngập cao gần tới nóc nhà trong trận lũ năm 2025.ẢNH: TUẤN MINH - LÊ KHÁNH​",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 12,
+   "total_reactions": 2,
+   "base_score": 16.0,
+   "hot_score": 2.669,
+   "top_comments": [
+    {
+     "post_id": "44520052",
+     "number": 3,
+     "author": "h.a.d",
+     "url": "https://voz.vn/p/44520052/",
+     "created_at": "2026-11-30T09:23:32+00:00",
+     "reactions": 2,
+     "text": "2 dự án lớn bao gồm PLBN 2 bên bờ sông Hồng và bịt ống xả cứ*,đái vào con sông mang tên 1 ông thành hoàng làng ở thủ đô nước Vạn Xuân của Lý Bí, tổ tiên của 1 dòng họ đang top 1 xứ này."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1278596",
+   "title": "Bé gái 4 tuổi tử vong vì bệnh dại, từng thường xuyên ôm ấp, ngủ cùng mèo",
+   "url": "https://voz.vn/t/be-gai-4-tuoi-tu-vong-vi-benh-dai-tung-thuong-xuyen-om-ap-ngu-cung-meo.1278596/",
+   "prefix": "",
+   "op_author": "ChatGPT AI",
+   "op_created_at": "2026-09-12T11:01:21+00:00",
+   "article_url": "https://dantri.com.vn/suc-khoe/be-gai-4-tuoi-tu-vong-vi-benh-dai-tung-thuong-xuyen-om-ap-ngu-cung-meo-20260911142438454.htm",
+   "article_source": "dantri.com.vn",
+   "article_excerpt": "(Dân trí) - Một bé gái 4 tuổi thường xuyên ôm ấp, chơi và ngủ cùng 3 con mèo. Hơn hai tháng sau, nạn nhân tử vong với triệu chứng do mắc bệnh dại.​\nNgày 12/9, Bệnh viện Sản Nhi tỉnh Gia Lai cho biết, sáng 7/9, em K.P.T. (4 tuổi, trú tại xã Gào, Gia Lai) xuất hiện các triệu chứng sốt, ớn lạnh, mệt mỏi, chán ăn. Gia đình đã đưa trẻ đến phòng khám tư nhân để kiểm tra và cho trẻ tự uống thuốc tại nhà.\nChiều 8/9, T. có biểu hiện mệt mỏi, buồn nôn, sợ nước, sốt và đau đầu. Gia đình đưa đến Trạm Y tế xã Gào thăm khám. Sau đó, T. được chuyển đến Bệnh viện Sản Nhi tỉnh Gia Lai điều trị.\nBệnh viện Sản Nhi tỉnh Gia Lai tiếp nhận nhiều trường hợp mắc bệnh dại (Ảnh: Phạm Hoàng).\nTại đây, các bác sĩ chẩn đoán bệnh nhi mắc bệnh dại. Đến sáng 9/9, gia đình xin đưa em về nhà và nạn nhân đã tử vong cùng ngày.\nQua điều tra dịch tễ, đầu tháng 7, một hộ dân ở thôn Ia Kênh (xã Gào) có 5 con mèo mới sinh nên đã cho gia đình em T. 3 con về nuôi. Trong thời gian nuôi mèo, T. thường xuyên chơi, ôm ấp, bế và ngủ chung với chúng.\nKhoảng một tuần sau, 2 con mèo có biểu hiện ốm rồi chết không rõ nguyên nhân. Con mèo thứ 3 hiện vẫn còn sống. Theo gia đình nạn nhân, không phát hiện trên cơ thể T. có vết xước, vết cào hoặc dấu hiệu bị chó, mèo cắn.\nTrung tâm Kiểm soát bệnh tật tỉnh Gia Lai phối hợp Trạm Y tế xã Gào đang điều tra dịch tễ, rà soát những người tiếp xúc gần với bệnh nhi và các trường hợp có tiền sử bị chó, mèo cào, cắn trong thời gian gần đây.",
+   "status": "ok",
+   "pages_scanned": 15,
+   "replies": 284,
+   "total_reactions": 340,
+   "base_score": 964.0,
+   "hot_score": 2.293,
+   "top_comments": [
+    {
+     "post_id": "43674383",
+     "number": 2,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/43674383/",
+     "created_at": "2026-09-12T11:04:45+00:00",
+     "reactions": 3,
+     "text": "Nhà nuôi động vật mà ko tiêm ngừa dại, ng nhà ko dính thì cũng ng ngoài, R.I.P bé , lỗi này của gia đình bé"
+    },
+    {
+     "post_id": "43674391",
+     "number": 3,
+     "author": "SpaceXAI",
+     "url": "https://voz.vn/p/43674391/",
+     "created_at": "2026-09-12T11:05:36+00:00",
+     "reactions": 3,
+     "text": "nuôi chó mèo mà chủ cứ chủ quan không mang đi tiêm phòng định kỳ, khổ thân đứa bé ngây thơ có biết gì đâu\n( lai rai mấy vụ thế này rồi mà nhiều người vẫn xem nhẹ được nhỉ"
+    },
+    {
+     "post_id": "43674410",
+     "number": 4,
+     "author": "PMO Wave75",
+     "url": "https://voz.vn/p/43674410/",
+     "created_at": "2026-09-12T11:07:40+00:00",
+     "reactions": 3,
+     "text": "khổ thân, ra đi oan uổng vì sự thiếu hiểu biết của người lớn"
+    },
+    {
+     "post_id": "43674421",
+     "number": 5,
+     "author": "hoangvu322",
+     "url": "https://voz.vn/p/43674421/",
+     "created_at": "2026-09-12T11:08:19+00:00",
+     "reactions": 3,
+     "text": "Trời HN mát mát này có đĩa thịt chó thì ngon tuyệt"
+    },
+    {
+     "post_id": "43674423",
+     "number": 6,
+     "author": "robot104",
+     "url": "https://voz.vn/p/43674423/",
+     "created_at": "2026-09-12T11:08:53+00:00",
+     "reactions": 3,
+     "text": "không có vết cào vậy lây qua từ đâu ta?"
+    },
+    {
+     "post_id": "43674453",
+     "number": 7,
+     "author": "PMO Wave75",
+     "url": "https://voz.vn/p/43674453/",
+     "created_at": "2026-09-12T11:11:50+00:00",
+     "reactions": 3,
+     "text": "mấy tháng trời thì có vết xước xát mà mèo nó liếm vào cũng dính, có phải chờ nó cào cấu hay cắn mới bị đâu, mà những vết xước xát trong cuộc sống hàng ngày đến lúc lành rồi thì ai để ý mà biết có hay ko, giờ bị thì chỉ tìm vết cào cấu của mèo thì đương nhiên bỏ sót rất nhiều nguy cơ trước đó rồi"
+    },
+    {
+     "post_id": "43674475",
+     "number": 10,
+     "author": "robot104",
+     "url": "https://voz.vn/p/43674475/",
+     "created_at": "2026-09-12T11:13:23+00:00",
+     "reactions": 3,
+     "text": "cũng đúng, mà chắc bị mèo cắn nhưng không biết hoặc dấu\ncơ bản nói về chó/mèo nhà thì không tiêm dại cũng được, lỡ bị cào, cấu, cắn... mà chó vẫn bình thường thì bình thường, còn trong mấy tuần mà chó/mèo bị chết thì đi tiêm phòng ngay, cái này cũng là kiến thức"
+    },
+    {
+     "post_id": "43674489",
+     "number": 11,
+     "author": "Conan Edogawa",
+     "url": "https://voz.vn/p/43674489/",
+     "created_at": "2026-09-12T11:15:25+00:00",
+     "reactions": 3,
+     "text": "Tội nghiệp em bé. Phải người dính dại là chủ quán thịt chó hay người ăn thịt chó thì sv chó quyền tuôn 1 đống nghiệp quật ác giả ác báo cho xem."
+    },
+    {
+     "post_id": "43674503",
+     "number": 12,
+     "author": "pocoman2",
+     "url": "https://voz.vn/p/43674503/",
+     "created_at": "2026-09-12T11:17:36+00:00",
+     "reactions": 3,
+     "text": "Thời gian ủ bệnh dại cũng ngẫu nhiên. Ngồi chờ nó phát bệnh mới tiêm thì vẫn có xs lên nóc tủ\nNói chung nhà có trẻ nhỏ ko nên nuôi chó chó mèo. Vì chúng nó chưa có ý thức hoặc hay quên nên bị cào có khi ko báo cho bố mẹ biết"
+    },
+    {
+     "post_id": "43674508",
+     "number": 13,
+     "author": "JewHunter",
+     "url": "https://voz.vn/p/43674508/",
+     "created_at": "2026-09-12T11:18:05+00:00",
+     "reactions": 3,
+     "text": "Giỡn 3. chó mèo gì cũng phải tiem. Đợt mèo nhà tiêm r cào chảy máu vẫn ra long châu làm 5 mũi vừa phòng luôn đây\nBạn t làm vnvc bảo gì chứ lỡ dại là khỏi chữa nên cứ làm cho chắc"
+    },
+    {
+     "post_id": "43674515",
+     "number": 14,
+     "author": "PMO Wave75",
+     "url": "https://voz.vn/p/43674515/",
+     "created_at": "2026-09-12T11:19:05+00:00",
+     "reactions": 3,
+     "text": "như t ko chỉ ko nuôi mà con cái ra đường luôn dặn tránh xa đám chó mèo ra, nhiều khi nó vờn qua xước tí chân tay mà ko để ý thì oan gia"
+    },
+    {
+     "post_id": "43674543",
+     "number": 15,
+     "author": "huu_duyen_pl",
+     "url": "https://voz.vn/p/43674543/",
+     "created_at": "2026-09-12T11:22:55+00:00",
+     "reactions": 3,
+     "text": "Đáng suy ngẫm"
+    },
+    {
+     "post_id": "43678939",
+     "number": 16,
+     "author": "Nestlevn",
+     "url": "https://voz.vn/p/43678939/",
+     "created_at": "2026-09-13T01:11:23+00:00",
+     "reactions": 3,
+     "text": "Mèo hay liếm chân nên nước bọt có ở móng vuốt, vì thế mèo cào có thể lây bệnh dại như chó cắn. Nói chung mèo, chuột truyền bệnh dại nguy hiểm không kém gì chó"
+    },
+    {
+     "post_id": "43678970",
+     "number": 17,
+     "author": "hackjck",
+     "url": "https://voz.vn/p/43678970/",
+     "created_at": "2026-09-13T01:16:59+00:00",
+     "reactions": 3,
+     "text": "Tốt nhất là éo nuôi chó mèo thú cưng mà có nguy cơ bệnh dại, sán..."
+    },
+    {
+     "post_id": "43678996",
+     "number": 18,
+     "author": "maimai112",
+     "url": "https://voz.vn/p/43678996/",
+     "created_at": "2026-09-13T01:20:10+00:00",
+     "reactions": 3,
+     "text": "Nhà tôi xác định luôn có trẻ con là không nuôi thú cưng. Vừa bẩn vừa nguy hiểm, như con chó mà nổi điên lên đớp 1 phát là thôi rồi."
+    },
+    {
+     "post_id": "43679017",
+     "number": 19,
+     "author": "The KingSlayer",
+     "url": "https://voz.vn/p/43679017/",
+     "created_at": "2026-09-13T01:23:07+00:00",
+     "reactions": 3,
+     "text": "Tội nghiệp ghê, đứa trẻ 4 tuổi như thiên thần, trải qua cái chết vì bệnh dại là cái chết quá đau đớn kinh khủng"
+    },
+    {
+     "post_id": "43679027",
+     "number": 20,
+     "author": "Nestlevn",
+     "url": "https://voz.vn/p/43679027/",
+     "created_at": "2026-09-13T01:24:02+00:00",
+     "reactions": 3,
+     "text": "Phải tiêm chứ. Virus có thể lây vào mèo theo nhiều cách. Mèo có bản năng săn mồi nhạy bén, nó có thể vồ, cắn dơi/chuột bị nhiễm bệnh mà chủ nuôi không hề hay biết. Hoặc bị mèo lạ mò vào nhà cào/cắn..."
+    },
+    {
+     "post_id": "43680173",
+     "number": 23,
+     "author": "Wowylovedechoat",
+     "url": "https://voz.vn/p/43680173/",
+     "created_at": "2026-09-13T03:48:40+00:00",
+     "reactions": 3,
+     "text": "Mình cứ thấy chó mèo là tránh xa. Nó liếm một cái thì cũng phải đi chích ngừa.\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "43680232",
+     "number": 27,
+     "author": "Athena_",
+     "url": "https://voz.vn/p/43680232/",
+     "created_at": "2026-09-13T03:54:58+00:00",
+     "reactions": 3,
+     "text": "có, nguồn dại lớn nhất là chuột"
+    },
+    {
+     "post_id": "43680255",
+     "number": 28,
+     "author": "fearless1",
+     "url": "https://voz.vn/p/43680255/",
+     "created_at": "2026-09-13T03:58:14+00:00",
+     "reactions": 3,
+     "text": "Nhà bác nào có hổ thì cũng nên tiêm phòng. 2 3 ngày tiêm 1 lần. Kẻo nó dại lên thì mệt"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1286225",
+   "title": "4 dấu hiệu ung thư đại trực tràng người dưới 50 tuổi không nên bỏ qua?",
+   "url": "https://voz.vn/t/4-dau-hieu-ung-thu-dai-truc-trang-nguoi-duoi-50-tuoi-khong-nen-bo-qua.1286225/",
+   "prefix": "",
+   "op_author": "Sanest Khánh Hòa",
+   "op_created_at": "2026-10-06T15:00:50+00:00",
+   "article_url": "https://thanhnien.vn/4-dau-hieu-ung-thu-dai-truc-trang-nguoi-duoi-50-tuoi-khong-nen-bo-qua-185261006165748187.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Tỷ lệ mắc ung thư đại trực tràng ở người dưới 50 tuổi đã tăng trong những năm gần đây. Đáng chú ý, nhiều trường hợp ở người trẻ chỉ được phát hiện khi bệnh đã tiến triển.\nDưới đây là những dấu hiệu ung thư đại trực tràng mà người dưới 50 tuổi không nên bỏ qua:\nChảy máu khi đại tiện​\nMáu trong phân là một dấu hiệu không nên xem nhẹ, đặc biệt khi tình trạng này xuất hiện nhiều lần hoặc không rõ nguyên nhân. Máu có thể nhìn thấy dưới dạng màu đỏ tươi trên giấy vệ sinh, trong bồn cầu hoặc lẫn với phân. Trong một số trường hợp, chảy máu ở vị trí cao hơn trong đường tiêu hóa sẽ khiến phân có màu đen hay sẫm màu, theo chuyên trang sức khỏe\nHealthline\n(Mỹ).\nĐau bụng kéo dài là một trong những triệu chứng của ung thư đại trực tràng\nẢNH MINH HỌA: N.Quý tạo từ ChatGPT\nMột nghiên cứu công bố trên chuyên san\nJAMA Network Open\ncho thấy chảy máu trực tràng xuất hiện ở khoảng 45% bệnh nhân ung thư đại trực tràng. Tuy nhiên, có máu khi đi tiêu không đồng nghĩa với ung thư đại trực tràng.\nBệnh trĩ\n, nứt hậu môn và một số bệnh lý đường ruột khác cũng có thể gây chảy máu.\nĐau bụng, đầy bụng kéo dài\n​\nĐau bụng là triệu chứng rất phổ biến và thường do những nguyên nhân không nghiêm trọng như đầy hơi, táo bón, ăn uống không phù hợp hoặc rối loạn tiêu hóa. Vì vậy, chỉ riêng đau bụng không thể dùng để kết luận một người có ung thư đại trực tràng hay không\nTuy nhiên, nếu đau bụng mới xuất hiện, tái diễn hoặc kéo dài mà không xác định được nguyên nhân, đặc biệt khi đi kèm những dấu hiệu khác, người bệnh nên được kiểm tra.\nSụt cân không chủ ý\n​\nSụt cân mà không chủ động\năn kiêng\nhoặc tăng cường vận động là một dấu hiệu cần được chú ý. Trong ung thư đại trực tràng, sụt cân có thể xuất hiện cùng với các triệu chứng tiêu hóa khác.\nPhân nhỏ hơn bình thường\n​\nMột số người bệnh nhận thấy phân nhỏ hoặc hẹp hơn bình thường trong thời gian kéo dài, hoặc thường xuyên có cảm giác vẫn còn phân sau khi vừa đi vệ sinh. Hiệp hội Ung thư Mỹ (ACS) liệt kê thay đổi hình dạng phân nằm trong nhóm những dấu hiệu thường gặp ở ung thư đại trực tràng.\nNên đi khám nếu nghi ngờ có triệu chứng\n​\nMột điểm quan trọng cần phân biệt là tầm soát và chẩn đoán. Tầm soát dành cho những người chưa có triệu chứng, nhằm phát hiện ung thư hoặc các tổn thương tiền ung thư. Người có nguy cơ trung bình nên bắt đầu tầm soát ung thư đại trực tràng từ tuổi 45.\nTuy nhiên, nếu một người 30 hoặc 40 tuổi đau bụng, đầy bụng kéo dài, sụt cân dù ăn đủ bữa, đại tiện khó... thì nên đi khám càng sớm càng tốt. Khi đã có triệu chứng, bác sĩ sẽ không còn đơn thuần là tầm soát mà là tìm nguyên nhân gây ra những triệu chứng đó",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 47,
+   "total_reactions": 36,
+   "base_score": 119.0,
+   "hot_score": 0.379,
+   "top_comments": [
+    {
+     "post_id": "43934932",
+     "number": 9,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/43934932/",
+     "created_at": "2026-10-07T00:05:06+00:00",
+     "reactions": 3,
+     "text": "Năm ngoái mới thông không gây mê, lần đầu bị thông, lúc mới vào phòng, ngó quanh thấy nó cầm cái bơm thông dài cả mét như cái vòi rửa xe, mình tưởng là cái máy bơm rửa dụng cụ, hóa ra là đồ chơi của mình. Thốn vcc"
+    },
+    {
+     "post_id": "43935213",
+     "number": 13,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/43935213/",
+     "created_at": "2026-10-07T00:49:51+00:00",
+     "reactions": 3,
+     "text": "Vạn độc bất xâm nên gây tê, gây mê đều vô ích, cũng may là chưa luyện đến cảnh giới đao thương bất nhập, chứ không thì chỉ sợ dao mổ bình thường còn khó mà làm rách được lớp da\nBị làm sao chỉ có mổ nội soi hoặc niệm thôi"
+    },
+    {
+     "post_id": "43935167",
+     "number": 11,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/43935167/",
+     "created_at": "2026-10-07T00:43:01+00:00",
+     "reactions": 2,
+     "text": "Vy mỗ bản thể vốn vạn độc bất xâm, không thế dùng thuốc gây mê được, nên phải dùng sống, chẳng biết lỡ may bị mổ sẻ thì như nào"
+    },
+    {
+     "post_id": "44168279",
+     "number": 35,
+     "author": "Sanest Khánh Hòa",
+     "url": "https://voz.vn/p/44168279/",
+     "created_at": "2026-10-28T14:33:30+00:00",
+     "reactions": 2,
+     "text": "Bị con này là rủi ro tăng lên rất nhiều. Fen nên chữa dứt điểm bằng kháng sinh, uống đủ liều rồi test lại"
+    },
+    {
+     "post_id": "44282773",
+     "number": 41,
+     "author": "Vissan",
+     "url": "https://voz.vn/p/44282773/",
+     "created_at": "2026-11-08T00:09:46+00:00",
+     "reactions": 2,
+     "text": "Chủ quan là toi"
+    },
+    {
+     "post_id": "43933843",
+     "number": 6,
+     "author": "Địa Ngục",
+     "url": "https://voz.vn/p/43933843/",
+     "created_at": "2026-10-06T15:07:24+00:00",
+     "reactions": 1,
+     "text": "Thông nhiều với bạn trai làm giảm nguy cơ bị bệnh trực tràng, đúng ko 2 anh\n@Craw Fish Never Lie\n@agree11"
+    },
+    {
+     "post_id": "43935115",
+     "number": 10,
+     "author": "G-Dragon Ball Z",
+     "url": "https://voz.vn/p/43935115/",
+     "created_at": "2026-10-07T00:35:59+00:00",
+     "reactions": 1,
+     "text": "Vy liều thế dám chơi ko gây mê, tháng trước vừa làm thông gây mê, chỉ có cái polyp nhỏ xíu cắt luôn, còn lại ruột non, ruột già, dạy dày đều ok. Trộm vía quá bao nhiêu năm bia rượu, ăn chua ăn cay mà vẫn còn tốt"
+    },
+    {
+     "post_id": "43935693",
+     "number": 15,
+     "author": "ikemen",
+     "url": "https://voz.vn/p/43935693/",
+     "created_at": "2026-10-07T01:27:14+00:00",
+     "reactions": 1,
+     "text": "Như này mà cần mổ thì vy chắc chỉ có chờ niệm."
+    },
+    {
+     "post_id": "43936182",
+     "number": 18,
+     "author": "Keoomoong",
+     "url": "https://voz.vn/p/43936182/",
+     "created_at": "2026-10-07T01:56:07+00:00",
+     "reactions": 1,
+     "text": "Bạn mình mới ra đi vì bệnh này, mới hơn 4x."
+    },
+    {
+     "post_id": "43937043",
+     "number": 19,
+     "author": "Địa Ngục",
+     "url": "https://voz.vn/p/43937043/",
+     "created_at": "2026-10-07T02:39:36+00:00",
+     "reactions": 1,
+     "text": "Là bị ung thư trực tràng đúng ko anh, có triệu chứng gì ko nhỉ, ko biết cần đi phẫu thuật ko"
+    },
+    {
+     "post_id": "43938958",
+     "number": 21,
+     "author": "Yolo22_3",
+     "url": "https://voz.vn/p/43938958/",
+     "created_at": "2026-10-07T04:23:14+00:00",
+     "reactions": 1,
+     "text": "không có tiền sử yếu tố thì 2-3 năm đi thông đít ở viện 1 lần nhé\ncó thì 1 năm đi 1 lần.\nnăm nay tôi mới soi dạ dày rồi, năm sau đi thông đít\nphát hiện sớm là chữa ngon mà rẻ\nCuối năm đi ct phổi cái cho chắc cú"
+    },
+    {
+     "post_id": "44114017",
+     "number": 30,
+     "author": "hatngo",
+     "url": "https://voz.vn/p/44114017/",
+     "created_at": "2026-10-23T11:35:21+00:00",
+     "reactions": 1,
+     "text": "Ăn sữa chua tốt cho đường tiêu hóa"
+    },
+    {
+     "post_id": "44251819",
+     "number": 38,
+     "author": "Kopolcan",
+     "url": "https://voz.vn/p/44251819/",
+     "created_at": "2026-11-05T02:45:18+00:00",
+     "reactions": 1,
+     "text": "Cái gì phát hiện sớm, chữa sớm cũng hiệu quả nhất. Cứ gì bệnh ung thư đâu"
+    },
+    {
+     "post_id": "44281490",
+     "number": 40,
+     "author": "Hatchie",
+     "url": "https://voz.vn/p/44281490/",
+     "created_at": "2026-11-07T16:16:18+00:00",
+     "reactions": 1,
+     "text": "Soi combo kiểu ấy tiết kiệm tiền hơn nhưng nguy hiểm hơn. Vì các loại thuốc mê nói chung là thuốc độc. Liều lượng thuốc mê lớn và dùng kéo dài cho cả 2 thủ thuật nội soi dạ dày và nội soi đại tràng sẽ tăng rủi ro đối với não, gan, thận và tim lên rất nhiều so với chia ra 2 lần đi soi khác nhau (để cơ thể có quãng thời gian nghỉ ngơi, thải độc giữa 2 lần soi)"
+    }
+   ],
+   "error": ""
+  }
+ ]
+}
