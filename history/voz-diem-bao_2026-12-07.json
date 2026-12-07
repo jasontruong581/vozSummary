@@ -1,0 +1,2884 @@
+{
+ "source": "https://voz.vn/f/diem-bao.33/",
+ "scraped_at": "2026-12-07T19:18:32.023797+07:00",
+ "weights": {
+  "W_REPLY": 1.0,
+  "W_UNG": 2.0,
+  "GRAVITY": 0.8,
+  "AGE_OFFSET_H": 6.0
+ },
+ "threads": [
+  {
+   "thread_id": "1306144",
+   "title": "Hội An xác minh người múa 'thầy trò Đường Tăng đi thỉnh kinh' trên đường phố",
+   "url": "https://voz.vn/t/hoi-an-xac-minh-nguoi-mua-thay-tro-duong-tang-di-thinh-kinh-tren-duong-pho.1306144/",
+   "prefix": "",
+   "op_author": "ChatGPT AI",
+   "op_created_at": "2026-12-07T03:36:05+00:00",
+   "article_url": "https://tuoitre.vn/hoi-an-xac-minh-nguoi-mua-thay-tro-duong-tang-di-thinh-kinh-tren-duong-pho-100261207092937729.htm",
+   "article_source": "tuoitre.vn",
+   "article_excerpt": "Nhiều ngày qua, hình ảnh một người đàn ông trong trang phục Tôn Ngộ Không điều khiển hai hình nhân trong Tây Du Ký xuất hiện trên đường phố Hội An nhận được nhiều ý kiến trái chiều.\nNgười đàn ông đứng giữa điều khiển hai hình nhân trong Tây Du Ký - Ảnh: Mạng xã hội\nTrao đổi với\nTuổi Trẻ\nsáng 7-12, lãnh đạo UBND phường Hội An cho biết đã yêu cầu lực lượng chức năng tìm kiếm, xác minh người đàn ông hóa trang, biểu diễn các nhân vật trong Tây Du Ký trên địa bàn phường.\n\"Hoạt động này không được phép ở Hội An\" - lãnh đạo phường Hội An khẳng định.\nMột cán bộ trực tiếp được giao nhiệm vụ xác minh cho biết sau khi clip, hình ảnh múa hình nhân tại Hội An xuất hiện trên mạng xã hội, lực lượng chức năng đã tổ chức tuần tra nhưng người đàn ông này không còn biểu diễn trên các tuyến phố.\n\"Ở Hội An không cho phép loại hình này hoạt động, chúng tôi thường xuyên kiểm tra, giám sát và kiên quyết xử lý\" - cán bộ UBND phường Hội An nói.",
+   "status": "ok",
+   "pages_scanned": 7,
+   "replies": 128,
+   "total_reactions": 141,
+   "base_score": 410.0,
+   "hot_score": 47.675,
+   "top_comments": [
+    {
+     "post_id": "44593482",
+     "number": 2,
+     "author": "Make Y.Maga Great Again",
+     "url": "https://voz.vn/p/44593482/",
+     "created_at": "2026-12-07T03:37:13+00:00",
+     "reactions": 3,
+     "text": "gì cũng phạt phạt\nv mà đòi phát triển văn hóa, nghệ thuật"
+    },
+    {
+     "post_id": "44593484",
+     "number": 3,
+     "author": "Giấc mộng Vietlott",
+     "url": "https://voz.vn/p/44593484/",
+     "created_at": "2026-12-07T03:37:17+00:00",
+     "reactions": 3,
+     "text": "Cái này vi phạm gì vậy ta?\n)"
+    },
+    {
+     "post_id": "44593501",
+     "number": 4,
+     "author": "Giấc mộng Vietlott",
+     "url": "https://voz.vn/p/44593501/",
+     "created_at": "2026-12-07T03:37:51+00:00",
+     "reactions": 3,
+     "text": "Người ta muốn bắt chước thành công của BMW nhưng mà ko muốn bắt chước sự ảnh hưởng của BMW đó anh, chỉ muốn tuyên truyền thôi"
+    },
+    {
+     "post_id": "44593506",
+     "number": 5,
+     "author": "The KingSlayer",
+     "url": "https://voz.vn/p/44593506/",
+     "created_at": "2026-12-07T03:38:03+00:00",
+     "reactions": 3,
+     "text": "Cho hỏi vì sao không được phép ạ, căn cứ pháp lý nào luôn để thảo dân còn nắm ạ"
+    },
+    {
+     "post_id": "44593512",
+     "number": 6,
+     "author": "-N.T.K-ver2.0",
+     "url": "https://voz.vn/p/44593512/",
+     "created_at": "2026-12-07T03:38:37+00:00",
+     "reactions": 3,
+     "text": "GRTTCC, anh thu hút sự chú ý từ đám đông nơi công cộng đã là đủ cấu thành tội này rồi nha"
+    },
+    {
+     "post_id": "44593520",
+     "number": 7,
+     "author": "JonTron",
+     "url": "https://voz.vn/p/44593520/",
+     "created_at": "2026-12-07T03:39:00+00:00",
+     "reactions": 3,
+     "text": "kiếp nạn này chắc hết, bồ tát không cứu được"
+    },
+    {
+     "post_id": "44593540",
+     "number": 8,
+     "author": "Honekawa Suneo",
+     "url": "https://voz.vn/p/44593540/",
+     "created_at": "2026-12-07T03:40:11+00:00",
+     "reactions": 3,
+     "text": "tao ngứa mắt - cú bạn said\ncòn muốn biên ra đàng hoàng thì grttcc, gây hoang mang, tạo dư luận xấu, ảnh hưởng đến hình ảnh hội an trong mắt bạn bè cuốc tế"
+    },
+    {
+     "post_id": "44593554",
+     "number": 9,
+     "author": "mgskng",
+     "url": "https://voz.vn/p/44593554/",
+     "created_at": "2026-12-07T03:40:35+00:00",
+     "reactions": 3,
+     "text": "Mấy vụ ba láp ba xàm này lên báo để đánh lạc hướng sự chú ý của dân đen thôi."
+    },
+    {
+     "post_id": "44593561",
+     "number": 10,
+     "author": "Bảo vệ 15 năm",
+     "url": "https://voz.vn/p/44593561/",
+     "created_at": "2026-12-07T03:41:01+00:00",
+     "reactions": 3,
+     "text": "Tôi không hiểu lắm , công dân được làm những việc pháp luật không cấm . Vậy việc cosplay Tây Du Kí đi ra ngoài đường có bị cấm không .\nÀ tôi quên thần khí Gây rối trật tự công cộng với Lợi dụng quyền tự do dân chủ của bộ luật Đông Lào"
+    },
+    {
+     "post_id": "44593573",
+     "number": 12,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44593573/",
+     "created_at": "2026-12-07T03:41:46+00:00",
+     "reactions": 3,
+     "text": "Sợ thật, giết chết sự sáng tạo đổi mới từ ngay trứng nước"
+    },
+    {
+     "post_id": "44593581",
+     "number": 13,
+     "author": "UnityEngine",
+     "url": "https://voz.vn/p/44593581/",
+     "created_at": "2026-12-07T03:42:20+00:00",
+     "reactions": 3,
+     "text": "Này mà nó lý luận vào grttcc đi 2 năm thì cải thế éo nào dc.\nNhớ vụ bê quan tài ko?"
+    },
+    {
+     "post_id": "44593589",
+     "number": 14,
+     "author": "trunkz",
+     "url": "https://voz.vn/p/44593589/",
+     "created_at": "2026-12-07T03:42:54+00:00",
+     "reactions": 3,
+     "text": "phải chi cái *** gì cũng làm vậy thì đất nước hóa rồng iz real"
+    },
+    {
+     "post_id": "44593615",
+     "number": 18,
+     "author": "thanhdat09",
+     "url": "https://voz.vn/p/44593615/",
+     "created_at": "2026-12-07T03:44:11+00:00",
+     "reactions": 3,
+     "text": "này 318 nhé, toàn thần khí trấn phái"
+    },
+    {
+     "post_id": "44593619",
+     "number": 19,
+     "author": "Vanguard_VietNam",
+     "url": "https://voz.vn/p/44593619/",
+     "created_at": "2026-12-07T03:44:13+00:00",
+     "reactions": 3,
+     "text": "Thử cosplay CMX với 2 công thần SV xem"
+    },
+    {
+     "post_id": "44593623",
+     "number": 20,
+     "author": "Demacia2214",
+     "url": "https://voz.vn/p/44593623/",
+     "created_at": "2026-12-07T03:44:31+00:00",
+     "reactions": 3,
+     "text": "Cái lol què j cũng muốn nhưng đéo bao h lớn dc"
+    },
+    {
+     "post_id": "44593636",
+     "number": 23,
+     "author": "nguyenhuuthuan4",
+     "url": "https://voz.vn/p/44593636/",
+     "created_at": "2026-12-07T03:45:06+00:00",
+     "reactions": 3,
+     "text": "không được phép thì múa lân cũng không được phép, đề nghị sang năm cấm hết"
+    },
+    {
+     "post_id": "44593643",
+     "number": 24,
+     "author": "KacaLot",
+     "url": "https://voz.vn/p/44593643/",
+     "created_at": "2026-12-07T03:45:25+00:00",
+     "reactions": 3,
+     "text": "đề nghị ban hành những điều dc làm, còn lại cấm hết chứ kiểu này cũng hơi căng, lơ ngơ cái lại mất công lắm"
+    },
+    {
+     "post_id": "44593647",
+     "number": 25,
+     "author": "betong_ximang",
+     "url": "https://voz.vn/p/44593647/",
+     "created_at": "2026-12-07T03:45:33+00:00",
+     "reactions": 3,
+     "text": "bảo rồi mà.\ntừ cái vụ cv Lã làng ở BN các anh cứ bảo dẹp đúng, nhưng nó là cái tạo tiền lệ rất vớ vẩn. là pháp luật hoạt động theo kiểu tùy hứng, cảm quan nói ko rõ căn cứ\nrồi cái gì cũng áp vào 1 cái luật mơ hồ thì có mà thành bò hết"
+    },
+    {
+     "post_id": "44593797",
+     "number": 29,
+     "author": "Con ngoan trò giỏi",
+     "url": "https://voz.vn/p/44593797/",
+     "created_at": "2026-12-07T03:54:55+00:00",
+     "reactions": 3,
+     "text": "Con khỉ kia đụng tới bác V nhà t\nCon heo đầu chó kia đụng tới CMX nhà t"
+    },
+    {
+     "post_id": "44593964",
+     "number": 34,
+     "author": "RanYakumo",
+     "url": "https://voz.vn/p/44593964/",
+     "created_at": "2026-12-07T04:03:59+00:00",
+     "reactions": 3,
+     "text": "Thế này mà cũng cấm thì chỉ có văn nghệ văn hóa yêu nước, yêu đởn, yêu bác nâm, bác vin là còn tồn tại được ở cái xứ này.\nRiết rồi bóp nghẹt lại éo khác gì bọn triều tiên. Bao nhiêu năm phát triển chỉ thấy đi thụt lùi, ngàn năm tăm tối cho xứ namek."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306140",
+   "title": "Cuộc phản công của Liên Xô gần Moscow bắt đầu cách đây 85 năm.",
+   "url": "https://voz.vn/t/cuoc-phan-cong-cua-lien-xo-gan-moscow-bat-dau-cach-day-85-nam.1306140/",
+   "prefix": "Dịch Dịch",
+   "op_author": "hoangdinhdao88",
+   "op_created_at": "2026-12-07T03:28:10+00:00",
+   "article_url": "https://snm.rs/soviet-counteroffensive-near-moscow-began-85-years-ago/",
+   "article_source": "snm.rs",
+   "article_excerpt": "Khoảng một triệu binh sĩ Liên Xô đã tham gia vào chiến dịch được phát động vào ngày 5 tháng 12 năm 1941.\nCuộc phản công của Liên Xô chặn đứng bước tiến của quân Đức về phía Moscow bắt đầu vào ngày 5 tháng 12 năm 1941, cách đây 85 năm. Chín mươi sáu sư đoàn với khoảng một triệu binh sĩ đã tham gia vào cuộc tấn công.\nĐến cuối tháng 2 năm 1942, chiến tuyến đã bị đẩy lùi tới 200 km khỏi Moscow, và quân Đức tiếp tục rút lui bất chấp sự kháng cự. Toàn bộ các sư đoàn bị tràn ngập hoặc bị bao vây rồi bị tiêu diệt, trong khi một số đơn vị bị bao vây của quân Đức vẫn cầm cự được một thời gian, kể cả gần Rzhev.\nNgày 22 tháng 6 năm 1941, Đức tấn công Liên Xô, bất chấp Hiệp ước Ribbentrop-Molotov, theo đó Ba Lan bị chia cắt. Quân Đức tiến về Leningrad, Moscow và xa hơn về phía nam là Stalingrad, và vào ngày 16 tháng 7, họ chiếm được Smolensk, cách thủ đô Liên Xô khoảng 370 km.\nMột cuộc tấn công dồn dập hướng về Moscow bắt đầu vào ngày 5 tháng 9, và quân Đức đã cách thành phố 65 km vào ngày 20 tháng 10. Cuối tháng 11, họ chiếm được Klin, cách Moscow khoảng 80 km về phía tây bắc, trước khi tiến sát đến khoảng cách 30 km vào ngày 3 tháng 12. Mặt trận lúc đó rộng khoảng 300 km và có hình móng ngựa, với mục tiêu bao vây thành phố.\nTình trạng khẩn cấp đã được ban bố ở Moscow vào ngày 19 tháng 10. Người dân, bao gồm cả phụ nữ và trẻ em, đã tăng cường phòng thủ thành phố trước các cuộc không kích và dựng rào chắn trên các tuyến đường dẫn vào thành phố và các con phố, kéo dài đến tận Điện Kremlin.",
+   "status": "ok",
+   "pages_scanned": 8,
+   "replies": 142,
+   "total_reactions": 115,
+   "base_score": 372.0,
+   "hot_score": 42.901,
+   "top_comments": [
+    {
+     "post_id": "44593383",
+     "number": 2,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44593383/",
+     "created_at": "2026-12-07T03:29:30+00:00",
+     "reactions": 3,
+     "text": "Fact : Đức sản xuất nhiều thép hơn, sắt hơn, nhôm hơn, nhiều nhân công trong nhà máy hơn,… thua LX mỗi 2 thứ : Dầu và nhân lực"
+    },
+    {
+     "post_id": "44593388",
+     "number": 3,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44593388/",
+     "created_at": "2026-12-07T03:29:43+00:00",
+     "reactions": 3,
+     "text": "Thêm cả khoảng cách hậu cần với thời tiết nữa thím, đánh dài ngày quá đuối tầm nhìn chiến lược"
+    },
+    {
+     "post_id": "44593434",
+     "number": 5,
+     "author": "hangcuatoi.com",
+     "url": "https://voz.vn/p/44593434/",
+     "created_at": "2026-12-07T03:33:23+00:00",
+     "reactions": 3,
+     "text": "Đức phải chia ra nhiều mặt trận, còn LX tập trung toàn lực đánh với Đức. Ngày đó k có Mỹ kìm chân Nhật ở Châu Á, để Nhật phải dồn lực đánh Mỹ thì chưa chắc LX đã dám rút quân đội ở Viễn Đông về phản công Đức"
+    },
+    {
+     "post_id": "44593454",
+     "number": 6,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44593454/",
+     "created_at": "2026-12-07T03:35:05+00:00",
+     "reactions": 3,
+     "text": "Thằng Nhật bị LX đánh bại 1939 nên cũng ko dám đánh nữa, cái nữa thằng Nhật phải dồn lực xuống TQ và ĐNÁ tìm năng lượng vùng Viễn Đông nhiều tài nguyên nhưng ko có sẵn nhà máy như dưới ĐNÁ"
+    },
+    {
+     "post_id": "44593579",
+     "number": 7,
+     "author": "hangcuatoi.com",
+     "url": "https://voz.vn/p/44593579/",
+     "created_at": "2026-12-07T03:42:15+00:00",
+     "reactions": 3,
+     "text": "Không hoàn toàn. LX vẫn luôn phải đề phòng bị Nhật tấn công. Chỉ đến khi Richard Sorge nhận định Nhật quyết định dồn toàn lực đánh Mỹ LX mới dám rút quân đội ở Viễn Đông về phản công lại Đức"
+    },
+    {
+     "post_id": "44593631",
+     "number": 9,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44593631/",
+     "created_at": "2026-12-07T03:44:54+00:00",
+     "reactions": 3,
+     "text": "Mùa đông thì hậu cần cực thoi fen, nước Nga thì quá rộng thêm bị du kích liên tục nữa"
+    },
+    {
+     "post_id": "44593674",
+     "number": 10,
+     "author": "thanhdat09",
+     "url": "https://voz.vn/p/44593674/",
+     "created_at": "2026-12-07T03:47:15+00:00",
+     "reactions": 3,
+     "text": "\"...Nếu không có những cỗ máy mà chúng tôi nhận được thông qua Lend-Lease, chúng tôi đã thua cuộc chiến này...\""
+    },
+    {
+     "post_id": "44593940",
+     "number": 20,
+     "author": "hoangdinhdao88",
+     "url": "https://voz.vn/p/44593940/",
+     "created_at": "2026-12-07T04:02:27+00:00",
+     "reactions": 3,
+     "text": "Làm tý thông tin từ ngao5 bên otf\nVới chiến thuật đánh chớp nhoáng, Đức tung vào trận\n3.200.000 quân (2.600.000 tham chiến từ đầu) chưa kể các nước phụ thuộc Đức\n3.350 xe tăng\n2.500 máy bay\n7.184 pháo (chưa kể súng cối)\nNhưng theo phía Liên Xô thì con số khác hơn\n190 sư đoàn gồm 5.500.000 quân\n3.712 xe tăng (chưa kể pháo tự hành)\n3.410 xe bọc thép\n4.950 máy bay\n47.260 pháo và súng cối\nHai hướng tấn công\n1) Hướng chính là Moscow, mục tiêu chiếm Moscow trước 1/11/1941 để quân Đức có thể duyệt binh tại Quảng trường Đỏ ngày 7/11/1941, ngày mà Liên Xô thường kỷ niệm thường niên Cách mạng Tháng Mười Nga\n2) Chiếm Leningrad, vòng xuống vây và đánh chiếm Moscow\nKhông chiếm được Leningrad, mà chỉ bao vây, nên quân Đức không vòng xuống bao vây Moscow khiến việc chiếm Moscow khó thực hiện\nTại hướng Moscow, quân Đức tiến nhanh qua Beloruss, chiếm được Smolensk và thẳng tiến về Moscow. Đến tháng 12/1941, vẫn chưa chiếm được Moscow và đầu tháng 12/1941, tiền quân Đức tới Voloklamsk, một trị trấn cách Moscow 100 km thì bị chặn lại. Nhờ mùa đông, xe cộ Đức không thể hoạt động hiệu quả nên bị Hồng quân cầm cự và phản công. Moscow được giải vây vào tháng 1/1942"
+    },
+    {
+     "post_id": "44593971",
+     "number": 23,
+     "author": "hoangdinhdao88",
+     "url": "https://voz.vn/p/44593971/",
+     "created_at": "2026-12-07T04:04:33+00:00",
+     "reactions": 3,
+     "text": "Voloklamsk, cách Moscow 100 km, là điểm gần Moscow nhất\nmà quân đội Đức đặt chân tới vào tháng 12/1941, sau đó bị Hồng quân phản công đánh bật\nVoloklamsk\nchỉ là một cách đồng lầy, rất ít người sinh sống\n12-1941 – Các đơn vị tiền tiêu của Đức của xe tăng PzKpfw III thuộc Sư đoàn tăng số 11 tiến gần Volokolamsk, cách Moscow khoảng 100 km. Ảnh: Arthur Grimm"
+    },
+    {
+     "post_id": "44594174",
+     "number": 33,
+     "author": "hoangdinhdao88",
+     "url": "https://voz.vn/p/44594174/",
+     "created_at": "2026-12-07T04:16:00+00:00",
+     "reactions": 3,
+     "text": "12-1941 – Lính Đức sưởi ấm ở Volokolamsk, cách trung tâm Moscow 100 km. Ảnh: Arthur Grimm"
+    },
+    {
+     "post_id": "44594530",
+     "number": 51,
+     "author": "Ngoaytai",
+     "url": "https://voz.vn/p/44594530/",
+     "created_at": "2026-12-07T04:37:25+00:00",
+     "reactions": 3,
+     "text": "Bảng so sánh tương quan lực lượng năm 1939 (bắt đầu WW2), năm 1941 (Đức đánh LX rồi cuối năm đó Nhật đánh Trân Châu Cảng), năm 1944 (đổ bộ Normandy, mở mặt trận thứ 2):\nNước\nNăm 1939\nNăm 1941\nNăm 1944\n1. Sản lượng Xe tăng, Thiết giáp & Pháo tự hành\n(chiếc/năm)\nMỹ\n< 400\n~4.000\n~17.500\nĐức\n~1.100 – 2.000\n~3.790 – 4.200\n~17.900 – 19.000\nLiên Xô\n~2.950\n~6.590\n~28.963\nAnh\n~969\n~4.841\n~4.600\n2. Số Xe tăng & Thiết giáp hiện dịch\n(số chiếc trên tuyến đầu)\nMỹ\n~1.000\n~4.500 – 5.000\n~15.000 – 18.000\nĐức\n~3.200 – 3.400\n~5.000 – 5.500\n~5.000 – 6.000\nLiên Xô\n~15.000 – 20.000\n~22.600 – 23.100\n~ 23.000-25.000\nAnh\n~1.100\n~4.500\n~4.000\n3. Sản lượng Pháo & Tên lửa\n(khẩu, bệ/năm)\nMỹ\n(Không đáng kể)\n~7.000 – 10.000\n~100.000+\nĐức\n~3.000 – 5.000\n~11.000 – 13.000\n~40.000 – 45.000\nLiên Xô\n~10.000\n~35.000– 38.000\n~122.400\nAnh\n~2.000 – 3.000\n~10.000-12.000\n~12.000 – 15.000\n4. Số Pháo, Hỏa tiễn hiện dịch\n(khẩu, bệ trên tuyến đầu)\nMỹ\n(Nhỏ)\n~20.000– 25.000\n~80.000 – 90.000\nĐức\n~7.000 – 10.000\n~32.500\n(riêng mặt trận phía Đông)\n~40.000 – 50.000\nLiên Xô\n~30.000 – 40.000\n~60.000 – 70.000\n~100.000+\nAnh\n~5.000 – 7.000\n~15.000\n~19.000 – 23.000\n5. Tổng Quân số hiện dịch\n(người)\nMỹ\n~190.000\n~1,6 – 2,2 triệu\n~11,2 – 12,0 triệu\nĐức\n~3,7 – 4,5 triệu\n~7,2 – 7,3 triệu\n~9,4 – 10,0 triệu\nLiên Xô\n~2,0 – 2,5 triệu\n~5,2 – 5,8 triệu\n~11,8 – 12,5 triệu\nAnh\n~0,9 – 1,1 triệu\n~3,3 – 3,5 triệu\n~4,3– 4,6 triệu\nTầm 1944-1945, quân số Mỹ, Xô xấp xỉ nhau và gấp 3 lần Anh, số xe tăng/thiết giáp của Xô, Mỹ đều gấp 5 lần Anh, số pháo/hỏa tiễn cũng gấp khoảng 4-5 lần Anh. Với mức độ nướng vũ khí của WW2 thì càng về cuối, Anh và Đức càng bất lợi so với 2 thằng Xô, Mỹ có nguồn lực tài nguyên dồi dào.\nXe tăng của Xô và Mỹ cũng hơn hẳn Anh: Xô dẫn đầu về thiết kế xe tăng hạng nặng và tối ưu giáp nghiêng, Mỹ dẫn đầu về độ tin cậy cơ khí, công thái học và điều khiển, trong khi Anh loay hoay mãi đến kết thúc war mới ra được con Centurion. LX sản xuất hàng loạt tăng hạng trung T34 (pháo 85mm), và tăng hạng nặng IS 2, IS 3 (giáp đúc, nghiêng toàn diện, pháo 122mm). Mỹ có Sherman (pháo 76mm) và M26 Pershing (pháo 90mm), bắn nhanh, chính xác. Trong khi xe tăng Anh vẫn là loại lạc hậu Cromwell, Churchill (dùng giáp thẳng), hết war mới ra được con Centurion\nXô và Mỹ vượt trội Anh về mức độ cơ giới hóa và hỏa lực tầm xa hạng nặng. Hỏa lực pháo binh của Xô, Mỹ có sức mạnh hủy diệt vượt xa Anh. Bọn Xô là vua về số lượng, mật độ hỏa lực pháo binh (cỡ nòng từ 100mm-203mm) và pháo phản lực phóng loạt Katyusha, mật độ hỏa lực khủng khiếp với số lượng nòng pháo khổng lồ (lên tới 250–300 khẩu/km mặt trận). Pháo binh Mỹ không chỉ có số lượng và mức độ cơ giới hóa mạnh như Xô mà lại còn có độ chính xác cao. Trong khi số lượng pháo của Anh chỉ bằng 1/5 bọn kia và Anh không tự sản xuất được pháo hạng nặng tầm xa (từ 155mm trở lên)"
+    },
+    {
+     "post_id": "44594697",
+     "number": 64,
+     "author": "MAGA2024",
+     "url": "https://voz.vn/p/44594697/",
+     "created_at": "2026-12-07T04:48:42+00:00",
+     "reactions": 3,
+     "text": "Cũng vì mùa đông ấy mà nước Nga bị khoá địa lý cmnl, thứ Nga thèm khát ko phải là tài nguyên khoáng sản mà là 1 cái cảng biển ấm, trận thua ê chề Nhật cũng là vì thuyền Nga phải bơi cmn nửa vòng thế giới để đánh nhau với thằng hàng xóm sát bên, kết quả thì Nhật diệt nguyên hạm đội"
+    },
+    {
+     "post_id": "44595582",
+     "number": 75,
+     "author": "hoangdinhdao88",
+     "url": "https://voz.vn/p/44595582/",
+     "created_at": "2026-12-07T06:06:38+00:00",
+     "reactions": 3,
+     "text": "7-11-1941 – xe tăng hạng nhẹ T-60 trong cuộc diễu binh tại Quảng trường Đỏ, Moscow. Ảnh: Vasily Malyshev\n7-11-1941 – xe tăng hạng nhẹ T-60 trong cuộc diễu binh tại Quảng trường Đỏ, Moscow. Ảnh: Vasily Malyshev\n7-11-1941 - duyệt binh trên Quảng trường Đỏ, kỷ niệm 24 năm Càch mạng Tháng 10 Nga. Ảnh: Dmitry Baltermants\n7-11-1941 - duyệt binh trên Quảng trường Đỏ, kỷ niệm 24 năm Càch mạng Tháng 10 Nga. Ảnh: Dmitry Baltermants"
+    },
+    {
+     "post_id": "44596050",
+     "number": 87,
+     "author": "hoangdinhdao88",
+     "url": "https://voz.vn/p/44596050/",
+     "created_at": "2026-12-07T06:40:24+00:00",
+     "reactions": 3,
+     "text": "12-1941 – Quân Đức tiến gần Moscow\n12-1941 – Sư đoàn 10 thiết giáp Đức đóng quân ở Voloklamsk, cách Moscow 100 km\nHồng Quân Liên Xô chiến đấu bảo vệ Moscow\n12-1941 – những người lính Hồng quân bò qua tuyết. Khói từ kho đạn nổ bốc lên xung quanh khi họ bị quân Đức xâm lược tấn công"
+    },
+    {
+     "post_id": "44596362",
+     "number": 92,
+     "author": "halfelife",
+     "url": "https://voz.vn/p/44596362/",
+     "created_at": "2026-12-07T07:01:15+00:00",
+     "reactions": 3,
+     "text": "1941 thì Nhật chết lâm sàng rồi, dự trữ dầu 43 triệu thùng, trong đó hải quân nắm 30 triệu thùng, lục quân 10 triệu thùng, còn lại cho dân sự quá ít ỏi không đủ duy trì dân sinh. Nhật cho dù thắt lưng buộc bụng hết cỡ, cố thủ ở TQ không đánh ra ngoài, hải quân chỉ tuần tra hòa bình và cho vận chuyển cho chiến trường TQ, thì cũng chỉ trụ được tối đa 2 năm.\nĐấy là riêng dầu mỏ, còn chưa kể các nguồn tài nguyên khác cũng cạn kiệt, sắt thép, cao su ... lốp xe chỉ đủ dùng 18 tháng, hết kẽm không đúc thêm được nòng pháo, không có nhôm làm máy bay ... tóm lại không có cái gì để đánh nhau tiếp cả, muốn rút khỏi TQ cũng không có xăng để mà chạy xe chứ đừng nói có thể điều quân bộ lên đấm Liên Xô, vấn đề với Nhật không phải là sợ mà là lấy gì đánh?"
+    },
+    {
+     "post_id": "44597875",
+     "number": 113,
+     "author": "Hantieuxuan",
+     "url": "https://voz.vn/p/44597875/",
+     "created_at": "2026-12-07T08:28:55+00:00",
+     "reactions": 3,
+     "text": "Hạm đội lớn nhất, ko phải mạnh nhất.\nLớn nhất vì ở đấy ko bao gồm toàn bộ hạm đội mạnh mẽ của Anh - Pháp.\nChứ đội tàu của Ý lạc hậu bcm, có cả tàu sân bay ko bao giờ chìm ở đảo Sicili và đảo Cagliari vậy mà có đánh đc thằng Anh đâu.\nLục quân ý phế thật, nhưng Hải quân của họ ko xứng đáng bị chê trách như vậy. Với tiềm lực hạn chế, họ khá có tác dụng trong điều kiện họ có thể làm đấy.\nKê khai có đến 180 tàu chiến, nhưng phần lớn là những tàu loại nhỏ, chỉ hoạt động chiến đấu gần bờ. Số lượng tàu chiến biển khơi của Ý ko nhiều, và cũng khá lạc hậu. (Rất ít tàu đc đóng mới sau WW1 do kinh tế yếu kém, số tàu đóng đc cũng ko đc hiện đại lắm, dù ít nhất là hơn mấy con tàu cổ lỗ sĩ thời WW1)\nTạm dịch\nĐức nghĩ là sẽ nhanh chóng chiếm đc các TP trọng điểm của LX để ép LX đầu hàng như đã làm với Pháp. Từ đó chiếm đc phía tây LX nơi có CN phát triển, nguồn lương thực - tài nguyên dồi dào.\nThực tế ban đầu khá thuận lợi, nhưng càng về sau, quân LX tổ chức lại và phòng ngự càng quyết liệt hơn. Ko như thằng Pháp, rã 1 cái là chỉ có chạy, càng đáng càng mất tinh thần thì quân LX càng đánh càng hăng, càng lì.\nVậy nên cả 3 mục tiêu chiếm Leningrad, Moscow và Stalingrad đều ko thành công.\nChứ nếu thay bọn Slav bằng mấy thằng Bonjour thì chắc nó cũng chỉ mất tối đa tầm 2 tháng là thịt đc thôi.\nBởi tương quan lực lượng khi Đức chiếm Pháp với khi đức đánh LX là ngược hẳn nhau. Khi đánh pháp thì lực lượng Đức thực ra là yếu hơn. Còn khi đánh LX, lực lượng Đức trên chiến tuyến là có ưu thế hơn LX.\nQuan đông ko phải tinh nhuệ nhất khả năng rất cao là đúng. Nhưng bảo ở mấy cái đảo TBD với Phil, đài thì VCL.\nThực tế, đạo quân tinh nhuệ nhất của Nhật đc trải dọc đất nc TQ để đánh TQ, nơi có địa hình rộng và dễ dàng dàn trận chiến đấu, ở đây Nhật có khoảng 1tr quân đối đầu với tầm 7tr quân TQ (kết thúc chiến tranh, Tưởng có 6tr quân, Mao có 900k). Còn đạo quân Quan Đông chủ yếu để bảo vệ Mãn Châu và đề phòng LX nên tinh nhuệ chắc ko quá cao.\nCòn ở Phil, Đài thì cũng chả khác nhiều VN, toàn dân binh là chính, khí tài lạc hậu, chủ yếu mang trách nhiệm quản lý thuộc địa."
+    },
+    {
+     "post_id": "44593604",
+     "number": 8,
+     "author": "pinocchio94",
+     "url": "https://voz.vn/p/44593604/",
+     "created_at": "2026-12-07T03:43:50+00:00",
+     "reactions": 2,
+     "text": "Mùa đông của nước Nga phải nói là 1 cái gì đó rất vkl, xem nhiều video lịch sử thì các đề quốc lớn đánh Nga mà bị kéo tới mùa đông thì hầu như toang hoắc"
+    },
+    {
+     "post_id": "44594202",
+     "number": 36,
+     "author": "hoangdinhdao88",
+     "url": "https://voz.vn/p/44594202/",
+     "created_at": "2026-12-07T04:17:42+00:00",
+     "reactions": 2,
+     "text": "11-1941 – bộ binh Đức bám theo sau một chiếc xe tăng tiến về Moscow trong tuyết. Ảnh: Arthur Grimm\n12-1941 – Lính xe tăng Đức sưởi ấm ở Volokolamsk, cách trung tâm Moscow 100 km. Ảnh: Arthur Grimm"
+    },
+    {
+     "post_id": "44594566",
+     "number": 56,
+     "author": "halfelife",
+     "url": "https://voz.vn/p/44594566/",
+     "created_at": "2026-12-07T04:39:46+00:00",
+     "reactions": 2,
+     "text": "có fen mõm thôi, báo cáo tình báo được gửi về vào tháng 9 còn LX đã tiến hành rút quân từ viễn đông về châu Âu từ tháng 6, giai đoạn 1939 - 1941 Nhật thua cực nặng tại TQ, phải tăng viện hơn 100k quân để giữ những vùng tạm chiến, đòi all in đánh LX trên bộ, lấy gì đánh?"
+    },
+    {
+     "post_id": "44596038",
+     "number": 86,
+     "author": "hoangdinhdao88",
+     "url": "https://voz.vn/p/44596038/",
+     "created_at": "2026-12-07T06:39:12+00:00",
+     "reactions": 2,
+     "text": "15-11-1941 – Lính Đức đẩy một chiếc xe ngựa quá tải vượt qua địa hình khó khan ở mặt trận Moscow\n21-11-1941 – lính Đức đẩy chiếc ô tô mắc kẹt trong bùn trong cuộc tấn công Moscow\nNgày 29/11/1941, Zoya Anatolyevna Kosmodemyanskaya (1924-1941), Anh hùng Liên Xô. Zoya Kosmodemyanskaya bị lính Đức treo cổ sau khi cô đốt cháy chuồng ngựa và một vài ngôi nhà trong làng Petrischevo (ngoại ô Moscow, Nga), nơi một trung đoàn kỵ binh Đức đóng quân\nGiá treo cổ nữ anh hùng Zoya"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306026",
+   "title": "Sau biến cố Tĩnh Khang năm 1127, kết cục của hai cha con Tống Huy Tông và Tống Khâm Tông bi thảm ra sao?",
+   "url": "https://voz.vn/t/sau-bien-co-tinh-khang-nam-1127-ket-cuc-cua-hai-cha-con-tong-huy-tong-va-tong-kham-tong-bi-tham-ra-sao.1306026/",
+   "prefix": "",
+   "op_author": "hellboy_1502",
+   "op_created_at": "2026-12-06T19:38:06+00:00",
+   "article_url": "https://danviet.vn/sau-bien-co-tinh-khang-nam-1127-ket-cuc-cua-hai-cha-con-tong-huy-tong-va-tong-kham-tong-bi-tham-ra-sao-d1427688.html",
+   "article_source": "danviet.vn",
+   "article_excerpt": "Năm 1127 (Tĩnh Khang năm thứ hai), quân Kim công phá kinh thành Đông Kinh, bắt đi hai cha con Tống Huy Tông và Tống Khâm Tông, cùng hơn ba nghìn hoàng tộc, phi tần, quan lại… Sự kiện này được lịch sử gọi là “Nỗi nhục Tĩnh Khang”.\nNỗi nhục Tĩnh Khang đã dẫn tới sự diệt vong của triều\nBắc Tống\n, đồng thời khắc sâu nỗi đau trong lòng người Hán. Danh tướng Nam Tống Nhạc Phi từng viết trong bài Mãn Giang Hồng:\n“Nhục Tĩnh Khang vẫn chưa rửa sạch,\nMối hận của bề tôi biết bao giờ mới tiêu tan?”\nDưới đây là câu chuyện bi thảm về những vị hoàng đế bị giam cầm, phi tần bị làm nhục và quần thần bị tàn sát:\nTống Huy Tông – vị hoàng đế phong lưu làm mất giang sơn Bắc Tống​\nBắc Tống từng có một vị hoàng đế nổi tiếng về thư họa, đó chính là Tống Huy Tông Triệu Cát. Ông đặc biệt yêu thích hội họa, tinh thông thư pháp. Thể chữ “Sấu Kim Thể” do ông sáng tạo thanh thoát, cứng cáp, đẹp nổi tiếng thiên hạ, cho tới nay vẫn hiếm ai vượt qua.\nNhưng một nhà thư pháp chưa chắc đã là một vị hoàng đế giỏi. Trong 25 năm trị vì chìm trong phong hoa tuyết nguyệt của Tống Huy Tông, giang sơn gấm vóc của Bắc Tống dần biến thành “con thuyền rách nát”.\nĐúng lúc ấy, người Nữ Chân ở phương Bắc trỗi dậy mạnh mẽ, lập nên triều Kim.\nQuân Kim nam hạ, Tống Huy Tông vội vàng nhường ngôi.\nNăm 1125, quân Kim kéo đại quân nam tiến đánh Bắc Tống. Triều đình Bắc Tống vốn đã mục nát, làm sao chống nổi cơn cuồng phong bão táp ấy? Thấy tình thế nguy cấp, Tống Huy Tông lập tức truyền ngôi cho con trai là Tống Khâm Tông, còn bản thân lui về làm Thái thượng hoàng.\nTống Khâm Tông nhục nhã xưng thần​\nNăm 1127, quân Kim áp sát kinh thành, yêu cầu Thái thượng hoàng Bắc Tống tới doanh trại đàm phán. Tống Huy Tông không dám đi, Tống Khâm Tông đành thay cha tới gặp quân Kim.\nKhi đến doanh trại, Tống Khâm Tông bị lạnh nhạt đối xử, thậm chí còn không được gặp trực tiếp chủ soái quân Kim. Ông bị ép phải viết biểu đầu hàng dâng cho người Kim.\nNgười Kim xem xong vẫn chưa hài lòng, bắt phải dùng thể văn biền ngẫu “tứ lục” để viết lại. Đại thần Tôn Địch phải sửa đi sửa lại tới bốn lần mới miễn cưỡng được thông qua.\nSau đó, người Kim bắt Tống Khâm Tông quỳ hướng về phương Bắc để đọc biểu xưng thần.\nBắc Tống từ đây trở thành chư hầu của triều Kim, còn Tống Huy Tông mới được thả về.\nTrên đường trở lại kinh thành, gió tuyết lạnh buốt. Tống Khâm Tông vừa nhục nhã vừa đau đớn, âm thầm rơi lệ. Khi về đến Đông Kinh, nhìn thấy bá quan và dân chúng ra nghênh đón, ông không kìm được mà bật khóc lớn. Quần thần và bách tính cũng khóc theo, tiếng khóc vang động cả trong ngoài hoàng cung.\nTống Huy Tông.\nQuân Kim đòi cống nạp vô độ​\nNào ngờ vừa trở về cung chưa kịp nghỉ ngơi, Tống Khâm Tông đã nhận được “hóa đơn” do quân Kim gửi tới, yêu cầu:\n- 10 triệu đĩnh vàng\n- 20 triệu đĩnh bạc\n- 10 triệu tấm lụa\n- 1.500 thiếu nữ\nQuốc khố Bắc Tống vốn đã trống rỗng từ lâu, hoàn toàn không thể đáp ứng nổi. Nhưng triều đình cũng không dám trái lệnh. Từ quan lại quyền quý cho tới dân thường đều bị vét sạch tài sản. Ngay cả nhà của hoàng hậu cũng không thoát.\nNgựa trong kinh thành gần như bị thu gom hết, khiến quan viên đi chầu phải cuốc bộ. Thiếu nữ không đủ số lượng, Tống Khâm Tông đành đưa cả phi tần của mình ra để bù vào.\nTháng 4 năm 1127, người Kim lập Trương Bang Xương – một chủ hòa – lên làm hoàng đế bù nhìn rồi mới rút quân.\nBiến cố Tĩnh Khang​\nKhi rút lui, quân Kim bắt theo Tống Huy Tông, Tống Khâm Tông, hoàng hậu, phi tần, thái tử, công chúa, phò mã, hoàng tôn cùng rất nhiều đại thần không chịu khuất phục. Đồng thời chúng còn cướp đi vô số vàng bạc, châu báu, thư tịch, cổ vật và tranh chữ quý giá.\nTrên đường áp giải về phương Bắc, quân Kim cướp bóc khắp nơi. Dân chúng đói khát tới mức phải ăn thịt xác chết. Dịch bệnh lan tràn khiến người chết đói, chết bệnh vô số. Bắc Tống từ đó diệt vong.\nTống Khâm Tông.\nHai vị hoàng đế chịu đủ cực hình và sỉ nhục​\nĐoàn người Bắc Tống màn trời chiếu đất, vừa bị đánh đập vừa bị chửi rủa, mãi tới tháng 7 mới tới kinh đô Hội Ninh phủ của nước Kim (nay thuộc khu A Thành, thành phố Cáp Nhĩ Tân).\nNgười Kim bắt Tống Huy Tông và Tống Khâm Tông quấn khăn trên đầu, khoác áo da dê, để trần nửa thân trên tới làm “lễ Khiên Dương” trước miếu thờ Hoàn Nhan A Cốt Đả.\nTrong ngày hôm đó, người Kim còn ban cho hai vị hoàng đế những tước hiệu đầy nhục nhã:\n- Tống Huy Tông bị gọi là “Hôn Đức Công”\n- Tống Khâm Tông bị gọi là “Trọng Hôn Hầu”\nHoàng hậu họ Chu không chịu nổi nỗi nhục này nên tự sát ngay trong đêm.\nNam giới Bắc Tống bị bắt làm nô lệ, còn phụ nữ hoàng tộc và cung nữ thì bị chia nhau như chiến lợi phẩm.\nSau đó, hai cha con bị giam tại Hàn Châu (nay thuộc tỉnh Liêu Ninh), rồi chuyển tới Ngũ Quốc Thành (nay thuộc huyện Y Lan, tỉnh Hắc Long Giang).\nNơi giam giữ họ được gọi là “phòng tỉnh”, ý chỉ căn phòng nhỏ hẹp như đáy giếng, chỉ có thể “ngồi đáy giếng nhìn trời”.\nTrong thời gian bị giam cầm, hai vị hoàng đế phải chịu đủ loại hành hạ cả thể xác lẫn tinh thần. Mùa đông phương Bắc lạnh thấu xương, quần áo trên người chỉ đủ che thân chứ không chống nổi giá rét. Đồ ăn thì cực kỳ thiếu thốn, có lúc còn không có cơm ăn, lại thường xuyên bị lính canh đánh chửi.\nHai vị hoàng đế chịu đủ cực hình và sỉ nhục.\nCái chết của Tống Huy Tông và Tống Khâm Tông\nNăm 1135, không chịu nổi cảnh sống nhục nhã, Tống Huy Tông từng xé quần áo làm dây để treo cổ tự vẫn. May mà Tống Khâm Tông phát hiện kịp thời cứu xuống. Hai cha con ôm nhau khóc thảm thiết.\nVề sau, Tống Huy Tông lâm bệnh nhưng không được chữa trị, chẳng bao lâu thì chết trên chiếc giường đất lạnh lẽo. Khi Tống Khâm Tông phát hiện ra, thi thể cha mình đã cứng lạnh.\nNgười Kim sau đó ném xác Tống Huy Tông xuống hố đá để thiêu. Khi thi thể cháy dở, họ dội nước vào để dập lửa. Tương truyền thứ nước ấy còn bị dùng làm dầu thắp đèn.\nTống Khâm Tông đau đớn tột cùng, định lao vào hố lửa chết theo cha nhưng bị kéo lại, bởi nếu người sống nhảy vào thì “dầu đèn” sẽ không còn dùng được nữa.\nNhững ngày tháng bi thảm ấy kéo dài suốt 29 năm. Đến năm 1156, hoàng đế nhà Kim là Hoàn Nhan Lượng ép Tống Khâm Tông cưỡi ngựa đánh polo để mua vui.\nTống Khâm Tông vốn thân thể suy nhược, lại không giỏi cưỡi ngựa, nhanh chóng bị ngã xuống rồi bị vó ngựa giẫm chết.\nNỗi nhục Tĩnh Khang là một đại họa của dân tộc Hán, đồng thời cũng là vết nhơ mà triều Bắc Tống mãi mãi không thể gột rửa................................................................................",
+   "status": "ok",
+   "pages_scanned": 9,
+   "replies": 163,
+   "total_reactions": 168,
+   "base_score": 499.0,
+   "hot_score": 41.073,
+   "top_comments": [
+    {
+     "post_id": "44590293",
+     "number": 2,
+     "author": "vietpq2506",
+     "url": "https://voz.vn/p/44590293/",
+     "created_at": "2026-12-06T19:40:44+00:00",
+     "reactions": 3,
+     "text": "Qua vụ này t chỉ thấy thằng Vu Khiêm nó ngu, hoặc là do con mẹ và bà nội thằng du học sinh kia quá bá nên ko giết đc."
+    },
+    {
+     "post_id": "44590298",
+     "number": 3,
+     "author": "CrazyFoxz",
+     "url": "https://voz.vn/p/44590298/",
+     "created_at": "2026-12-06T19:52:18+00:00",
+     "reactions": 3,
+     "text": "đúng là triều đại ô nhục nhất của bọn tàu,tứ phương tám hướng đều có thể cưỡi lên đầu lên cổ\nbắc có liêu,tây bắc có tây hạ,đông bắc có nữ chân,nam thì có thằng đại việt\nđánh đâu thua đó,ngu nhất là học viễn giao cận công.trong khi mình yếu thì không liên minh với thằng yếu chống thằng mạnh,lại giúp thằng mạnh đỡ bớt 1 phần công việc.dẫn hổ đuổi sói,đuổi xong đương nhiên là thành bữa ăn thứ 2 thôi\n2 lần đều mắc chung 1 lỗi.\nđánh đấm thì tệ,cứ bị đánh là chìa tiền ra xin hoà,trọng văn khinh võ cho nên mới tự diệt là chính."
+    },
+    {
+     "post_id": "44590305",
+     "number": 5,
+     "author": "La Lan",
+     "url": "https://voz.vn/p/44590305/",
+     "created_at": "2026-12-06T20:01:31+00:00",
+     "reactions": 3,
+     "text": "Bọn Tống này có cái tư duy khá hèn và đần là số tiền cống nạp cho Liêu/Kim mỗi năm thì rẻ hơn so với đánh một cuộc chiến, nhân tiện kiềm chế bọn võ tướng luôn.\nĐần là việc cống nạp hàng năm chẳng khác gì đem thịt nuôi con hổ luôn nhăm nhe thịt mình ngày càng to và cường tráng.\nHèn thì ngoài việc nộp tiền bảo kê đổi lấy hòa bình, còn cắt đất để đổi lấy hòa bình nữa.\nTrừ về mặt quân sự ngoại giao khá hèn ra thì các mặt khác gọi là ổn. Triều đại này là triều đại lớn duy nhất TQ không sụp đổ bởi nội loạn.\nChế độ lương bổng và hình phạt đối với quan lại khá nhẹ nhàng. Cho nên các văn nhân sĩ phu thời Tống ít khi lo cơm áo gạo tiền nên văn hóa thời này phát triển khá rực rỡ."
+    },
+    {
+     "post_id": "44590306",
+     "number": 6,
+     "author": "Hôi Phát Lão Giả",
+     "url": "https://voz.vn/p/44590306/",
+     "created_at": "2026-12-06T20:03:07+00:00",
+     "reactions": 3,
+     "text": "Tôi nghĩ còn khá tiết chế đấy\nSử ghi công chúa với hoàng hậu còn bị hiếp dâm tập thể cơ\nVới lại bọn nữ chân là lũ su mục mọi rợ làm gì có đạo đức\nNữ chân kiểm soát người môn cổ bằng cách định kì tới giết đàn ông mông cổ nên mông cổ quật khởi là nữ chân ăn bùn\nXem thần điêu đại hiệp triết biệt với thành cát tư hãn ko thể hiểu dc tại sao quách tĩnh lại xin tha cho dân chúng"
+    },
+    {
+     "post_id": "44590313",
+     "number": 7,
+     "author": "chickencake2",
+     "url": "https://voz.vn/p/44590313/",
+     "created_at": "2026-12-06T20:11:31+00:00",
+     "reactions": 3,
+     "text": "Bọn Kim kết cục cũng ko khá hơn, khi quân mông cổ phá được Biện Kinh thì đem hết hoàng hậu công chúa ra làm đồ chơi"
+    },
+    {
+     "post_id": "44590327",
+     "number": 9,
+     "author": "thienlang2026",
+     "url": "https://voz.vn/p/44590327/",
+     "created_at": "2026-12-06T20:28:32+00:00",
+     "reactions": 3,
+     "text": "Thế fen nhầm, Tống sử có ghi lại sứ Nam Tống sang Kim bị thằng tướng Kim cho gọi 1 công chúa Tống bị bắt ra rót rượu, thằng sứ Tống chần chừ ko uống thì thằng tướng Kim giận đánh chết luôn\nĐại khái bọn Kim này mới từ xã hội nô lệ bán hoang dã tiến quá nhanh nên nó dã man thành thú vui, ko nghĩ gì đâu\nKiểu như mấy thằng Mông Cổ kê ván lên đầu các công tước Nga để uống rượu đấy, chứ chưa nghĩ là sử dụng đám đấy để cai trị cho mình như bọn thực dân đâu"
+    },
+    {
+     "post_id": "44590348",
+     "number": 12,
+     "author": "Hôi Phát Lão Giả",
+     "url": "https://voz.vn/p/44590348/",
+     "created_at": "2026-12-06T21:00:36+00:00",
+     "reactions": 3,
+     "text": "Toàn hôn quân thì khí tiết con mẹ gì"
+    },
+    {
+     "post_id": "44590351",
+     "number": 13,
+     "author": "Thiểm Tây 1949",
+     "url": "https://voz.vn/p/44590351/",
+     "created_at": "2026-12-06T21:05:18+00:00",
+     "reactions": 3,
+     "text": "Nam Tống củng ác bỏ mẹ\nTrận Thái Châu sao khi liên minh Tống Mông hạ thành Thái Châu, đúng kiểu già trẻ k tha\nKim Ai Tông vs đám tướng nhà Kim được cái khi thành bị phá thì tự sát hết để k bị làm nhục."
+    },
+    {
+     "post_id": "44590395",
+     "number": 17,
+     "author": "chaubac8",
+     "url": "https://voz.vn/p/44590395/",
+     "created_at": "2026-12-06T22:35:57+00:00",
+     "reactions": 3,
+     "text": "Ý là sao? Đọc sử mà mày ghi Vu Khiêm là th tao cũng bó tay. Ko cùng quốc gia nhưng cũng phải tôn trọng những tiền nhân khí tiết như vậy chứ mày."
+    },
+    {
+     "post_id": "44590410",
+     "number": 19,
+     "author": "chaubac8",
+     "url": "https://voz.vn/p/44590410/",
+     "created_at": "2026-12-06T22:58:16+00:00",
+     "reactions": 3,
+     "text": "Tống sử chính thống của nhà Nam Tống chỉ ghi sơ sài qua loa sau sự kiện Tĩnh Khang. Còn việc 2 cha con nhà này và hoàng thất Bắc Tống bị hành hạ xuất phát từ 3 nguồn\n1.Kim sử: cũng kể ra sự trừng phạt của Kim với đám Bắc Tống nhưng chắc chắn những chi tiết quá nhẫn tâm hay những chi tiết trái luân thường đạo lý ko ghi\n2.\nThiết phẫn lục và thiết phẫn tục lục là 1 bộ dã sử/sử kí được viết lại và biên soạn dưới danh nghĩa của Tân Khí Tật - 1 viên quan yêu nước thời Nam Tống. Ông thuộc phái chủ chiến nên lời văn có thể thêm thắt để kích động căm thù từ dân Nam Tống. Độ tin cậy tầm 50%.\n3. Tục Tự Trị Thông Giám viết và soạn cuối thế kỉ 18 thời Càn Long tiếp theo dòng lịch sử của Tự Trị Thông Giám. Bộ này sau sự kiện Tĩnh Khang 650 năm mà tình tiết còn nặng đô hơn vì tổng hợp trong dân gian. Dĩ nhiên dưới ngòi bút của quan lại hậu Kim ak Mãn Thanh thì sỉ nhục triều đình người Hán càng dễ vua duyệt in ấn."
+    },
+    {
+     "post_id": "44590555",
+     "number": 25,
+     "author": "Thiểm Tây 1949",
+     "url": "https://voz.vn/p/44590555/",
+     "created_at": "2026-12-07T00:12:02+00:00",
+     "reactions": 3,
+     "text": "đẻ ra 1 đống con nữa chứ...\ntrong số vua bị bắt tù binh thì du học sinh Ngõa Lạc là sướng nhất\nCứ 1 ngày xẻ thịt 1 con cừu cho Minh Anh Tông ăn, cung cấp tùy tùng hầu hạ. Dã Tiên còn muốn gã em gái mình cho Minh Anh Tông\nDã Tiên chết Minh Anh Tông còn lập bài vị"
+    },
+    {
+     "post_id": "44593184",
+     "number": 45,
+     "author": "Yeu Thuy Sinh",
+     "url": "https://voz.vn/p/44593184/",
+     "created_at": "2026-12-07T03:17:29+00:00",
+     "reactions": 3,
+     "text": "NỖI NHỤC TĨNH KHANG: PHẢI CHĂNG DO NỮ CHÂN QUÁ MẠNH\nMỗi khi nhắc đến sự kiện Tĩnh Khang dẫn đến diệt vong của nhà Bắc Tống, nhiều người thường quy kết nguyên nhân thất bại vào sự chênh lệch lớn về sức chiến đấu giữa quân đội hai nước. Họ cho rằng chính bởi vì quân Nữ Chân vượt một vạn là không thể đánh bại, nên khi đối đầu với quân Tống yếu kém, họ mới có thể liên tục tạo ra những chiến thắng quân sự khó tưởng tượng đối với hậu thế.\nTuy nhiên, trong thời đại binh khí lạnh, sức chiến đấu của binh lính không chỉ phụ thuộc vào thể chất hay kỹ năng chiến đấu. Hơn nữa, trong biến cố Tĩnh Khang, triều đình Bắc Tống cũng đã điều động lực lượng Tây quân từ biên giới Tống - Tây Hạ cùng các đơn vị biên phòng khác.\nThực tế, so với cách giải thích chung chung về sự chênh lệch sức mạnh, sự kém hiệu quả và bất lực của triều đình Bắc Tống trong công tác điều quân mới chính là nguyên nhân cốt lõi dẫn đến thảm họa Tĩnh Khang.\nTrong quá trình xảy ra nỗi nhục Tĩnh Khang, kỵ binh Nữ Chân đã hai lần nam hạ vây hãm Biện Kinh. Lần thứ nhất là vào tháng 12 năm Tuyên Hòa thứ 7, năm 1125, lần thứ hai là vào tháng 8 năm 1126, niên hiệu Tĩnh Khang thứ 1.\nTrong hai lần vây thành, tương quan lực lượng giữa hai bên dưới chân thành Biện Kinh là khác nhau. Ở lần vây hãm đầu tiên, cánh quân phía Tây của Hoàn Nhan Tông Hàn bị ghim chặt dưới thành Thái Nguyên, không thể tiến đánh Biện Kinh. Do đó, lực lượng tham gia vây thành chỉ có cánh quân phía Đông của Hoàn Nhan Tông Vọng.\nTheo ghi chép trong Tĩnh Khang Truyện Tín Lục của Lý Cương, một đại thần nổi tiếng chống quân Kim, quân đội dưới trướng Hoàn Nhan Tông Vọng chỉ có 6 vạn người. Trong khi đó, phía Bắc Tống, quân túc vệ trong kinh thành bị thiếu hụt nghiêm trọng, chỉ còn 3 vạn vệ sĩ.\nTuy nhiên, nhờ chiếu chỉ cần vương được ban bố sớm, đến ngày 27 tháng Giêng năm Tĩnh Khang thứ nhất, năm 1126, số quân cứu viện tập hợp dưới chân thành Biện Kinh đã lên tới hơn 20 vạn, bao gồm cả Tây quân tinh nhuệ do danh tướng vùng Tây Bắc là Chủng Sư Đạo chỉ huy, cùng các đội cung thủ, đao thủ dũng mãnh từ vùng Hồ Nam, Hồ Bắc. Chính nhờ sức ép từ lực lượng tiếp viện hùng hậu này, mà Hoàn Nhan Tông Vọng sau nhiều lần công thành thất bại đã buộc phải ký hòa ước rồi rút quân về Bắc.\nNhưng đến lần vây hãm Biện Kinh thứ hai, tình thế đã thay đổi hoàn toàn. Cánh quân phía Tây, trước đó bị chặn đứng ở Thái Nguyên đã hợp binh với cánh quân phía Đông. Theo Tam Triều Bắc Minh Hội Biên, riêng tại chiến trường chính Biện Kinh, quân Kim đã lên tới 10 vạn.\nTrong khi đó, Bắc Tống sau trận đánh lần một đã chịu tổn thất nặng nề, quân túc vệ kinh thành suy yếu đến mức phải bắt cả dân ăn mày, du đãng để bổ sung quân số. Lực lượng cứu viện lần này cũng chỉ có 3 vạn quân của Nam Đạo Đô Tổng Quản Trương Thúc Dạ, cùng 8.000 quân của Vương Quỳnh và Trịnh Kiến Hùng.\nSự đảo ngược thế trận này đã dẫn đến kết cục bi thảm: Huy Tông, Khâm Tông bị bắt, Bắc Tống diệt vong trong biến cố Tĩnh Khang.\nVậy tại sao tương quan lực lượng giữa hai lần vây hãm Biện Kinh lại chênh lệch lớn đến vậy?\nThực tế, tình hình lần này cũng không khác mấy so với lần vây hãm Biện Kinh đầu tiên. Khi quân Kim một lần nữa nam hạ, triều đình Bắc Tống lại ban chiếu lệnh cho các địa phương: Các quan thú phải tự thân dẫn quân, gấp đường tiến về, ngày đêm không nghỉ, đến tiêu diệt giặc cướp.\nĐặc biệt sau khi phát hiện quân Kim đã áp sát thành Khai Phong, triều đình còn hứa hẹn những điều kiện cực kỳ ưu đãi như: Quân sĩ được phục hồi quan tước, dân chúng được miễn thuế 5 năm...để kêu gọi quân dân cả nước cần vương cứu giá.\nNhưng vấn đề nằm ở chỗ này: Trong lần vây hãm Biện Kinh đầu tiên, để giải vây cho kinh thành, triều đình cũng đã hạ chiếu điều động binh lính khắp nơi. Theo thống kê của các học giả, lực lượng cần vương được huy động lần đó ít nhất là trên 50 vạn quân.\nTrước danh tiếng hung hãn của kỵ binh Nữ Chân vừa diệt Liêu, vua tôi Bắc Tống đã cố gắng dùng ưu thế số lượng áp đảo để buộc đối phương rút lui. Đối với một triều đình có nền quân sự yếu kém như Bắc Tống, đây dường như là một lựa chọn an toàn.\nTuy nhiên, hậu quả của việc dốc toàn lực này cực kỳ nghiêm trọng: Ngoài lộ Hà Bắc ở gần kinh kỳ, quân các lộ khác phải hành quân từ những vùng rất xa xôi, hậu cần tiếp tế trên đường đi cực kỳ khó khăn.\nĐặc biệt là trong thời khắc nguy nan khi quân Kim tiến xuống phía nam, triều đình Bắc Tống một mặt yêu cầu quân đội cứu viện tự chuẩn bị lương thảo, vũ khí và các nhu yếu phẩm khác, mặt khác lại ra lệnh nghiêm ngặt cho các quan chức địa phương phải đảm bảo hậu cần cho lực lượng này. Tuy nhiên, những mệnh lệnh vội vã ban ra trong tình thế cấp bách chỉ có thể được coi là kiểu chỉ huy mơ hồ, thiếu cụ thể, giống như cảnh tướng bại trận trong phim truyền hình hét lên: Tất cả cố lên, không được lùi, những mệnh lệnh chỉ huy dạng này hoàn toàn không có hiệu quả chỉ đạo thực tế.\nHậu quả là việc điều phối lương thảo, vật tư ở các địa phương gặp vô vàn khó khăn, mâu thuẫn chồng chất. Điển hình như trường hợp Tây Bắc Chủng gia quân, một đội quân tinh nhuệ dày dạn chiến trận, vâng lệnh vua ngày đêm gấp rút hành quân. Sau khi vòng vây đầu tiên của quân Kim ở Biện Kinh được giải tỏa, dưới sự chỉ huy của lão tướng Chủng Sư Trung, họ tiến đến Thái Nguyên để chặn đánh bộ tướng Hoàn Nhan Tông Hàn của quân Kim. Thế nhưng, một đội quân mang trọng trách lớn như vậy lại rơi vào cảnh Ba ngày không có lương thực, mỗi ngày chỉ được một thìa đậu để lót dạ. Cuối cùng, trong tình trạng lương thảo cạn kiệt, đội quân bị cô lập tiến sâu vào đất địch, tinh thần binh sĩ dưới quyền Chủng Sư Trung hoàn toàn sụp đổ. Bản thân ông ta dẫn thân binh giao chiến với địch, bị trọng thương nhiều vết rồi tử trận. Đáng chú ý là anh trai Chủng Sư Trung là Chủng Sư Đạo lúc đó được bổ nhiệm làm Tuyên phủ sứ Hà Bắc - Hà Đông, về lý thuyết là người phụ trách điều phối chống quân Kim. Người ta thường nói trong triều có người thân thì dễ hành sự, thế mà ngay cả Chủng Sư Trung cũng không tránh khỏi cảnh bại trận tử vong, thì có thể tưởng tượng được hoàn cảnh của các đội Cần vương quân khác ra sao.\nĐiều này không có nghĩa là các quan chức địa phương thời đó hoàn toàn thờ ơ với việc cứu giá triều đình. Ngược lại, trong lần vây hãm Biện Kinh đầu tiên, khi thành chưa bị phong tỏa hoàn toàn và mệnh lệnh triều đình vẫn thông suốt, không ít quan lại đã bị cách chức vì thiếu năng lực xử lý tình huống. Vấn đề nằm ở chỗ: Nữ tài khó xoay sở khi không có gạo, với nguồn dự trữ địa phương thời Tống, việc đảm bảo hậu cần cho các đạo quân cứu viện đôi khi vượt quá khả năng.\nVí dụ như thời Tống Thần Tông, Bắc Tống từng phái 5 đạo quân chinh phạt Tây Hạ. Nhiều người cho rằng chia quân tác chiến như vậy là một quyết định thiếu sáng suốt về mặt chiến thuật, nhưng không còn cách nào khác. Dưới thời Tống Thần Tông, triều đình đã thay đổi bố trí quân sự: vốn theo nguyên tắc tập trung binh lực ở trung ương để kiểm soát địa phương, kinh thành vốn có lực lượng hùng hậu nhất, nhưng để đối phó Tây Hạ, Bắc Tống phải điều quân trọng điểm lên vùng Tây Bắc. Như lời nhận xét của Vương Diên người Quán Đào: Vùng Tây Bắc chỉ chiếm 40 phần trăm diện tích cả nước nhưng phải nuôi tới 70 phần trăm quân đội Bắc Tống, từ lâu đã kiệt quệ. Với năng lực hậu cần như vậy, nếu 30 vạn đại quân tập trung vào một hướng tấn công duy nhất, đó sẽ là một thảm họa quân sự không thể tránh khỏi.\nTình hình của các đạo quân Cần vương của Bắc Tống cũng tương tự. Những vùng đất lâu nay thái bình của Bắc Tống vốn không đủ khả năng chu cấp cho một lực lượng quân sự quy mô lớn như vậy. Một khi số lượng quân cứu viện vượt quá giới hạn tiếp nhận của địa phương cùng lúc kéo đến, hậu quả tiêu cực sẽ khó lường. Điều trớ trêu hơn là, trong chiếu chỉ Cần vương, triều đình nhà Tống còn khuyến khích cả giặc cướp, thổ phỉ tham gia để được miễn tội, khiến đội quân cứu viện hỗn tạp đủ loại. Một số quan chức địa phương buộc phải đóng cổng thành, từ chối cho quân Cần vương vào nghỉ ngơi. Trong bối cảnh đó, việc đảm bảo hậu cần cho những đạo quân này càng trở nên bấp bênh.\nVề lý thuyết, nếu triều đình nhà Tống quy hoạch hệ thống hành quân cho quân Cần vương, tránh tập trung quá đông ở một địa phương, có thể giảm thiểu hoặc ngăn chặn tình trạng thiếu lương thực, quân nhu. Nhưng đó chỉ là trên giấy tờ. Một chính quyền phong kiến khó lòng thực hiện được sự điều phối tinh vi đến vậy. Hơn nữa, trong hoàn cảnh lúc bấy giờ, đừng nói đến việc kiểm soát chi tiết, ngay cả con số quân đội mà triều đình nắm giữ cũng không được thống kê chính xác. Trong cuốn Khảo về số lượng quân đội thời Tống, tác giả Trình Minh Sinh chỉ ra rằng nhà Tống thiếu hẳn hệ thống thống kê cơ bản về binh lực. Đây không phải là vấn đề ăn lương ma, tệ nạn phổ biến của mọi triều đại, mà là việc nhà Tống thậm chí không có phương pháp thống kê quy mô về quân số. Những con số được ghi chép đôi khi mâu thuẫn nhau do cách tính khác biệt, khiến chúng trở nên đáng ngờ.\nTrong Tục Tư Trị Thông Giám Trường Biên có ghi lại một chi tiết khá kỳ lạ: chỉ trong ba mục nhật ký ngày Tân Mùi, Ất Hợi và Kỷ Mão vào tháng 2 năm 1074, niên hiệu Hi Ninh thời Tống Thần Tông, quân số ở Hà Bắc đã xuất hiện ba con số khác nhau lần lượt là 7 vạn, 8 vạn 9 nghìn và 9 vạn. Đáng chú ý, hai trong số đó do chính Tống Thần Tông đề cập. Sự hỗn loạn trong thống kê quân số thời Tống, từ đó có thể thấy rõ.\nNgay cả dưới thời Tống Thần Tông, một vị hoàng đế còn nhiều chí tiến thủ mà tình hình đã như vậy, thì đến thời Huy Tông, Khâm Tông khi mọi thứ đã trầm trệ khó cứu, hẳn còn tệ hơn nhiều. Việc mong đợi các đại thần trong tình thế gấp rút khi quân Kim nam tiến có thể điều phối chính xác các đạo quân Cần vương khắp nơi, cũng là điều quá sức với họ. Hơn nữa, ngay cả những đại thần tài năng như Lý Cương, dù thực sự muốn đứng ra sắp xếp, cũng chỉ có thể bất lực mà thôi.\nTrong hơn một năm kể từ khi người Nữ Chân tiến xuống phía nam, triều đình Bắc Tống liên tục thiếu vắng một cơ quan chỉ huy thống nhất có thể điều phối quân sự để kháng cự quân Kim. Từ cơ quan Thân chinh hành doanh sứ ty ban đầu, đến Kinh kỳ, Hà Bắc, Hà Đông tuyên phủ sứ ty sau này, rồi cuối cùng là Đại đề cử thủ ngự ty và Tứ đạo đô tổng quản cùng tồn tại song song, tất cả những tổ chức mang tên gọi khác nhau này đều thiếu đi quyền quyết đoán thực sự. Như Tống Khâm Tông đã nói khi mới lên ngôi, ông luôn cố gắng duy trì tôn chỉ tổ tông về một chế độ quan lại Nguyên Phong, trong bối cảnh các cơ quan chồng chéo và kiềm chế lẫn nhau này, ngay cả những đại thần quan trọng như Lý Cương, Chủng Sư Đạo cũng không thể kiểm soát được một tướng địa phương chỉ huy 3.000 quân như Diêu Bình Trọng. Trong sự kiện mờ ám Diêu Bình Trọng cướp doanh trại, vị hoàng đế nôn nóng thành công đã bỏ qua hai đại thần, trực tiếp ra lệnh cho Diêu Bình Trọng ngay trong đêm tấn công doanh trại quân Kim, không chỉ tổn thất binh lực mà còn suýt khiến Triệu Cấu, khi đó còn là Khang vương bị quân Kim giết chết, điều này dường như cũng là một trong những lý do khiến trong lần vây hãm Biện Kinh lần thứ hai, Triệu Cấu dù nắm trong tay hơn 30 vạn quân nhưng lại thờ ơ với số phận Biện Kinh. Sự kiện này chính là hình ảnh thu nhỏ của tình trạng chỉ huy hỗn loạn thời Tĩnh Khang.\nTrong sự kiện cướp doanh trại đầy bí ẩn như La Sinh Môn này, thái độ của hoàng đế Khâm Tông rất đáng suy ngẫm. Vốn từng khiếp sợ đến cùng cực trước việc quân Kim vây thành, sau khi quân Tây quân tiếp viện đến, ông ta cuối cùng đã quyết định quyết chiến với quân Kim. Tuy nhiên, có lẽ do bản thân Diêu Bình Trọng thuyết phục, ông ta đã quyết định liều một phen, sử dụng bộ hạ của Diêu Bình Trọng để đột kích doanh trại. Nhưng sau khi kế hoạch thất bại, trước sự chất vấn của quân Kim, ông ta lại đổ hết trách nhiệm lên đầu Diêu Bình Trọng, Lý Cương và những người khác.\nVị hoàng đế cuối cùng chết ở thành Ngũ Quốc này có tính cách nhút nhát và hay thay đổi. Ngay trong ba ngày đầu lên ngôi, ông ta đã ba lần dao động giữa các phương án Ngự giá thân chinh, chạy về phía nam và giữ kinh thành. Đặc điểm tính cách thất thường, không có nguyên tắc này đã có ảnh hưởng lớn đến sự bùng nổ của biến cố Tĩnh Khang. Sau khi trận vây thành lần thứ hai nổ ra, lý do triều đình nhà Tống mãi đến ngày 18 tháng 11 nhuận mới bắt đầu phái sứ giả bí mật đi các nơi triệu tập quân tiếp viện, cũng liên quan đến sự do dự của bản thân ông ta giữa chiến tranh và hòa đàm.\nChính vì sự do dự của triều đình nhà Tống, các đạo quân địa phương vốn đã bị tổn thất nặng nề sau lần tiếp viện đầu tiên, mãi đến lúc này mới bắt đầu chuẩn bị huy động binh lực cứu viện. Thế nhưng, lúc này đây, những đội quân tiếp viện kiệt sức và thiếu thốn lương thảo lại phải đối mặt với tình cảnh Biện Lương đã bị quân Kim vây khốn. Đặc biệt, đội quân Tây quân lực lượng tinh nhuệ nhất trong các đạo quân cứu viện còn phải đương đầu với năm vạn quân Kim đang chặn đứng ở Đồng Quan, vừa được nghỉ ngơi lại vừa sẵn sàng chiến đấu.\nNhìn chung, trước mối đe dọa từ quân Kim, triều đình nhà Tống ban đầu dự định dựa vào số lượng lớn quân tiếp viện từ các địa phương để uy hiếp đối phương. Tuy nhiên, do thiếu một cơ quan chỉ huy thống nhất, cách huy động thô sơ này đã làm suy kiệt nghiêm trọng tiềm lực chiến tranh của nhà Tống.\nĐồng thời, việc Tống Khâm Tông bản thân cứ lưỡng lự giữa đánh và hòa đã khiến cơ hội chiến đấu bị bỏ lỡ. Đây chính là nguyên nhân khiến trong trận Biện Kinh lần thứ hai, nhà Bắc Tống không chỉ hoàn toàn thua kém về chất lượng binh lính mà ngay cả số lượng cũng khó lòng cân bằng với quân Kim. Dưới sự thất bại toàn diện cả về chất lẫn lượng, việc Biện Kinh thất thủ và hai vị hoàng đế bị bắt đi lên phương bắc là điều không thể tránh khỏi."
+    },
+    {
+     "post_id": "44593190",
+     "number": 47,
+     "author": "Tsuburaya Mitsuhiko",
+     "url": "https://voz.vn/p/44593190/",
+     "created_at": "2026-12-07T03:17:46+00:00",
+     "reactions": 3,
+     "text": "thì bởi lập ra bởi võ tướng đảo chính nên sợ sau này điều đó lặp lại nên mới bóp bọn võ tướng, đôn bọn quan văn lên chứ sao. nên nó mới giàu vl. nhưng phải công nhận map thằng Tống thời đó khó đi (MC, Kim, Liêu...) toàn hàng khủng, may ra bắt nạt dc anh Đại Lý đoàn thị, Đại Vịt mà bắt nạt cũng k nên thân, còn bị cụ LTK đánh cho 1 trận. nó giữ dc thế cũng là giỏi r"
+    },
+    {
+     "post_id": "44593209",
+     "number": 48,
+     "author": "Yeu Thuy Sinh",
+     "url": "https://voz.vn/p/44593209/",
+     "created_at": "2026-12-07T03:18:46+00:00",
+     "reactions": 3,
+     "text": "Đọc kỹ về những trò hề do Huy tông và Thái Kinh làm ra trong suốt giai đoạn 1100-1124. Những trò hề hại nước hại dân của Huy tông và Thái Kinh thật sự đã đẩy toàn dân Bắc Tống vào cảnh phá sản toàn dân và chênh lệch giàu nghèo khủng khiếp, bất công xã hội đầy rẫy. Nếu Tống Triết tông sống lại sẽ hối hận vì bản thân ông ta lỡ sinh ra đứa con súc sinh như Huy tông và Chương Tiết thì than khóc uất ức hộc máu c.h.ế.t thêm vì Huy tông phá nát sạch thành quả và lợi thế quân sự cực tốt được ông ta khó nhọc xây đắp cho Bắc Tống."
+    },
+    {
+     "post_id": "44593852",
+     "number": 53,
+     "author": "Agent Orange",
+     "url": "https://voz.vn/p/44593852/",
+     "created_at": "2026-12-07T03:57:56+00:00",
+     "reactions": 3,
+     "text": "Éo phải cứ mõm nói muốn là được. Phong kiến tàu khựa phải 20 đời mới có 1 đời mạnh, 9 đời trung bình, 10 đời nát. Hên hên gặp đúng lúc du mục yếu mà đúng cái 1 đời tàu mạnh thì mới dẹp được du mục, còn không thì cũng ngang ngang nhau toàn giao lưu võ thuật qua lại. Còn khoảng thời gian mà du mục mạnh tàu nát thì ta có các sự kiện banh xác. Phim tàu hay có câu \"thời thế tạo anh hùng\", Hán Vũ Đế thì cũng phải gặp đúng thời chứ xuyên không vô thời nát thì cũng banh."
+    },
+    {
+     "post_id": "44594629",
+     "number": 61,
+     "author": "ankinalim",
+     "url": "https://voz.vn/p/44594629/",
+     "created_at": "2026-12-07T04:43:47+00:00",
+     "reactions": 3,
+     "text": "Anh Tông này ché đỏ mất dạy vcl\nCả nước gồng mình kháng địch thì hắn ở nước ngoài đớp bò\nVề nước rồi thì trả thù phe cánh cũ, hãm hại trung lương\nLợi dụng lúc ông vua đau bệnh sắp chết thì cướp ngôi\nLoại này chặt 3 khúc ném sông\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44594885",
+     "number": 65,
+     "author": "Ngọc Thụ Lâm Phong.",
+     "url": "https://voz.vn/p/44594885/",
+     "created_at": "2026-12-07T05:03:19+00:00",
+     "reactions": 3,
+     "text": "Nhà Tống này cũng có đặc điểm tương tự nhà Tống thời Xuân Thu: giàu, đánh đấm kém, trọng lễ lạt/văn hoá.\nDo đặc điểm địa lí thuận lợi cho buôn bán giao thương, kte văn hoá phát triển. Nhưng cũng không thuận lợi cho phòng thủ.\nMà có vẻ là đại diện tốt cho bản tính của cả dân đại lục: đánh đấm kém, thù dai, sống trong ảo tưởng/xã hội lí tưởng."
+    },
+    {
+     "post_id": "44595059",
+     "number": 71,
+     "author": "Omezgardto",
+     "url": "https://voz.vn/p/44595059/",
+     "created_at": "2026-12-07T05:20:36+00:00",
+     "reactions": 3,
+     "text": "Ái chà"
+    },
+    {
+     "post_id": "44595065",
+     "number": 72,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44595065/",
+     "created_at": "2026-12-07T05:21:49+00:00",
+     "reactions": 3,
+     "text": "Thường hành hạ theo kiểu sỉ nhục vua nước người ta vậy rất hiếm trong lịch sử, dù anh có thắng trận nhưng vua địch đã đầu hàng thì thường sẽ không làm khó. Hoặc là giết luôn để giữ danh dự cho người ta\nSau này Hốt Tất Liệt diệt Nam Tống và Đại Lý thì ông đều đối xử khoan dung cho vua thất trận.\nTống Cung Đế được vua Nguyên ban chức, gả con gái\nVua Đại Lý là Đoàn Hưng Trí tiếp tục được cho giữ chức ở Đại lý, cha truyền con nối\nCùng là gốc gác du mục nhưng triều Nguyên nó cư xử ra dáng con người hơn triều Kim\nHậu nhân nhà Kim là Mãn Thanh sau này khi vào Trung Quốc còn làm đám ma to cho Sùng Trinh trước rồi mới làm gì làm"
+    },
+    {
+     "post_id": "44595139",
+     "number": 75,
+     "author": "tester_321",
+     "url": "https://voz.vn/p/44595139/",
+     "created_at": "2026-12-07T05:27:52+00:00",
+     "reactions": 3,
+     "text": "Lạm bàn một chút. Lúc đầu mình cũng thắc mắc là tại sao nhà Tống lại trọng văn khinh võ như vậy. Nhưng sau đọc thêm mới hiểu là nhà Tống lập sau thời Ngũ Hồ Thập Lục Quốc, nơi võ lực được đặt lên hàng đầu, người coi nhau như chó lợn, giết hiếp ăn thịt người đủ cả. Nó cực kỳ kinh khủng, vì thế sau thời đấy lễ nghĩa mới được đặt lên đầu, để tránh tái diễn cảnh tương tự. Thứ 2 là từ đấy quyền lực mới thật sự tập trung vào chính quyền trung ương, bãi bỏ việc các tiết độ sứ nắm quyền ở các nơi. Nhìn vào bối cảnh có thể hiểu được lý do, cũng 1 phần tại sao nhà Tống nò giàu như vậy. Nhưng cuối cùng thì lại thành ra quân đội yếu quá, đánh không lại là bị thịt thôi"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306050",
+   "title": "Sinh viên chưa kịp ra trường, việc làm đã biến mất?",
+   "url": "https://voz.vn/t/sinh-vien-chua-kip-ra-truong-viec-lam-da-bien-mat.1306050/",
+   "prefix": "",
+   "op_author": "Cổ_Đông_BSR",
+   "op_created_at": "2026-12-07T00:59:38+00:00",
+   "article_url": "https://tienphong.vn/sinh-vien-chua-kip-ra-truong-viec-lam-da-bien-mat-post1900369.tpo",
+   "article_source": "tienphong.vn",
+   "article_excerpt": "TPO - Trí tuệ nhân tạo đang làm thay đổi nhanh chóng thị trường lao động. Nhiều công việc có khi sẽ biến mất trước khi sinh viên ra trường. Điều này đặt ra yêu cầu đổi mới chương trình đào tạo, tăng cường sự tham gia của doanh nghiệp, giúp sinh viên không chỉ tích lũy kiến thức mà còn có năng lực tạo ra giá trị.\nNguy cơ “ảo tưởng” về năng lực​\nĐây là vấn đề được các chuyên gia, doanh nghiệp đặt ra tại Hội nghị công giới năm 2026 của Đại học Kinh tế Quốc dân với chủ đề triển khai tích hợp nội dung về phân tích dữ liệu và trí tuệ nhân tạo, tinh thần doanh nhân và khởi nghiệp vào chương trình đào tạo, góp phần nâng cao chất lượng đào tạo.\nÔng Nguyễn Hữu Hiệu, Tổng Giám đốc Công ty Cổ phần FiinGroup cho rằng, thị trường lao động đang thay đổi với tốc độ nhanh chưa từng có. Không chỉ sinh viên năm thứ nhất, thứ hai mà những sinh viên chuẩn bị tốt nghiệp cũng đang phải đối mặt với thách thức lớn.\nSinh viên được đào tạo để làm những công việc nhất định, nhưng khi ra trường, những công việc đó có thể đã không còn tồn tại.\nDẫn chứng từ thực tế ngành ngân hàng, ông Hiệu cho biết, trong năm 2026, ngành này đã cắt giảm gần 4.000 nhân sự và xu hướng này có thể tiếp tục trong năm 2027 khi một số công việc mang tính lặp lại được\ntrí tuệ nhân tạo (AI)\nthay thế.\nThông thường, sinh viên mới tốt nghiệp sẽ đảm nhận vị trí trợ lí, chuyên viên cấp thấp trước khi trở thành chuyên viên cấp cao, chuyên gia. Tuy nhiên, khi AI xuất hiện, ngay cả vị trí trợ lí cũng có thể không còn.\nLàm thế nào để sinh viên trở thành chuyên viên, chuyên gia khi nấc thang đầu tiên trong sự nghiệp đã bị đứt gãy là câu hỏi mà cả nhà trường và doanh nghiệp phải cùng tìm lời giải.\nTheo ông Hiệu, hiện vẫn tồn tại khoảng cách lớn giữa kì vọng của doanh nghiệp và năng lực thực tế của sinh viên. Đầu tư nhiều cho AI chưa chắc tạo ra năng lực; sự tự tin của sinh viên không đồng nghĩa với khả năng làm việc; có kiến thức cũng chưa chắc có khả năng thực thi.\nĐáng lưu ý, khi giảng viên sử dụng AI để soạn bài giảng, ra bài tập, sinh viên dùng AI làm bài, giảng viên tiếp tục dùng AI chấm bài và sinh viên lại dùng AI để phản biện, vòng lặp này có thể tạo ra sự “ảo tưởng về năng lực”, dẫn đến những đánh giá sai lệch về khả năng thực tế của người học.\nÔng Hiệu đề xuất xây dựng tháp năng lực của con người trong kỉ nguyên AI với 5 tầng: kiến thức, kĩ năng, phán đoán, thực thi và trách nhiệm, cao nhất là khả năng tạo ra giá trị.\nĐể làm được điều này, các trường đại học cần tích hợp bài toán, dữ liệu thực tế của doanh nghiệp vào chương trình giảng dạy. Doanh nghiệp không chỉ tham gia thỉnh giảng mà còn cùng ra đề bài, chấm kết quả thực hành, đánh giá năng lực sinh viên.\nSự đồng hành phải diễn ra xuyên suốt quá trình đào tạo, thu hẹp khoảng cách giữa đánh giá của nhà trường và yêu cầu của thị trường lao động.\nCùng quan điểm, TS Phạm Thị Nguyệt Nga, Giám đốc phân tích dữ liệu khu vực châu Á - CRIF Asia cho rằng, đưa dữ liệu và AI vào chương trình đào tạo không còn là sự lựa chọn mà đã trở thành tất yếu.\nTuy nhiên, kiến thức chuyên môn mới chỉ là điều kiện cần. Sinh viên cần được trang bị các kĩ năng mềm, đặc biệt là tư duy của nhà khởi nghiệp, doanh nhân. Sinh viên cần có tư duy tìm kiếm cách giải quyết vấn đề mới, sẵn sàng đề xuất sáng kiến và chịu trách nhiệm về những quyết định của mình.\nViệc thực tập ngay từ khi còn ngồi trên ghế nhà trường cũng giúp sinh viên hiểu rõ hơn về ngành nghề, nhận diện thế mạnh bản thân, xác định định hướng nghề nghiệp, đồng thời trau dồi kĩ năng làm việc nhóm, giải quyết vấn đề và quản lí thời gian.\nĐào tạo để làm chủ công nghệ​\nTS Nguyễn Quang Huy, Hiệu trưởng Trường Công nghệ, Đại học Kinh tế Quốc dân nhìn nhận, sự phát triển của AI đặt giáo dục đại học trước nhiều thách thức, từ nguy cơ suy giảm năng lực tư duy do sử dụng AI thụ động, khó đánh giá năng lực thực chất của người học đến những vấn đề về đạo đức, trách nhiệm đối với sản phẩm được tạo ra.\nTrong khi đó, chương trình đào tạo khó có thể theo kịp tốc độ phát triển của công nghệ.\nĐể ứng phó,\nĐại học Kinh tế Quốc dân\ntriển khai khóa học AI đầu khóa đối với tất cả sinh viên, hướng dẫn người học sử dụng AI một cách chủ động.\nĐại học này cũng thiết kế công cụ AI riêng, giúp sinh viên tiếp cận kiến thức theo các thang bậc nhận thức của Bloom, từ ghi nhớ, hiểu, vận dụng đến sáng tạo, thay vì đi thẳng tới khâu sáng tạo mà bỏ qua quá trình tích lũy kiến thức.\nMục tiêu là đào tạo sinh viên làm chủ công nghệ chứ không đơn thuần sử dụng công nghệ. Trong bối cảnh AI phát triển, kiến thức chuyên sâu về một lĩnh vực cụ thể sẽ tạo ra lợi thế cạnh tranh cho người học.\nMột số sản phẩm ứng dụng thực tế đã được phát triển như phát hiện bệnh qua âm thanh, hỗ trợ chẩn đoán ung thư từ hình ảnh X-quang, tối ưu lịch khám bệnh, xây dựng hệ thống quản trị doanh nghiệp.",
+   "status": "ok",
+   "pages_scanned": 10,
+   "replies": 183,
+   "total_reactions": 109,
+   "base_score": 401.0,
+   "hot_score": 40.938,
+   "top_comments": [
+    {
+     "post_id": "44590976",
+     "number": 2,
+     "author": "[Revesi]",
+     "url": "https://voz.vn/p/44590976/",
+     "created_at": "2026-12-07T01:07:54+00:00",
+     "reactions": 3,
+     "text": "Sau này cứ cho con cái học nghề chân tay, tuy dầu mỡ, cực nhọc tí nhưng ít bị nỗi lo mất hoặc ko có việc vì AI. Như là chui gầm bàn đấu dây mạng cho chị e mặc váy là đc\n)"
+    },
+    {
+     "post_id": "44590983",
+     "number": 3,
+     "author": "lieutruc88",
+     "url": "https://voz.vn/p/44590983/",
+     "created_at": "2026-12-07T01:08:24+00:00",
+     "reactions": 3,
+     "text": "bây giờ sinh viên năm 4 cntt sắp ra trường chắc khó khăn lắm"
+    },
+    {
+     "post_id": "44591018",
+     "number": 4,
+     "author": "midoriyaizuku",
+     "url": "https://voz.vn/p/44591018/",
+     "created_at": "2026-12-07T01:11:00+00:00",
+     "reactions": 3,
+     "text": "Giờ chơi dating app còn thấy mấy em lên đó kiếm việc nữa"
+    },
+    {
+     "post_id": "44591079",
+     "number": 5,
+     "author": "Cổ_Đông_BSR",
+     "url": "https://voz.vn/p/44591079/",
+     "created_at": "2026-12-07T01:15:23+00:00",
+     "reactions": 3,
+     "text": "bh ra trường kiếm việc khó, thằng e học cntt FPT ko xin nổi việc, mấy đứa cháu gái học kinh tế đối ngoại NT ra trường thấy xin việc toàn 8-10tr. sau bố mẹ lại kéo về tỉnh , xin cho vào bank.\n1 thằng thì may hơn , đợt thi bk điểmt thấp rớt xuống cơ điện tử bây giờ lại ngon."
+    },
+    {
+     "post_id": "44591096",
+     "number": 6,
+     "author": "Mr Tuna",
+     "url": "https://voz.vn/p/44591096/",
+     "created_at": "2026-12-07T01:16:18+00:00",
+     "reactions": 3,
+     "text": "Hãy cho tôi 20$, tôi sẽ đánh bại Facebook, tiktok, X ..."
+    },
+    {
+     "post_id": "44591101",
+     "number": 7,
+     "author": "ThanhLoMinhTam",
+     "url": "https://voz.vn/p/44591101/",
+     "created_at": "2026-12-07T01:16:42+00:00",
+     "reactions": 3,
+     "text": "Tầm 10 năm nữa bọn Robot nó làm đc hết vc chân tay rồi."
+    },
+    {
+     "post_id": "44591123",
+     "number": 9,
+     "author": "hoangvu322",
+     "url": "https://voz.vn/p/44591123/",
+     "created_at": "2026-12-07T01:18:27+00:00",
+     "reactions": 3,
+     "text": "Bật dating lên toàn thấy mấy em sinh viên viết bio tìm việc"
+    },
+    {
+     "post_id": "44591143",
+     "number": 10,
+     "author": "Paranexus 3",
+     "url": "https://voz.vn/p/44591143/",
+     "created_at": "2026-12-07T01:19:53+00:00",
+     "reactions": 3,
+     "text": "Robot nó thay cái một. Tầm này cho chúng nó theo mấy cái nghề mang thiên hướng tương tác giữa người với người, như kiểu bác sĩ hay luật sư thì sẽ đỡ lo bị AI thay thế hơn, nhưng tỉ lệ chọi chắc chắn tăng vì dân cũng đổ qua đó học."
+    },
+    {
+     "post_id": "44591197",
+     "number": 12,
+     "author": "dxking890",
+     "url": "https://voz.vn/p/44591197/",
+     "created_at": "2026-12-07T01:23:52+00:00",
+     "reactions": 3,
+     "text": "Việc làm cho các bạn nữ đầy ra, thằng nào bảo sinh viên ra trường ko có việc"
+    },
+    {
+     "post_id": "44591209",
+     "number": 14,
+     "author": "-N.T.K-ver2.0",
+     "url": "https://voz.vn/p/44591209/",
+     "created_at": "2026-12-07T01:24:53+00:00",
+     "reactions": 3,
+     "text": "thế đã bằng đám sinh viên điện hạt nhân chưa, ra trường chục năm việc vẫn còn trên dự án"
+    },
+    {
+     "post_id": "44591243",
+     "number": 17,
+     "author": "hoangvu322",
+     "url": "https://voz.vn/p/44591243/",
+     "created_at": "2026-12-07T01:27:30+00:00",
+     "reactions": 3,
+     "text": "Bác sĩ giờ cũng bị AI thay rồi, tôi giờ cảm cúm nhẹ cũng tham khảo chatgpt luôn đỡ phải ra viện"
+    },
+    {
+     "post_id": "44591279",
+     "number": 20,
+     "author": "Paranexus 3",
+     "url": "https://voz.vn/p/44591279/",
+     "created_at": "2026-12-07T01:29:34+00:00",
+     "reactions": 3,
+     "text": "Anh nhắm chatgpt chữa dc hết bệnh cho anh từ giờ đến cuối đời thì khỏi cần đi khám, đi chữa, đi mổ, đi tầm soát bệnh nữa. Tiết kiệm dc cả mớ tiền luôn nhé\nCòn tôi thì tôi vẫn đi khám chữa bệnh trực tiếp"
+    },
+    {
+     "post_id": "44591447",
+     "number": 24,
+     "author": "diepvienmia1",
+     "url": "https://voz.vn/p/44591447/",
+     "created_at": "2026-12-07T01:41:26+00:00",
+     "reactions": 3,
+     "text": "chưa tới lúc thôi, anh kia nói đúng đấy.sau này thêm bộ cảm biến gắn lên người, đo tim phổi, huyết áp các kiểu là xong. Đố bác sĩ nào chuẩn đoán bằng đấy. Bây giờ giới hạn là do chưa có thằng chịu trách nhiệm thay thôi"
+    },
+    {
+     "post_id": "44591887",
+     "number": 39,
+     "author": "hardy_alfort",
+     "url": "https://voz.vn/p/44591887/",
+     "created_at": "2026-12-07T02:06:07+00:00",
+     "reactions": 3,
+     "text": "Khó thay thế bác sĩ lắm anh. Bệnh nhân nhiều khi không biết rõ các triệu chứng cơ thể của chính mình đâu. Dữ liệu đầu vào đã sai thì chắc chắn định hướng chữa bệnh được trả ra sẽ sai"
+    },
+    {
+     "post_id": "44592064",
+     "number": 49,
+     "author": "kuruno",
+     "url": "https://voz.vn/p/44592064/",
+     "created_at": "2026-12-07T02:14:10+00:00",
+     "reactions": 3,
+     "text": "cán bộ nhé fen"
+    },
+    {
+     "post_id": "44592197",
+     "number": 57,
+     "author": "Alexander Thanh",
+     "url": "https://voz.vn/p/44592197/",
+     "created_at": "2026-12-07T02:20:10+00:00",
+     "reactions": 3,
+     "text": "vâng a"
+    },
+    {
+     "post_id": "44592516",
+     "number": 71,
+     "author": "defibanhmi",
+     "url": "https://voz.vn/p/44592516/",
+     "created_at": "2026-12-07T02:38:57+00:00",
+     "reactions": 3,
+     "text": "chứng tỏ Đông Lào kiểm soát lạm phát tốt đấy chứ. 10 năm trc mình ra trường cũng mức lương đấy r"
+    },
+    {
+     "post_id": "44592827",
+     "number": 78,
+     "author": "biring1",
+     "url": "https://voz.vn/p/44592827/",
+     "created_at": "2026-12-07T02:55:58+00:00",
+     "reactions": 3,
+     "text": "hồi xưa cũng đủ điểm học it hcmus nhưng vẫn chọn cơ điện tử ở spkt, giờ vẫn đang làm it nhưng có biến cái vẫn có thể làm nhúng, hoặc về lại máng lợn tự động hóa lúc mới ra trường."
+    },
+    {
+     "post_id": "44593503",
+     "number": 101,
+     "author": "YOASOBI_",
+     "url": "https://voz.vn/p/44593503/",
+     "created_at": "2026-12-07T03:37:55+00:00",
+     "reactions": 3,
+     "text": "anh này chắc bị ngáo đá , người bị bệnh về tâm lí đa phần là người khổ , người nghèo trong xã hội , họ không có tiền khám và cũng ko muốn khám vì sợ bị coi là tâm thần là điên. Còn người giàu á hả . Anh là cái j mà đòi tư vấn cho đám người giàu ???? Anh với họ khác môi trường sống , tiền bạc địa vị , họ ở tầng trên , họ nói anh còn chưa hiểu mà đòi tư vấn. Học mấy cái ngành tâm lí này đi diễn hài đọc thoại , đi lùa gà , mở khóa học ,...thì đc\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44596394",
+     "number": 124,
+     "author": "Vinh69",
+     "url": "https://voz.vn/p/44596394/",
+     "created_at": "2026-12-07T07:02:53+00:00",
+     "reactions": 3,
+     "text": "nghề này nói thật ở VN có cl mà làm ăn đc, dân VN nghe tâm lý học là 90% như thằng #101 thì còn lâu bs tâm lý mới đc coi trọng, trừ khi qua mẽo học 10 năm rồi ở đó làm luôn thì may ra"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306273",
+   "title": "Nhận diện biểu hiện mới của “Cách mạng màu” trên thế giới hiện nay và yêu cầu đặt ra đối với công tác giáo dục chính trị, tư tưởng cho thanh niên Việt",
+   "url": "https://voz.vn/t/nhan-dien-bieu-hien-moi-cua-cach-mang-mau-tren-the-gioi-hien-nay-va-yeu-cau-dat-ra-doi-voi-cong-tac-giao-duc-chinh-tri-tu-tuong-cho-thanh-nien-viet.1306273/",
+   "prefix": "",
+   "op_author": "bi.ban.hoai",
+   "op_created_at": "2026-12-07T07:35:02+00:00",
+   "article_url": "https://thanhnienviet.vn/nhan-dien-bieu-hien-moi-cua-cach-mang-mau-tren-the-gioi-hien-nay-va-yeu-cau-dat-ra-doi-voi-cong-tac-giao-duc-chinh-tri-tu-tuong-cho-thanh-nien-viet-nam-209261203232338248.htm",
+   "article_source": "thanhnienviet.vn",
+   "article_excerpt": "1. Nhận diện những biểu hiện mới của \"cách mạng màu\" trên thế giới hiện nay\nTrong cấu trúc chính trị quốc tế đương đại, \"cách mạng màu\" vẫn giữ nguyên bản chất là công cụ can thiệp chính trị, sử dụng sức ép quần chúng kết hợp với tác động từ bên ngoài nhằm lật đổ hoặc chuyển hóa chế độ chính trị tại các quốc gia có chủ quyền. Tuy nhiên, thực tiễn chính trị thế giới giai đoạn 2020–2026 cho thấy hiện tượng này đã thoát ly khỏi kịch bản \"kích động hậu bầu cử truyền thống\", để chuyển sang phương thức tinh vi và khó lường hơn. Đặc biệt, thanh niên và sinh viên thế hệ Z (Gen Z) không chỉ là đối tượng bị tác động nhận thức mà còn bị biến thành lực lượng xung kích trực tiếp trên cả mặt trận truyền thông số lẫn đường phố. Sự vận động mới của \"\"cách mạng màu\"\" thể hiện tập trung qua năm phương diện cụ thể sau:\nThứ nhất, dịch chuyển trọng tâm sang không gian mạng, sử dụng thuật toán và công nghệ giả mạo để thao túng nhận thức cộng đồng.\nNếu như các cuộc \"cách mạng màu\" truyền thống dựa chủ yếu vào việc tập hợp đám đông tại các quảng trường trung tâm, thì trong các biến động gần đây, mặt trận quyết định lại nằm trên các nền tảng mạng xã hội xuyên biên giới. Các chủ thể đứng sau triệt để khai thác thuật toán phân phối nội dung và mạng lưới tài khoản ảo tự động hóa để kiến tạo các vùng thông tin khép kín một chiều (hoặc hiệu ứng phòng vang thông tin), qua đó khuếch đại các bức xúc xã hội đơn lẻ thành khủng hoảng niềm tin mang tính hệ thống. Theo thống kê của Viện Internet Oxford, các chiến dịch thao túng dư luận có tổ chức trên mạng xã hội đã mở rộng quy mô ít nhất ở 81 quốc gia, trong khi các nền tảng số từng phải gỡ bỏ hơn 257 triệu bài đăng từ các tài khoản giả mạo phục vụ mục đích can thiệp chính trị.\n[1]\nĐơn cử như, tại Thái Lan, làn sóng biểu tình của giới trẻ dưới khẩu hiệu\n#MilkTeaAlliance\n(Liên minh trà sữa) đã chứng kiến hơn 500.000 bài đăng kích động trên mạng xã hội chỉ trong thời gian ngắn, buộc nhà chức trách phải phong tỏa hơn 2.200 trang web và tài khoản vi phạm.\n[2]\nĐặc biệt, với thanh niên - nhóm công chúng tiếp nhận thông tin chủ yếu qua các video ngắn trên mạng xã hội, sự thao túng thuật toán này kích hoạt mạnh mẽ tâm lý đám đông, khiến giới trẻ dễ dàng bị cuốn vào các trào lưu phản kháng được ngụy trang khéo léo dưới dạng thử thách trực tuyến hay hình ảnh châm biếm giải trí mà không nhận diện được động cơ chính trị ẩn giấu phía sau.\nThứ hai, tổ chức lực lượng theo mô hình mạng lưới phân tán, không công khai thủ lĩnh nhằm xóa nhòa dấu vết chỉ đạo, giật dây từ bên ngoài.\nNhằm vô hiệu hóa các biện pháp phòng ngừa và ngăn chặn sớm của cơ quan an ninh các nước sở tại, kịch bản \"cách mạng màu\" mới loại bỏ mô hình thủ lĩnh chính trị công khai, thay thế bằng cấu trúc vận hành \"không người lãnh đạo\" (leaderless movements) thông qua các ứng dụng nhắn tin mã hóa đầu cuối như Telegram, Signal và TikTok. Đơn cử, trong cuộc biểu tình phản đối Dự luật Tài chính tại Kenya vào tháng 6 năm 2024, giới trẻ Gen Z đã vận hành hoàn toàn trên không gian số mà không thông qua bất kỳ đảng phái chính trị truyền thống nào.\n[3]\nCác chỉ dẫn về thời gian, địa điểm tập trung, bản đồ thoát hiểm và cách thức đối phó với lực lượng chức năng được cập nhật theo thời gian thực qua các kênh ẩn danh, huy động hàng chục nghìn thanh niên xuống đường đồng loạt tại Nairobi, Mombasa, Kisumu và chiếm giữ tòa nhà Quốc hội Kenya vào ngày 25/6/2024. Trong cấu trúc mạng lưới linh hoạt này, thanh niên và sinh viên đóng vai trò là các \"hạt nhân kết nối\" trung gian nhờ khả năng làm chủ công nghệ vượt trội; họ tự nguyện đảm nhận việc dịch thuật tài liệu, thiết kế đồ họa truyền thông và điều phối hậu cần tại chỗ, qua đó tự nhân bản thông điệp kích động trong chính cộng đồng đồng trang lứa.\n2. Yêu cầu đặt ra đối với công tác giáo dục chính trị, tư tưởng cho thanh niên Việt Nam\nTrước sự biến đổi nhanh chóng của tình hình thế giới và thủ đoạn can thiệp tinh vi của \"cách mạng màu\" hiện nay, thanh niên Việt Nam với đặc điểm tâm sinh lý năng động, nhạy bén công nghệ nhưng chưa dày dạn bản lĩnh chính trị luôn là mục tiêu trọng tâm mà các thế lực thù địch hướng tới lôi kéo, kích động. Nhận thức rõ tính cấp bách đó, trong\nChỉ thị số 42-CT/TW ngày 24/3/2015\n, Ban Bí thư Trung ương Đảng đã chỉ rõ tình trạng một bộ phận giới trẻ giảm sút niềm tin, sống thực dụng, thiếu lý tưởng và dễ bị các thế lực thù địch kích động chống phá trước mặt trái của Internet cùng quá trình hội nhập quốc tế sâu rộng.[10] Trong bối cảnh đất nước đẩy mạnh công nghiệp hóa, hiện đại hóa và chuyển đổi số toàn diện, công tác giáo dục chính trị, tư tưởng phải trở thành lá chắn vững chắc giúp thế hệ trẻ chủ động nhận diện, phản bác các luận điệu xuyên tạc và giữ vững niềm tin vào con đường đi lên chủ nghĩa xã hội. Để đáp ứng đòi hỏi đó, tổ chức Đoàn Thanh niên Cộng sản Hồ Chí Minh cùng các chủ thể giáo dục cần thực hiện đồng bộ một số yêu cầu mang tính nguyên tắc sau:",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 73,
+   "total_reactions": 100,
+   "base_score": 273.0,
+   "hot_score": 40.829,
+   "top_comments": [
+    {
+     "post_id": "44597007",
+     "number": 2,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44597007/",
+     "created_at": "2026-12-07T07:37:11+00:00",
+     "reactions": 3,
+     "text": "Khắc phục lối truyền đạt giáo điều, một chiều nhưng giải pháp lại là bắt học nghị quyết qua app và đăng tin tốt theo chỉ tiêu, nghe nó cứ cấn cấn sao ấy các thím ạ"
+    },
+    {
+     "post_id": "44597123",
+     "number": 4,
+     "author": "Cơn Mê Bất Tận",
+     "url": "https://voz.vn/p/44597123/",
+     "created_at": "2026-12-07T07:44:05+00:00",
+     "reactions": 3,
+     "text": "Nhiều lúc tôi cũng muốn làm anh Light.\nMấy thằng bần nông vô sản học lớp 2 khai lớp 9 mở mồm CMM với phổng đạn 3 ke là làm 1 nhát bổ vào đầu chúng nó"
+    },
+    {
+     "post_id": "44597170",
+     "number": 6,
+     "author": "Thầy Sáu Kim",
+     "url": "https://voz.vn/p/44597170/",
+     "created_at": "2026-12-07T07:46:53+00:00",
+     "reactions": 3,
+     "text": "Nhìn Bangladesh sau khi trải qua cách mạng màu gì đó đi các fen\nkha khá thanh niên bên đó giờ XKLĐ qua VN đó"
+    },
+    {
+     "post_id": "44597191",
+     "number": 7,
+     "author": "bazh",
+     "url": "https://voz.vn/p/44597191/",
+     "created_at": "2026-12-07T07:48:04+00:00",
+     "reactions": 3,
+     "text": "H đéo có màu nào ăn được màu xanh matcha đâu"
+    },
+    {
+     "post_id": "44597214",
+     "number": 8,
+     "author": "ksys89",
+     "url": "https://voz.vn/p/44597214/",
+     "created_at": "2026-12-07T07:49:20+00:00",
+     "reactions": 3,
+     "text": "chả liên quan, Bangladesh nó XKLĐ nhiều năm nay rồi không bạo động vẫn đi, ngoại tệ hầu như phụ thuộc vào XKLĐ, năm nay mới được đẩy mạnh ở thị trường Nhật Bản do từ chối bớt VN"
+    },
+    {
+     "post_id": "44597229",
+     "number": 9,
+     "author": "Thầy Sáu Kim",
+     "url": "https://voz.vn/p/44597229/",
+     "created_at": "2026-12-07T07:50:08+00:00",
+     "reactions": 3,
+     "text": "buồn cười là lật đổ bà thủ tướng gì đó, xong giờ lại đòi bả quay lại lãnh đạo"
+    },
+    {
+     "post_id": "44597353",
+     "number": 12,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44597353/",
+     "created_at": "2026-12-07T07:57:20+00:00",
+     "reactions": 3,
+     "text": "Sao tôi nhìn thấy oải chè đậu thế"
+    },
+    {
+     "post_id": "44597360",
+     "number": 13,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44597360/",
+     "created_at": "2026-12-07T07:57:46+00:00",
+     "reactions": 3,
+     "text": "Thế giờ VN còn đi xkld còn nhiều hơn nó là do cách mạng tháng 8 à"
+    },
+    {
+     "post_id": "44597362",
+     "number": 14,
+     "author": "Dominic7",
+     "url": "https://voz.vn/p/44597362/",
+     "created_at": "2026-12-07T07:57:48+00:00",
+     "reactions": 3,
+     "text": "Chỉ sợ cách mạng màu ĐỎ."
+    },
+    {
+     "post_id": "44597373",
+     "number": 15,
+     "author": "Milo58",
+     "url": "https://voz.vn/p/44597373/",
+     "created_at": "2026-12-07T07:58:37+00:00",
+     "reactions": 3,
+     "text": "Chả có gì buồn cười, với \"những người ko có tiếng nói\" như chúng ta thì ko có quyền phán xét.\nLãnh đạo nào thì cũng có một số lượng người dân ủng hộ hoặc phản đối. Giờ những người ủng hộ muốn bà ý quay lại, ko có nghĩa toàn thể người dân Bangladesh cũng muốn. Muốn phe nào chiếm đa số thì cứ bầu cử dân chủ, còn thích đánh nhau thì cũng là quyết định của người dân họ.\nThêm nữa thằng Bangladesh hay Nepal kẹt giữa Ấn và TQ, nên chỉ có thể chọn 1 trong 2 thằng hoặc trung dung, chứ chả có thằng Tây nào đâm thọt vào vùng này được cả."
+    },
+    {
+     "post_id": "44597397",
+     "number": 16,
+     "author": "Z",
+     "url": "https://voz.vn/p/44597397/",
+     "created_at": "2026-12-07T08:00:01+00:00",
+     "reactions": 3,
+     "text": "Nếu mình tốt thì mình sợ kặc gì cm màu. Chẳng ai muốn bỏ chén cơm đi ăn chén cớt cả. Có chăng phải ăn cớt mãi nuốt không trôi thì phải đá đi tìm chén cơm thôi."
+    },
+    {
+     "post_id": "44597421",
+     "number": 17,
+     "author": "Thầy Sáu Kim",
+     "url": "https://voz.vn/p/44597421/",
+     "created_at": "2026-12-07T08:01:04+00:00",
+     "reactions": 3,
+     "text": "ko, mình thấy buồn cười vì hình như cũng chính những người ủng hộ bà đó - trước đó lại đuổi bả đi\nxin lỗi nếu thông tin đó là fake news"
+    },
+    {
+     "post_id": "44597458",
+     "number": 18,
+     "author": "Favorsight111",
+     "url": "https://voz.vn/p/44597458/",
+     "created_at": "2026-12-07T08:03:07+00:00",
+     "reactions": 3,
+     "text": "xưa các anh cũng cách mạng màu thì phải"
+    },
+    {
+     "post_id": "44597479",
+     "number": 19,
+     "author": "Milo58",
+     "url": "https://voz.vn/p/44597479/",
+     "created_at": "2026-12-07T08:04:07+00:00",
+     "reactions": 3,
+     "text": "Vẫn cái văn mẫu của truyền thông Namek chứ đâu\n))\nXong ở dưới là các comment hả hê kiểu lũ ngu abc xyz, này thì cách mạng màu\n))"
+    },
+    {
+     "post_id": "44597534",
+     "number": 22,
+     "author": "Thầy Sáu Kim",
+     "url": "https://voz.vn/p/44597534/",
+     "created_at": "2026-12-07T08:07:07+00:00",
+     "reactions": 3,
+     "text": "ok fen ơi"
+    },
+    {
+     "post_id": "44597539",
+     "number": 24,
+     "author": "Thầy Sáu Kim",
+     "url": "https://voz.vn/p/44597539/",
+     "created_at": "2026-12-07T08:07:30+00:00",
+     "reactions": 3,
+     "text": "cái này mình ko rõ, vì mình cũng ít lướt fb"
+    },
+    {
+     "post_id": "44597546",
+     "number": 25,
+     "author": "haylamem",
+     "url": "https://voz.vn/p/44597546/",
+     "created_at": "2026-12-07T08:07:42+00:00",
+     "reactions": 3,
+     "text": "Ít nhất dân nó có quyền đuổi thằng làm ngu. Được lựa chọn bát cứt. Chứ dân namek thì đến bát cứt cũng ko có quyền chọn, bị chét cứt vào mặt vẫn ko dám chửi mới cay"
+    },
+    {
+     "post_id": "44597558",
+     "number": 26,
+     "author": "Make Y.Maga Great Again",
+     "url": "https://voz.vn/p/44597558/",
+     "created_at": "2026-12-07T08:08:28+00:00",
+     "reactions": 3,
+     "text": "K thế lực thù địch nào làm thanh niên diễn biến chuyển hoá hơn 55"
+    },
+    {
+     "post_id": "44597828",
+     "number": 29,
+     "author": "Milo58",
+     "url": "https://voz.vn/p/44597828/",
+     "created_at": "2026-12-07T08:25:56+00:00",
+     "reactions": 3,
+     "text": "Có chứ. Dân chúng nó bị nhồi sọ về nhân quyền và dân chủ, nên hiểu thế chó nào được những việc đạo đức như phải mang ơn suốt kiếp tổ chức nào đó, và tổ chức = đất nước."
+    },
+    {
+     "post_id": "44597840",
+     "number": 30,
+     "author": "saocon1",
+     "url": "https://voz.vn/p/44597840/",
+     "created_at": "2026-12-07T08:26:48+00:00",
+     "reactions": 3,
+     "text": "sợ bị mất quyền lợi đang có thôi chứ màu với mè gì"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306360",
+   "title": "Singapore mất 51 năm, Trung Quốc mất 36 năm để lột xác, Việt Nam lại chỉ còn 10 năm vàng để bắt đầu thực hiện tham vọng lớn chưa từng có trong lịch sử",
+   "url": "https://voz.vn/t/singapore-mat-51-nam-trung-quoc-mat-36-nam-de-lot-xac-viet-nam-lai-chi-con-10-nam-vang-de-bat-dau-thuc-hien-tham-vong-lon-chua-tung-co-trong-lich-su.1306360/",
+   "prefix": "",
+   "op_author": "Hoa-lan",
+   "op_created_at": "2026-12-07T10:39:32+00:00",
+   "article_url": "https://cafef.vn/singapore-mat-51-nam-trung-quoc-mat-36-nam-de-lot-xac-viet-nam-lai-chi-con-10-nam-vang-de-bat-dau-thuc-hien-tham-vong-lon-chua-tung-co-trong-lich-su-188261127135309053.chn",
+   "article_source": "cafef.vn",
+   "article_excerpt": "Mục tiêu 50.000 kỹ sư bán dẫn là \"ít quá\", ngay cả khi TSMC trao công nghệ, Việt Nam cũng chưa chắc làm được vì thiếu hạ tầng, còn doanh nghiệp nội chỉ nắm 18% chiếc bánh XK gần 500 tỷ USD. Tuy nhiên, PGS.TS Nguyễn Thường Lạng tin rằng nếu tháo gỡ được những điểm nghẽn về thể chế, nhân lực và hạ tầng, Việt Nam hoàn toàn có thể làm chủ công nghệ lõi, tạo bước bứt phá trong 3-5 năm tới.\nChỉ trong 10 tháng đầu năm, Việt Nam đã vượt mốc 1.000 tỷ USD kim ngạch XNK, trong đó XK đạt gần 500 tỷ USD nhưng doanh nghiệp trong nước chỉ đóng góp khoảng 18%. Theo ông, những con số này nói lên điều gì?\nĐầu tiên, chúng ta cần ghi nhận là con số XK đạt khoảng 500 tỷ USD, tương đương quy mô GDP, cho thấy độ mở của nền kinh tế Việt Nam đã lên tới gần 200%. Đây là một thắng lợi lớn, cho dù thắng lợi này thuộc về khu vực nào thì vẫn là của Việt Nam.\nTuy nhiên, vấn đề cốt lõi là khả năng tự chủ và tỷ lệ nội địa hóa của chúng ta còn thấp. Doanh nghiệp trong nước chỉ đóng góp khoảng 18% trong tổng số gần 500 tỷ USD đó, tức là chưa tới 100 tỷ USD, phần còn lại hoàn toàn thuộc về khu vực có vốn đầu tư nước ngoài (FDI).\nĐiều này phản ánh 3 điểm lớn. Thứ nhất, nền kinh tế chưa khai thác hết khả năng tạo giá trị gia tăng cao. Thứ hai, chúng ta chưa làm chủ được các khâu then chốt trong chuỗi giá trị. Thứ ba, khối FDI đã tận dụng rất hiệu quả các chính sách của Việt Nam từ thu hút đầu tư, ưu đãi thuế, đất đai, nguồn nhân lực cho đến các cơ chế thuận lợi hóa thương mại.\nTrong khi đó, ở các khâu cốt lõi như công nghệ cao, R&D, logistics hay mạng lưới phân phối quốc tế, phần lớn doanh nghiệp Việt mới chỉ dừng lại ở gia công, lắp ráp đơn giản hoặc cung cấp dịch vụ phụ trợ như bao bì, suất ăn công nghiệp.\nThực trạng này thể hiện rõ nhất ở ngành sản xuất chế tạo, đặc biệt là điện thoại, thiết bị điện tử, cơ khí hay pin năng lượng mặt trời. Như Samsung vào Việt Nam, xuất khẩu 100 tỷ USD rất nhẹ nhàng, họ bán công nghệ cao nên giá trị thu về lớn, còn chúng ta phần lớn nhập nguyên liệu đầu vào rồi gia công, công nghệ lõi đầu không có, công nghệ lõi giữa không có, công nghệ lõi sau cũng không có. Khoảng trống này mở ra dư địa rất lớn để DN nỗ lực phát triển, nâng tỷ trọng nội địa từ 18% lên 30%, 50%, thậm chí 80%.\nTỷ lệ doanh nghiệp Việt Nam tham gia liên kết vào chuỗi giá trị toàn cầu được Ngân hàng Thế giới ghi nhận đã giảm từ khoảng 35% năm 2009 xuống còn 15-18% ở giai đoạn hiện nay. Vì sao Việt Nam hội nhập ngày càng sâu rộng nhưng mức độ tham gia của doanh nghiệp trong nước lại giảm đi?\nNguyên nhân là do mẫu số tăng lên quá nhanh. Kim ngạch XK của chúng ta tăng trưởng mạnh, từ 100 - 150 tỷ USD lên đến 350 tỷ USD và thậm chí lên tới 600 tỷ USD. Mẫu số tăng quá nhanh khiến cho dù con số tuyệt đối của chúng ta vẫn tăng, nhưng xét về tỷ lệ tương đối thì lại giảm.\nĐiều này cho thấy các nhà đầu tư nước ngoài tập trung vào các khâu công nghệ cao có giá trị gia tăng rất lớn và thu lợi nhuận cao, trong khi sự tham gia của chúng ta chưa tương xứng. Chúng ta tăng không kịp tốc độ của họ, dẫn đến việc bị tụt hậu một cách tương đối chứ không phải suy giảm về quy mô tuyệt đối.\nNhìn sâu hơn vào chính sách thu hút FDI, chúng ta cũng đã bỏ lỡ một yếu tố quan trọng. Trước khi gia nhập WTO, FDI vào thì bắt buộc phải chuyển giao công nghệ nhưng khi vào WTO thì lại bỏ qua điều này. Trong khi đó, Trung Quốc lại tận dụng rất tốt, còn mình chưa biết tận dụng thì bây giờ đã qua mất rồi. Các doanh nghiệp FDI hiện nay chủ yếu hoạt động theo hình thức 100% vốn nước ngoài, họ giữ kín bí quyết công nghệ cốt lõi và không dễ dàng chia sẻ.\nTrước đây, chúng ta chủ yếu tiếp nhận công nghệ nước ngoài nên thiếu ý chí làm chủ thực sự. Bây giờ, nhận thức đã đầy đủ hơn, chúng ta cần đầu tư đúng trọng tâm, đúng người, đúng việc, thu hút các tập đoàn công nghệ lớn tham gia, đồng thời chiêu mộ chuyên gia trong nước và quốc tế để triển khai đồng bộ.\nĐiều quan trọng là phải kết nối sâu hơn với các tập đoàn đa quốc gia. Vừa qua, chúng ta đã nỗ lực tham gia vào chuỗi bán dẫn, ví dụ như Viettel đã giải mã chế tạo được chip bán dẫn 28 nm. Đó là một bước tiến. Từ 28 nm sẽ tiến tới 20 nm, 18 nm, dù thế giới đã xuống tới 2 nm. Tốc độ đầu tư của chúng ta hiện nay đang ở giai đoạn thăm dò, nhưng khi đã làm quen và làm chủ được, chúng ta sẽ có cơ hội vươn lên.\nViệt Nam đã bước đầu làm chủ một số công nghệ quan trọng, cùng với các Nghị quyết 52, 57, 68, 79 mở đường cho đổi mới sáng tạo, nhưng khoảng cách làm chủ công nghệ lõi vẫn rất lớn. Theo ông, đâu là điểm nghẽn lớn nhất khiến doanh nghiệp Việt khó làm chủ công nghệ, thương hiệu và thị trường quốc tế?\nRào cản đầu tiên là tài chính và cơ chế chấp nhận rủi ro. Đầu tư nghiên cứu KH&CN rủi ro rất cao, nhưng chúng ta chưa có quy định cụ thể về \"lằn ranh đỏ\" chấp nhận rủi ro, tức được chấp nhận đến mức nào, ví dụ đầu tư 100 tỷ có chấp nhận mất 90 tỷ không, thâm chí có lợi dụng điều đó để trục lợi không.\nThứ hai là thực thi bảo hộ sở hữu trí tuệ chưa đủ mạnh. Vi phạm bản quyền, hàng giả, hàng nhái còn phổ biến nên chưa tạo động lực cho phát minh, sáng chế ra đời.\nThứ ba là thể chế và văn hóa đổi mới sáng tạo. Doanh nghiệp và nhà sáng chế vẫn vướng thủ tục hành chính, thiếu hỗ trợ tài chính khi thử nghiệm cái mới, thất bại phải tự chịu. Nghị quyết 52, Nghị quyết 57 đã triển khai gần 2 năm, chậm còn hơn không bao giờ, nhưng lực cản tâm lý vẫn rất lớn. Ở nhiều quốc gia, người dân có thể sáng tạo trong mọi môi trường, còn tại Việt Nam, không ít người vẫn ngại đổi mới vì sợ sai, sợ vướng mắc pháp lý, thậm chí sợ phá sản.\nÔng từng nhận định mục tiêu đào tạo 50.000 kỹ sư bán dẫn đến năm 2030 là \"quá ít\", thậm chí ngay cả khi TSMC chia sẻ công nghệ, Việt Nam cũng chưa chắc làm được vì thiếu cơ sở hạ tầng. Vậy Việt Nam cần giải quyết bài toán nhân lực và hạ tầng nghiên cứu như thế nào?\nLực lượng khoa học công nghệ hiện nay cần lớn mạnh cả về số lượng lẫn chất lượng. Mục tiêu đào tạo 50.000 kỹ sư bán dẫn đến năm 2030 và 100.000 đến năm 2035 là ít quá trong bối cảnh dân số Việt Nam bắt đầu già hóa vào khoảng năm 2036.\nChúng ta cần đào tạo trên diện rộng, có thể lên tới 2–3 triệu người, để từ đó sàng lọc và phát hiện những nhân sự xuất sắc nhất. Chiến lược thu hút nhân tài cũng cần tập trung mạnh mẽ vào khu vực doanh nghiệp, nơi trực tiếp nghiên cứu và tạo ra đột phá, thay vì chỉ dồn nguồn lực vào các cơ quan nhà nước. Theo tôi, hiện nay Chính phủ đầu tư cho R&D còn tương đối ít, doanh nghiệp chưa thực sự quyết tâm, còn các trường đại học hầu như chưa tham gia sâu vào quá trình này.\nVề cơ sở hạ tầng nghiên cứu, chúng ta chưa có phòng thí nghiệm đủ năng lực phục vụ nghiên cứu chip ở tiến trình 2 nm. Tôi từng tham dự một hội thảo tại Đại học Bách khoa, có đại diện TSMC của Đài Loan (Trung Quốc) tham gia. Họ chia sẻ rằng ngay cả khi trao toàn bộ công nghệ thì Việt Nam cũng chưa chắc làm được, bởi chúng ta còn thiếu cơ sở hạ tầng, nền tảng năng lượng xanh và những thiết bị siêu tinh xảo như máy khắc quang.\nDo đó, chúng ta cần một bộ phận điều hành gắn với thị trường, có khả năng tổng hợp nguồn lực và tri thức công nghệ của thế giới, đồng thời kết nối với đội ngũ kỹ sư trẻ kế cận. Lực lượng làm công nghệ cũng cần được trẻ hóa để thích ứng nhanh với những bước tiến mới như ứng dụng AI hay chế tạo robot.\nTrong bối cảnh nguồn lực và hạ tầng còn hạn chế, doanh nghiệp Việt nên lựa chọn khâu nào làm cửa ngõ để tham gia sâu hơn vào chuỗi công nghệ cao, thay vì đầu tư dàn trải?\nCác doanh nghiệp trong nước đã trưởng thành nhưng cần phát triển thành tập đoàn tầm cỡ thế giới. Vốn hóa hiện mới 25-30 tỷ USD, chúng ta cần hướng tới 100 tỷ và 500 tỷ USD, thậm chí có những doanh nghiệp lớn mạnh như Nvidia, Alphabet hay Meta. Công nghệ phải đi liền thương mại hóa và tài chính hóa để lan ra toàn cầu, đây là tư duy phát triển mà chúng ta đang thiếu.\nBên cạnh đó, phải bỏ tư duy quen gia công giản đơn, hưởng lương vừa phải. Thời kỳ dựa vào lao động giá rẻ đã qua. Việt Nam có thể chưa làm chủ ngay công đoạn khó nhất như luyện vật liệu silic, gecmani, nhưng hoàn toàn có thể làm chủ khâu thiết kế, đóng gói và kiểm thử chip để tạo sản phẩm hoàn chỉnh và hợp tác sòng phẳng với các đối tác quốc tế.\nNhìn từ kinh nghiệm của các nền kinh tế đi trước, Việt Nam có thể rút ra bài học gì trong hành trình chuyển từ học hỏi, tiếp nhận công nghệ sang làm chủ công nghệ lõi?\nMuốn làm chủ công nghệ lõi, phải đi theo một quy trình bài bản: từ nghiên cứu nguyên lý, thử nghiệm trong phòng thí nghiệm đến thương mại hóa và sản xuất hàng loạt. Chúng ta phải kiên trì qua từng công đoạn, chấp nhận trả học phí như Trung Quốc từng làm cách đây khoảng 10 năm: học hỏi, giải mã, làm được trước rồi mới từng bước nâng cao chất lượng.\nTrên thực tế, Trung Quốc đã chuẩn bị từ rất sớm. Họ đưa sinh viên đi học STEM ở nước ngoài, đồng thời xây dựng các khu công nghệ cao từ khoảng 30 năm trước.\nTừ kinh nghiệm Trung Quốc, có bốn bài học: liên doanh hợp tác học tổ chức và công nghệ; đẩy mạnh R&D từ đơn giản đến phức tạp; chuyển giao, mua lại công nghệ phù hợp; và kiến tạo đột phá về vật liệu mới, năng lượng, tự động hóa.\nHiện nay, nhờ trí tuệ nhân tạo và nền tảng tri thức mở, rút ngắn khoảng cách không còn quá khó. Trước đây ta từng nghĩ sản xuất ô tô là quá tầm, nhưng Vingroup thông qua VinFast đã làm được và nay hướng tới đường sắt cao tốc. Khi kết hợp đủ con người, tài chính, doanh nghiệp quyết tâm, trường đại học vào cuộc và Chính phủ ủng hộ, tầm 3-5 năm là làm chủ được ngay; như chiếc lò xo bị nén lâu ngày, nó sẽ bung ra rất nhanh.\nViệt Nam đặt mục tiêu xây dựng những doanh nghiệp hạt nhân đủ mạnh để dẫn dắt chuỗi cung ứng và vươn ra thế giới. Nhưng làm thế nào để tránh những hệ lụy từng xuất hiện trong mô hình Chaebol của Hàn Quốc, đặc biệt là nguy cơ hình thành các doanh nghiệp thân hữu?\nVấn đề thân hữu cũng tương tự mô hình Chaebol của Hàn Quốc trước đây. Để giải quyết, luật pháp phải rõ ràng, minh bạch, tạo sân chơi bình đẳng. Quy trình thủ tục phải thuận lợi, không gây khó dễ, bởi gây khó dễ thường đồng nghĩa với điều gì đó mờ ám phía sau. Quyết sách phải dứt khoát, gắn với minh bạch tài sản và minh bạch các mối quan hệ để xã hội giám sát.\nTiếp theo, chúng ta phải chọn người tài chứ không chọn người nhà. Phải có cơ chế nuôi dưỡng tài năng thực sự để họ trở thành trụ cột, thành nguyên khí quốc gia, chứ không phải để tài năng bị kìm hãm. Những người đóng góp cho xã hội cần được tôn vinh và tưởng thưởng xứng đáng, đúng người đúng việc; không thể có chuyện người làm việc chỉ nhận lương thông thường, còn người không làm lại nhận được những phần thưởng rất lớn.\nNăm 2026 không chỉ đánh dấu khởi động chương trình Go Global giai đoạn 2026–2030 mà còn là năm đầu tiên Việt Nam đặt mục tiêu tăng trưởng hai chữ số. Nhìn vào các động lực kinh tế hiện nay, ông đánh giá thế nào về khả năng hiện thực hóa mục tiêu này?\nTôi nghĩ chắc chắn mục tiêu năm nay sẽ đạt được. Chúng ta vẫn chưa giải ngân hết nguồn đầu tư công, đầu tư tư nhân đang nở rộ, đầu tư nước ngoài càng mạnh mẽ. Tiêu dùng cuối năm chắc chắn sẽ tăng cao vào dịp Tết và các lễ hội. Chi tiêu của Chính phủ hiện nay cũng rất lớn cho các sự kiện quốc tế, du lịch quốc tế cũng tăng trưởng mạnh.\nNhững yếu tố đó, cộng với việc 10 tháng đã đạt hơn 9%, sẽ tạo ra đà bứt phá rất lớn vì thông thường quý cuối năm luôn tăng trưởng cao hơn. Năm nay đạt kết quả tốt sẽ tạo bước đệm cho năm sau. Dù năm tới có khó khăn, chúng ta vẫn phải quyết tâm duy trì mục tiêu tương đương, tức là năm nay 10% thì năm sau cố gắng đạt 10%.\nTăng trưởng cao trong một năm đã khó, giữ nhịp liên tục nhiều năm còn thách thức hơn. Đâu là động lực mới để Việt Nam duy trì quỹ đạo tăng trưởng hai chữ số như kỳ tích của các nền kinh tế Đông Á?\nSang các năm tiếp theo, mô hình kinh tế của chúng ta sẽ có sự thay đổi. Việc đầu tư lớn vào khoa học công nghệ sẽ tạo sức lan tỏa mạnh. Đầu tư công tiếp tục triển khai các dự án đường sắt cao tốc và những đại dự án có khả năng thu hút nguồn lực, tạo tổng cầu lớn, ví dụ như sân vận động hay các sân bay lớn, sân bay Long Thành, sân bay Phan Thiết. Những công trình này sẽ tạo ra sức bật rất lớn và giúp giảm chi phí logistics.\nHàng hóa Việt Nam hiện nay chất lượng ngày càng cao. Việt Nam đang trở thành cứ điểm của dòng vốn đầu tư mới, đầu tư công nghệ cao và sản xuất sản phẩm công nghệ. Chúng ta hoàn toàn có thể trở thành một đầu cầu sản xuất sản phẩm công nghệ.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 65,
+   "total_reactions": 70,
+   "base_score": 205.0,
+   "hot_score": 40.242,
+   "top_comments": [
+    {
+     "post_id": "44599396",
+     "number": 2,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44599396/",
+     "created_at": "2026-12-07T10:41:11+00:00",
+     "reactions": 3,
+     "text": "Bánh 500 tỷ đô nghe sang chảnh nhưng hóa ra toàn làm culi gia công, phần nạc FDI húp trọn 81,2%, anh em nội địa ngồi gặm lại 18% xương xẩu với bao bì, suất ăn công nghiệp.\nTSMC có dâng tận miệng công nghệ thì cũng chịu chết vì thiếu điện, thiếu máy. Nhưng vẫn tự tin 3-5 năm tới 'lò xo nén' sẽ bung làm chủ công nghệ lõi. Đúng là không ai đánh thuế ước mơ, cứ ngạo nghễ cái đã rồi tính tiếp"
+    },
+    {
+     "post_id": "44599421",
+     "number": 3,
+     "author": "TiktakUSA",
+     "url": "https://voz.vn/p/44599421/",
+     "created_at": "2026-12-07T10:44:24+00:00",
+     "reactions": 3,
+     "text": "chính mồm giáo sư cũng nói công nghệ lõi đầu đuôi giữa đề không có, rồi cũng chính mồm giáo sư bảo đó là cơ hội biến nguy thành cơ .. công nghệ lõi mà dễ nghiên cứu ra vậy thì sao gọi là công nghệ lõi ?"
+    },
+    {
+     "post_id": "44599434",
+     "number": 4,
+     "author": "Vy͏͏͏͏",
+     "url": "https://voz.vn/p/44599434/",
+     "created_at": "2026-12-07T10:46:31+00:00",
+     "reactions": 3,
+     "text": "80 năm đã trôi qua, chúng tôi vẫn khóc khi ai đó hỏi về đất nước tôi vừa trải qua 2 cuộc chiến tranh, vừa hòa nhập..."
+    },
+    {
+     "post_id": "44599456",
+     "number": 5,
+     "author": "ChanTieuNhan",
+     "url": "https://voz.vn/p/44599456/",
+     "created_at": "2026-12-07T10:48:14+00:00",
+     "reactions": 3,
+     "text": "Namek đã đánh mất cơ hội từ thời ô 3x rồi\nNếu thời đó 3x là lãnh đạo xuất chúng , đưa namek đi đúng hướng thì chúng ta có tầm 9.6% cơ hội\nChứ giờ thì hết hi vọng, cơ hội còn 0.069%\nChất lượng dân thấp, tài nguyên méo có, đại ca toàn thằng đbrr, mà thực ra nó cũng ko hề coi mình là đàn em"
+    },
+    {
+     "post_id": "44599458",
+     "number": 6,
+     "author": "Đừng Xanh Như Lá",
+     "url": "https://voz.vn/p/44599458/",
+     "created_at": "2026-12-07T10:48:31+00:00",
+     "reactions": 3,
+     "text": "Chúng mày nên nhớ.\nNước ta mới trải qua hai cuộc A50 A80 chưa lâu.\nLại bị thế lực ong ve ngày đêm lải nhải.\nĐược như thế này là tốt lắm rồi."
+    },
+    {
+     "post_id": "44599462",
+     "number": 7,
+     "author": "mouse123479",
+     "url": "https://voz.vn/p/44599462/",
+     "created_at": "2026-12-07T10:48:56+00:00",
+     "reactions": 3,
+     "text": "T làm công ty cổ phần mém nhà nước 5 năm.\nNhận ra mình làm giỏi thì dễ bị cút. Nên cứ ngu ngu cho khoẻ."
+    },
+    {
+     "post_id": "44599490",
+     "number": 13,
+     "author": "Backtodagame",
+     "url": "https://voz.vn/p/44599490/",
+     "created_at": "2026-12-07T10:52:50+00:00",
+     "reactions": 3,
+     "text": "Có sự lãnh đạo sáng suốt của Đảng và Nhà nước"
+    },
+    {
+     "post_id": "44599495",
+     "number": 14,
+     "author": "ColdLogic",
+     "url": "https://voz.vn/p/44599495/",
+     "created_at": "2026-12-07T10:53:10+00:00",
+     "reactions": 3,
+     "text": "Chúng ta có lời thề non sông, có 100 triệu cánh tay đặt lên ngực trái."
+    },
+    {
+     "post_id": "44599496",
+     "number": 15,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44599496/",
+     "created_at": "2026-12-07T10:53:14+00:00",
+     "reactions": 3,
+     "text": "Concert yêu nước, Sing, TQ có ko ?"
+    },
+    {
+     "post_id": "44599503",
+     "number": 18,
+     "author": "Secret Avengers",
+     "url": "https://voz.vn/p/44599503/",
+     "created_at": "2026-12-07T10:53:39+00:00",
+     "reactions": 3,
+     "text": "Vấn đề của đông lào là ảo tưởng, thích đao to búa lớn, tiêu biểu là lão giáo sư trong bài\nPhát biểu 1 câu nghe qua là méo biết gì, trao công công nghệ là trao cái méo gì, cứ làm như lượm bí kíp võ công vậy"
+    },
+    {
+     "post_id": "44599505",
+     "number": 20,
+     "author": "Lương Minh Giang",
+     "url": "https://voz.vn/p/44599505/",
+     "created_at": "2026-12-07T10:53:55+00:00",
+     "reactions": 3,
+     "text": "Cần gì giàu chỉ cần cờ đỏ sao vàng trong tim"
+    },
+    {
+     "post_id": "44599528",
+     "number": 23,
+     "author": "Đừng Xanh Như Lá",
+     "url": "https://voz.vn/p/44599528/",
+     "created_at": "2026-12-07T10:56:46+00:00",
+     "reactions": 3,
+     "text": "Cần gì lột xác nữa.\nSống ở Việt Nam là sướng nhất rồi.\nSáng đá tô phở, rồi bú cà phê đến trưa.\nChiều đi nhậu.\nTối đi xem con cet, khóc huhu vì làm người Việt sướng quá.\nTội nghiệp đám cali dũa móng đến thối tay để mong Tết về Việt Nam nghỉ ngơi, giờ nợ thuế ko được về Việt Nam, phải qua Thái ăn ngủ vật vờ."
+    },
+    {
+     "post_id": "44599533",
+     "number": 24,
+     "author": "Sườn xào chua ngọt",
+     "url": "https://voz.vn/p/44599533/",
+     "created_at": "2026-12-07T10:57:38+00:00",
+     "reactions": 3,
+     "text": "Đổi os thì 5-10% cơ hội tốt nhất là = malay\nKo đổi thì cơ hội = số 0 tuyệt đối, đừng mơ sing đài làm gì. Nói thế cho nó tam giác"
+    },
+    {
+     "post_id": "44599547",
+     "number": 28,
+     "author": "disconnect00",
+     "url": "https://voz.vn/p/44599547/",
+     "created_at": "2026-12-07T11:00:45+00:00",
+     "reactions": 3,
+     "text": "Lò xo bị nén quá mức"
+    },
+    {
+     "post_id": "44599636",
+     "number": 35,
+     "author": "Hoa-lan",
+     "url": "https://voz.vn/p/44599636/",
+     "created_at": "2026-12-07T11:13:01+00:00",
+     "reactions": 3,
+     "text": "sao lại mỗi tháng ? riêng tháng 12 này có 25 Concert rồi."
+    },
+    {
+     "post_id": "44599670",
+     "number": 41,
+     "author": "the last day",
+     "url": "https://voz.vn/p/44599670/",
+     "created_at": "2026-12-07T11:17:56+00:00",
+     "reactions": 3,
+     "text": "Thôi, kế bên thg chí phèo có bài học Uca rồi, các a đừng xúi dại ra làm bia thịt cho thg to"
+    },
+    {
+     "post_id": "44599484",
+     "number": 11,
+     "author": "timmydalton",
+     "url": "https://voz.vn/p/44599484/",
+     "created_at": "2026-12-07T10:51:55+00:00",
+     "reactions": 2,
+     "text": "Sing nó là cửa cảng của cả thế giới, China thì nó là nước đông dân hàng top + công xưởng của cả thế giới nhờ đón đầu xu hướng gia công công nghiệp + nhân công giá rẻ, Vịt Lam thì có gì ạ?"
+    },
+    {
+     "post_id": "44599544",
+     "number": 27,
+     "author": "Tankwz",
+     "url": "https://voz.vn/p/44599544/",
+     "created_at": "2026-12-07T11:00:14+00:00",
+     "reactions": 2,
+     "text": "khổ nhất là cái chất lượng dân trí,\ntầm này nhìn quanh đa phần toàn anh em xe ôm, thợ hồ, công nhân, shipper thì chịu\nkhôn tí thì nhảy ra nước ngoài, k thì cũng xkld, kiểu này mạt thật"
+    },
+    {
+     "post_id": "44599855",
+     "number": 48,
+     "author": "Satashi",
+     "url": "https://voz.vn/p/44599855/",
+     "created_at": "2026-12-07T11:40:48+00:00",
+     "reactions": 2,
+     "text": "mong cho nó chết cmn đi, trông cái mặt hl thật sự"
+    },
+    {
+     "post_id": "44600014",
+     "number": 60,
+     "author": "nam_miu3386",
+     "url": "https://voz.vn/p/44600014/",
+     "created_at": "2026-12-07T12:02:43+00:00",
+     "reactions": 2,
+     "text": "Ai bảo nước ta không có công nghệ lõi."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306307",
+   "title": "Lương 18 triệu đồng/tháng, cô gái than nghèo vì nuôi hai con mèo",
+   "url": "https://voz.vn/t/luong-18-trieu-dong-thang-co-gai-than-ngheo-vi-nuoi-hai-con-meo.1306307/",
+   "prefix": "",
+   "op_author": "YellowGecko",
+   "op_created_at": "2026-12-07T08:33:13+00:00",
+   "article_url": "https://vietnamnet.vn/luong-18-trieu-dong-thang-co-gai-than-ngheo-vi-nuoi-hai-con-meo-2581208.html",
+   "article_source": "vietnamnet.vn",
+   "article_excerpt": "Dành hơn 20% thu nhập mỗi tháng để chăm sóc hai con mèo, chị Minh Thư phải điều chỉnh kế hoạch tích lũy mua nhà. Những khoản chi phát sinh, đặc biệt là chi phí khám chữa bệnh cho thú cưng, khiến ngân sách cá nhân ngày càng eo hẹp.​\nTốn gần 50 triệu đồng mỗi năm nuôi mèo​\nVới thu nhập 18 triệu đồng/tháng, chị Minh Thư (27 tuổi, nhân viên truyền thông tại Hà Nội) từng đặt mục tiêu tiết kiệm 7 triệu đồng mỗi tháng. Khoảng 11 triệu đồng còn lại được chị dùng để trả tiền thuê nhà, ăn uống, đi lại và các nhu cầu sinh hoạt khác.\nKế hoạch tài chính của chị thay đổi kể từ khi nuôi mèo. Ban đầu, chị Thư chỉ dự trù khoảng 1 triệu đồng/tháng cho tiền thức ăn và cát vệ sinh. Tuy nhiên, thực tế phát sinh thêm nhiều khoản chi ngoài dự kiến.\nHiện mỗi tháng, chị chi khoảng 1,6 triệu đồng mua hạt dinh dưỡng nhập khẩu, pate, súp thưởng và cỏ mèo. Tiền cát vệ sinh hết khoảng 400.000 đồng. Chi phí tắm, cắt móng và chải lông tại spa cũng tiêu tốn thêm vài trăm nghìn đồng.\nTháng trước, một trong hai con mèo bị viêm đường tiết niệu. Chị phải đưa thú cưng đến phòng khám để siêu âm, xét nghiệm máu và điều trị nội trú trong 4 ngày. Tổng chi phí lên tới 3,4 triệu đồng.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 57,
+   "total_reactions": 47,
+   "base_score": 151.0,
+   "hot_score": 24.369,
+   "top_comments": [
+    {
+     "post_id": "44597956",
+     "number": 2,
+     "author": "YellowGecko",
+     "url": "https://voz.vn/p/44597956/",
+     "created_at": "2026-12-07T08:33:27+00:00",
+     "reactions": 3,
+     "text": "Nhà nuôi mèo cho ăn mỗi cơm cá với tí hạt có tốn mấy đâu"
+    },
+    {
+     "post_id": "44597980",
+     "number": 3,
+     "author": "natflix",
+     "url": "https://voz.vn/p/44597980/",
+     "created_at": "2026-12-07T08:34:57+00:00",
+     "reactions": 3,
+     "text": "Sau này già nó nuôi lại lo gì, mình cũng đang nuôi 1 con toàn cho ăn cá trộn cơm, đang lo nó chê đạm bạc sau này nó ko báo hiếu"
+    },
+    {
+     "post_id": "44597985",
+     "number": 4,
+     "author": "fusioncat1401",
+     "url": "https://voz.vn/p/44597985/",
+     "created_at": "2026-12-07T08:35:06+00:00",
+     "reactions": 3,
+     "text": "Nuôi mèo ta nó khoẻ phây phây không thích, cứ thích mấy con mèo tây mèo cảnh cơ, mấy con đấy không hợp khí hậu môi trường là nó bệnh dầm dề luôn đã thế còn phải canh"
+    },
+    {
+     "post_id": "44597989",
+     "number": 5,
+     "author": "Naruto1001",
+     "url": "https://voz.vn/p/44597989/",
+     "created_at": "2026-12-07T08:35:28+00:00",
+     "reactions": 3,
+     "text": "Tóm tắt: gái dẩm 27 tuổi lên bài cần người nuôi"
+    },
+    {
+     "post_id": "44598008",
+     "number": 7,
+     "author": "ThanhLoMinhTam",
+     "url": "https://voz.vn/p/44598008/",
+     "created_at": "2026-12-07T08:36:32+00:00",
+     "reactions": 3,
+     "text": "Mấy cái bọn thích nuôi chó mèo này toàn lũ dẩm anh em nên tránh xa...càng xa càng tốt."
+    },
+    {
+     "post_id": "44598257",
+     "number": 14,
+     "author": "Giun992",
+     "url": "https://voz.vn/p/44598257/",
+     "created_at": "2026-12-07T08:53:16+00:00",
+     "reactions": 3,
+     "text": "Nhà tôi khéo cả năm còn chả tốn mấy bát, cho cơm thịt thì nó éo ăn.. lâu lâu cơm cá mới chịu còn đâu toàn tự đi lang thang bắt côn trùng ăn được gì thì ăn như mèo hoang. Mèo nó ko thèm mỡ hay thịt mấy mà đáng ra phải là câu như mèo thấy cá, thấy làm cá là sống chết lao vào."
+    },
+    {
+     "post_id": "44598349",
+     "number": 18,
+     "author": "Đừng Xanh Như Lá",
+     "url": "https://voz.vn/p/44598349/",
+     "created_at": "2026-12-07T08:59:34+00:00",
+     "reactions": 3,
+     "text": "Xưa nuôi con mèo cỏ.\nNó toàn bắt chuột ăn một nửa, còn một nửa phần trên đầu tha ra bỏ trước mặt mình.\nGớm giếc vc.\nChắc nó mời mình ăn.\nSư cha nó."
+    },
+    {
+     "post_id": "44598350",
+     "number": 19,
+     "author": "pptin99",
+     "url": "https://voz.vn/p/44598350/",
+     "created_at": "2026-12-07T08:59:36+00:00",
+     "reactions": 3,
+     "text": "1 tháng: 1 bao hạt ~150k, 3 bao cát ~150k, súp thưởng ~100k, gà sấy ~200k cũng làm gì tốn lắm đâu, có cái nếu có vấn đề gì về sức khỏe của bọn nó mới tốn."
+    },
+    {
+     "post_id": "44599353",
+     "number": 38,
+     "author": "phuoan",
+     "url": "https://voz.vn/p/44599353/",
+     "created_at": "2026-12-07T10:36:03+00:00",
+     "reactions": 3,
+     "text": "giới trẻ bên Trung thấy cũng chuyển dần sang nuôi thú cưng chứ không mấy ai mặn mà với việc kết hôn, sinh con nữa. Vừa mang lại giá trị cảm xúc, vừa đỡ tốn kém, đỡ sợ con mình sau này phải làm nô lệ cho hạt giống đỏ"
+    },
+    {
+     "post_id": "44598116",
+     "number": 13,
+     "author": "Ngheho",
+     "url": "https://voz.vn/p/44598116/",
+     "created_at": "2026-12-07T08:44:40+00:00",
+     "reactions": 2,
+     "text": "Tránh xa cái loại gái dẩm nuôi 2 con mèo"
+    },
+    {
+     "post_id": "44598289",
+     "number": 16,
+     "author": "nvtb3333",
+     "url": "https://voz.vn/p/44598289/",
+     "created_at": "2026-12-07T08:55:30+00:00",
+     "reactions": 2,
+     "text": "Mèo cỏ nhà mình toàn bắt gián nhai"
+    },
+    {
+     "post_id": "44598380",
+     "number": 20,
+     "author": "pptin99",
+     "url": "https://voz.vn/p/44598380/",
+     "created_at": "2026-12-07T09:01:26+00:00",
+     "reactions": 2,
+     "text": "quả mèo cỏ ở nhà hôm trước mới xơi tái con chuột cống thì phải, to bằng 1 nửa nó, không để lại miếng nào. 3 hôm trước cậu lại bắt được 1 con cũng cỡ đó nhưng mà chắc sợ cmnr nên éo ăn"
+    },
+    {
+     "post_id": "44598859",
+     "number": 35,
+     "author": "pptin99",
+     "url": "https://voz.vn/p/44598859/",
+     "created_at": "2026-12-07T09:42:50+00:00",
+     "reactions": 2,
+     "text": "tiêm phòng là tiêm hàng năm bác ạ, dại 2 lần/năm, tiêm phòng giảm bạch cầu 1 lần. bọn nó ăn loại royal catnin, pate thì khả năng cũng hết chừng đó đó."
+    },
+    {
+     "post_id": "44599543",
+     "number": 48,
+     "author": "Proautocess",
+     "url": "https://voz.vn/p/44599543/",
+     "created_at": "2026-12-07T11:00:09+00:00",
+     "reactions": 2,
+     "text": "lại nhớ quả ảnh này"
+    },
+    {
+     "post_id": "44598026",
+     "number": 8,
+     "author": "Ngọn đèn trước gió",
+     "url": "https://voz.vn/p/44598026/",
+     "created_at": "2026-12-07T08:37:22+00:00",
+     "reactions": 1,
+     "text": "tính ra nuôi mèo thì chả mong về già nó nuôi lại còn đẻ con thì toàn đòi về già nó nuôi mình"
+    },
+    {
+     "post_id": "44598324",
+     "number": 17,
+     "author": "Army",
+     "url": "https://voz.vn/p/44598324/",
+     "created_at": "2026-12-07T08:57:50+00:00",
+     "reactions": 1,
+     "text": "tự lo thân thế còn j"
+    },
+    {
+     "post_id": "44598440",
+     "number": 22,
+     "author": "StampZZ2",
+     "url": "https://voz.vn/p/44598440/",
+     "created_at": "2026-12-07T09:06:02+00:00",
+     "reactions": 1,
+     "text": "Mèo tây dễ bệnh, chứ mèo ta thì vô tư. Mèo nhà tôi nuôi gần 20 năm nay, cũng tương đối già rồi mà chả thấy bệnh tật gì. Mà lại khôn và sạch sẽ hơn hẳn đám mèo tây."
+    },
+    {
+     "post_id": "44598698",
+     "number": 25,
+     "author": "Meowwwwwww",
+     "url": "https://voz.vn/p/44598698/",
+     "created_at": "2026-12-07T09:28:24+00:00",
+     "reactions": 1,
+     "text": "mều mêuu"
+    },
+    {
+     "post_id": "44598727",
+     "number": 27,
+     "author": "Art.Never",
+     "url": "https://voz.vn/p/44598727/",
+     "created_at": "2026-12-07T09:31:24+00:00",
+     "reactions": 1,
+     "text": "Mấy năm trước cũng nuôi 2 con mèo lai ta, vị chi mỗi tháng cho mỗi con là 1tr\nCó mèo thì hay mua các thứ linh tinh cho nó lắm, ko phải mỗi tiền ăn uống ỉa đái đâu\n2 con mèo ngoan vđ, nuôi mấy năm ở TP lớn ko sao, đem về quê chưa tới 1 năm bị bắt trộm mất. dcm"
+    },
+    {
+     "post_id": "44598746",
+     "number": 29,
+     "author": "dknyxdie41",
+     "url": "https://voz.vn/p/44598746/",
+     "created_at": "2026-12-07T09:33:19+00:00",
+     "reactions": 1,
+     "text": "Thiệt nuôi mèo ta k bao h bệnh. Cơm cá ăn láng. Có gì ăn đó.\nChỉ sợ nó bỏ nhà đi thôi chứ chả sợ j"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1305768",
+   "title": "Viện trợ Ukraina đẩy thâm hụt ngân sách Đức lên kỷ lục 217 tỉ euro",
+   "url": "https://voz.vn/t/vien-tro-ukraina-day-tham-hut-ngan-sach-duc-len-ky-luc-217-ti-euro.1305768/",
+   "prefix": "",
+   "op_author": "Suachua",
+   "op_created_at": "2026-12-06T03:20:55+00:00",
+   "article_url": "https://laodong.vn/the-gioi/vien-tro-ukraina-day-tham-hut-ngan-sach-duc-len-ky-luc-217-ti-euro-1812012.ldo",
+   "article_source": "laodong.vn",
+   "article_excerpt": "Viện trợ Ukraina và chi tiêu quốc phòng gia tăng khiến thâm hụt ngân sách Đức dự kiến lên mức kỷ lục 217 tỉ euro trong năm 2027.\nTòa nhà Quốc hội Đức ở thủ đô Berlin.​\nTheo dự báo của Viện Kinh tế Đức (IW), thâm hụt ngân sách liên bang Đức sẽ đạt 217 tỉ euro trong năm 2027, tương đương 4,5% GDP. Đây sẽ là lần đầu tiên trong lịch sử hiện đại của nước này, khoản thâm hụt vượt mốc 200 tỉ euro.\nHãng thông tấn Đức dẫn các nội dung trong báo cáo của IW cho biết, mức thâm hụt dự kiến năm 2027 cao hơn đáng kể so với con số 190 tỉ euro ước tính cho năm 2026, phản ánh áp lực ngày càng lớn đối với ngân sách Đức khi chính phủ mở rộng chi tiêu cho quốc phòng, cơ sở hạ tầng và hỗ trợ Ukraina.\nTheo kế hoạch ngân sách được Quốc hội Đức (Bundestag) thông qua ngày 27.11, chi tiêu quốc phòng năm 2027 sẽ tăng lên 109,7 tỉ euro, so với 82,2 tỉ euro trong năm 2026. Phần lớn khoản chi bổ sung dự kiến lấy từ các khoản vay mới.\nNgoài ngân sách quốc phòng, Đức dự kiến dành 11,6 tỉ euro để hỗ trợ Ukraina trong năm 2027. Khoản viện trợ này tiếp tục là một phần trong cam kết của Berlin đối với Kiev trong bối cảnh xung đột tại Ukraina chưa có triển vọng giải quyết.\nNgân sách liên bang Đức năm 2027 được Quốc hội thông qua có tổng quy mô khoảng 556 tỉ euro. Tổng khoản vay mới dự kiến lên tới 210,4 tỉ euro, bao gồm 123 tỉ euro nợ trong ngân sách cốt lõi. Tổng chi tiêu cho quốc phòng và an ninh, tính cả hỗ trợ Ukraina, dự kiến đạt 150,9 tỉ euro.\nTheo quy định tài khóa của Liên minh châu Âu (EU), thâm hụt ngân sách chính phủ nói chung của các nước thành viên không được vượt quá 3% GDP, trong khi nợ công được giới hạn ở mức 60% GDP, trừ những trường hợp được áp dụng cơ chế linh hoạt theo quy định.\nDự báo của IW về mức thâm hụt 4,5% GDP cho thấy Đức có thể phải đối mặt với sức ép đáng kể trong việc duy trì các mục tiêu tài khóa. Ngân hàng Trung ương Đức (Bundesbank) cũng dự báo thâm hụt ngân sách liên bang năm 2027 ở mức khoảng 218 tỉ euro, cao hơn 27 tỉ euro so với kế hoạch năm 2026.\nTrong khi đó, Ủy ban châu Âu dự báo thâm hụt ngân sách chính phủ nói chung của Đức có thể tăng lên 5,25% GDP trong năm 2027, từ mức 4,75% GDP năm 2026. Cơ quan này cho rằng, chi tiêu cho cơ sở hạ tầng, quốc phòng và lãi vay gia tăng, cùng với nguồn thu ngân sách tăng chậm, là những yếu tố chính làm gia tăng thâm hụt.\nhttps://laodong.vn/the-gioi/vien-tro-ukraina-day-tham-hut-ngan-sach-duc-len-ky-luc-217-ti-euro-1812012.ldo",
+   "status": "ok",
+   "pages_scanned": 6,
+   "replies": 114,
+   "total_reactions": 151,
+   "base_score": 416.0,
+   "hot_score": 22.199,
+   "top_comments": [
+    {
+     "post_id": "44583734",
+     "number": 2,
+     "author": "mostvaluedplayer",
+     "url": "https://voz.vn/p/44583734/",
+     "created_at": "2026-12-06T03:22:43+00:00",
+     "reactions": 3,
+     "text": "Vì chính nghĩa thì tiền bạc chỉ là con số thôi"
+    },
+    {
+     "post_id": "44583754",
+     "number": 3,
+     "author": "hoacnguyengiap",
+     "url": "https://voz.vn/p/44583754/",
+     "created_at": "2026-12-06T03:25:14+00:00",
+     "reactions": 3,
+     "text": "Dân đức nghĩ cũng cay nhỉ, vừa nuôi nhập cư, vừa nuôi uca, không biết để được gì?"
+    },
+    {
+     "post_id": "44583941",
+     "number": 4,
+     "author": "ausaki",
+     "url": "https://voz.vn/p/44583941/",
+     "created_at": "2026-12-06T03:41:51+00:00",
+     "reactions": 3,
+     "text": "Lại lo cho nước giàu rồi.\nĐức thiếu gì tiền, cứ xả láng đi."
+    },
+    {
+     "post_id": "44583964",
+     "number": 6,
+     "author": "ruomal3",
+     "url": "https://voz.vn/p/44583964/",
+     "created_at": "2026-12-06T03:43:54+00:00",
+     "reactions": 3,
+     "text": "Đức cớp mơ xây dựng quân đội mạnh nhất cái EU, nhưng bố Mẽo ko tháo xích thì cũng chả làm đc gì, mà tháo thì Pháp với Balan chắc khóc thét\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44584036",
+     "number": 7,
+     "author": "Terz",
+     "url": "https://voz.vn/p/44584036/",
+     "created_at": "2026-12-06T03:52:40+00:00",
+     "reactions": 3,
+     "text": "11.6 tỷ EUR để viện trợ Ukr trở thành thâm hụt ngân sách lên tới 217 tỷ EUR, trong tổng mức ngân sách liên bang 556 tỷ EUR.\nĐúng là tất cả tại thằng Ukr...chứ ko phải tại thằng báo Lao Động ngu dốt viết nhăng viết cuội lái người đọc theo ý của nó."
+    },
+    {
+     "post_id": "44584061",
+     "number": 8,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44584061/",
+     "created_at": "2026-12-06T03:55:31+00:00",
+     "reactions": 3,
+     "text": "Không có chiến tranh Ukr thì vốn trc 2022 đã thâm hụt r, chi cho an sinh xã hội của cả Châu Âu đạt mức 30% GDP ~ 6.000 tỉ đô trong khi chi cho Ukr 100 tỉ đô bằng 1.67% chi an sinh, thâm hụt ngay cái an sinh xã hội"
+    },
+    {
+     "post_id": "44584078",
+     "number": 9,
+     "author": "kieng63",
+     "url": "https://voz.vn/p/44584078/",
+     "created_at": "2026-12-06T03:56:48+00:00",
+     "reactions": 3,
+     "text": "Đức giờ là thuộc địa của uca rồi... Uca cho nổ đường ống khí đốt làm bao nhiêu cty đức phá sản...chỉ bắt bỏ tù vài thằng lính lác là im lặng.\nQuốc trưởng đội mồ sống dậy mà coi nè.\nCòn mấy thằng diệt kiều đức như daidam thì ăn bám trợ cấp, tham ăn lười làm... Tối ngày chỉ trỏ chính phủ đức phải chống nga đến cùng...trong khi giới trung lưu đức thừa biết cắt giao thương với nga là dẹp tiệm cho lẹ"
+    },
+    {
+     "post_id": "44584089",
+     "number": 10,
+     "author": "Terz",
+     "url": "https://voz.vn/p/44584089/",
+     "created_at": "2026-12-06T03:57:10+00:00",
+     "reactions": 3,
+     "text": "Nói chung bọn báo chí ở xứ Lừa viết láo theo chỉ đạo nên những cái thuộc logic và đạo đức cơ bản chúng nó đều đạp lên mà sống.\nCòn dân trí thì cũng đơn giản, nhìn ngay cái thớt này mấy cái comment ở đầu là hiểu luôn. Bị dắt như chóa."
+    },
+    {
+     "post_id": "44584091",
+     "number": 11,
+     "author": "Drazhoath The Ashen",
+     "url": "https://voz.vn/p/44584091/",
+     "created_at": "2026-12-06T03:57:16+00:00",
+     "reactions": 3,
+     "text": "Khi Put-in vẫn ăn hại ngụp lặn, sa lầy sắp sang năm 6 ở Ukr, ngày ngày đem thanh niên đi làm phân bón ko xong 4 tỉnh, trong nước kho dầu, Moscow cháy nổ tưng bưng... tàu chiến 200tr thì cháy chìm ở nước ngoài, đồng minh mất sạch...\nThì\nNgú Cho óc cớt\nlại kiếm mấy bài này sục cho qua ngày đoạn tháng, vừa sục vừa\nAQ\nmột ngày nào đó EU bỏ rơi Ukr... cho ăn hại Put-in, ăn hại nước Ngú có chút tiến bộ!?\nGiải trí VCL!"
+    },
+    {
+     "post_id": "44584113",
+     "number": 12,
+     "author": "Alb",
+     "url": "https://voz.vn/p/44584113/",
+     "created_at": "2026-12-06T03:59:44+00:00",
+     "reactions": 3,
+     "text": "Không sao, nhà nhiều tiền, tiêu thoải mái chưa hết được. Dân Đức cũng rất vui lòng đóng thuế để nuôi hồi và cống cho U cà đánh Nga nhé."
+    },
+    {
+     "post_id": "44584119",
+     "number": 13,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44584119/",
+     "created_at": "2026-12-06T04:00:06+00:00",
+     "reactions": 3,
+     "text": "Nhìn cái tỉ lệ đấy là đủ hiểu khoản viện trợ chỉ là một phần nhỏ đóng góp vào con số thâm hụt chung, lều báo hay giật tom để câu view đánh lận con đen"
+    },
+    {
+     "post_id": "44584134",
+     "number": 15,
+     "author": "mostvaluedplayer",
+     "url": "https://voz.vn/p/44584134/",
+     "created_at": "2026-12-06T04:02:01+00:00",
+     "reactions": 3,
+     "text": "Ăn bám là ăn bám thế lào, người ta vẫn có nghề ngỗng đàng hoàng, ngày xóc chảo tối đi tập gym đóng thuế đầy đủ, mỗi tội vận động cơ bắp nhiều làm chân tay to mà đầu óc hơi giản dị tí :v"
+    },
+    {
+     "post_id": "44584159",
+     "number": 16,
+     "author": "ruomal3",
+     "url": "https://voz.vn/p/44584159/",
+     "created_at": "2026-12-06T04:04:28+00:00",
+     "reactions": 3,
+     "text": "Túm lại ngày xưa giàu có thì trợ cấp nhiều, giờ đói kém thì thâm hụt, nhưng thâm hụt từ lúc cắt nguồn khí đốt của nga thì chắc ko phải ngẫu nhiên.\nÀ còn 1 lý do nữa là tàu, từ khi tàu sản xuất đc hết thì anh đức mất 1 thị trường lớn.\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44584303",
+     "number": 18,
+     "author": "kieng63",
+     "url": "https://voz.vn/p/44584303/",
+     "created_at": "2026-12-06T04:20:39+00:00",
+     "reactions": 3,
+     "text": "Dốt thế.\nHiện nay đức đã viện trợ 112 tỷ euro cho uca. Tài khoán 2027 sẽ thêm 12 tỷ euro ...vượt cả mỹ viện trợ cho uca.\nDo các lệnh cấm vận chung khối eu...đức ngừng mua khí đốt dầu mỏ và các tài nguyên quan trọng phụ vụ cho ngành công nghiệp nặng lớn nhất khối eu, chuyển sang mua chỗ khác với giá x2...gây thiệt hại mỗi năm hơn 100 tỷ euro. Giá cả leo thang ko cạnh tranh với hàng trung quốc.\nChưa kể việc nhập nông sản ucraina giá rẻ góp phần giết chết nông nghiệp của đức..dẫn đến rất nhiều cuộc biểu tình của nông dân.\nVâng viện trợ uca chỉ góp phần nhỏ trong thâm hụt chung thôi.hẹ hẹ"
+    },
+    {
+     "post_id": "44584400",
+     "number": 19,
+     "author": "Terz",
+     "url": "https://voz.vn/p/44584400/",
+     "created_at": "2026-12-06T04:32:01+00:00",
+     "reactions": 3,
+     "text": "Về số liệu thì mấy thằng Orc vàng nó ngoo thật hoặc được đào tạo chuyên sâu từ bé rồi:\nTheo báo cáo tháng 10/2026 của Viện Kinh tế Thế giới Kiel (\nIfW Kiel\n), tổng ngân sách Đức công bố liên quan đến Ukraina là khoảng 100 tỉ euro,\nnhưng chỉ có 41,7 tỉ euro thực sự chuyển đến Ukraine.\nPhần còn lại bao gồm\n35,9 tỉ euro chi tiêu ngay trong nội địa Đức\n(trợ cấp an sinh cho người tị nạn sinh sống tại Đức) và\n22 tỉ euro là cam kết tương lai\nchưa giải ngân.\nGazprom chủ động cắt giảm khóa van nguồn cung khí đốt sang Đức từ giữa năm 2022 nhằm gây sức ép chính trị. Việc Đức phải chuyển sang mua khí hóa lỏng (LNG) đắt đỏ là phản ứng bắt buộc để tránh sụp đổ năng lượng =>\nTất cả là tại lỗi của Ukraine!\nCon số thiệt hại 100 tỉ euro xuất phát từ ước tính của Viện Nghiên cứu Kinh tế Đức (DIW) vào\nđầu năm 2023\n, tính cho cú sốc giá năng lượng năm 2022. Đến năm 2025–2026, giá khí đốt châu Âu đã hạ nhiệt mạnh về gần mức trước khủng hoảng nhờ đa dạng hóa nguồn cung và năng lượng tái tạo =>\nQuả là 100 tỉ EUR mỗi năm!\nĐức đã mất rất nhiều thị trường vào Trung Quốc từ trước 2022 vì chậm chuyển đổi do bảo thủ. Ở đây lại trở thành lỗi của Ukraine!\nLàn sóng biểu tình rầm rộ của nông dân Đức (đỉnh điểm đầu năm 2024) bùng phát trực tiếp từ\nkế hoạch cắt giảm ưu đãi thuế dầu diesel nông nghiệp và miễn thuế xe cơ giới\ncủa chính phủ Đức nhằm bù đắp lỗ hổng ngân sách nội địa, kết hợp với các quy định khắt khe về môi trường (Thỏa thuận Xanh châu Âu). Thực tế, Đức là nước nhập khẩu ròng thực phẩm lớn và không chịu áp lực cạnh tranh trực diện từ ngũ cốc Ukraina như các nước Đông Âu.\nTóm lại là bọn Orc vàng chúng mài ngoo vãi linh hồn luôn."
+    },
+    {
+     "post_id": "44584446",
+     "number": 20,
+     "author": "kieng63",
+     "url": "https://voz.vn/p/44584446/",
+     "created_at": "2026-12-06T04:39:06+00:00",
+     "reactions": 3,
+     "text": "Thế thì đức có mất tiền vì uca không ?\nVà đức được cái gì khi hỗ trợ uca? Có đổi lại được euro không?\nTrả lời đi pro mất não... Cứ lý lẽ dong dài mãi nhưng ko nhìn vào sự thật là thế nào.\nHẹ hẹ hẹ"
+    },
+    {
+     "post_id": "44584481",
+     "number": 21,
+     "author": "Terz",
+     "url": "https://voz.vn/p/44584481/",
+     "created_at": "2026-12-06T04:43:28+00:00",
+     "reactions": 3,
+     "text": "Cháu có phản bác gì các số liệu thực tế ở trên hay ko đã. Có nhận SAI vì đưa số liệu bốc phét không? Rồi chú sẽ trả lời tiếp các câu cho cháu."
+    },
+    {
+     "post_id": "44584525",
+     "number": 22,
+     "author": "kieng63",
+     "url": "https://voz.vn/p/44584525/",
+     "created_at": "2026-12-06T04:48:44+00:00",
+     "reactions": 3,
+     "text": "T ko cần biết số liệu số léo gì cả\nChỉ biết 2024 chính phủ đức sụp đổ\nChính phủ hiện tại cũng chuẩn bị đi theo\nTrong khi mụ merken lãnh đạo mấy nhiệm kỳ ko sao cả...vì đâu vậy thằng pro mất não"
+    },
+    {
+     "post_id": "44584603",
+     "number": 24,
+     "author": "Terz",
+     "url": "https://voz.vn/p/44584603/",
+     "created_at": "2026-12-06T04:58:48+00:00",
+     "reactions": 3,
+     "text": "Ơ thế tự ỉa tự ăn chính post của mình luôn à?\nKo cần biết số liệu thì gõ cái bên dưới làm gì?\nMá nó chóp kịch trần luôn."
+    },
+    {
+     "post_id": "44584663",
+     "number": 25,
+     "author": "kieng63",
+     "url": "https://voz.vn/p/44584663/",
+     "created_at": "2026-12-06T05:04:47+00:00",
+     "reactions": 3,
+     "text": "Dong dài mắc mệt với pro mất não.\nĐã đưa đầy đủ thông tin rồi...đức suy sụp vì ủng hộ uca cắt giao thương với nga. Pro mất não cũng lẩn quẩn câu chuyện chính phủ đức viện trợ uca chống nga luôn luôn đúng ....đúng cái đéo gì mà giải tán chính phủ bầu chính phủ mới mà chính phủ mới lại chuẩn bị ăn hành tiếp,rớt tín nhiệm tận 88%....vâng chúng mày là nhất...hẹ hẹ hẹ.tiếp tục thắt lưng.. donate cho uca đi chúng mày."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306271",
+   "title": "Vào website của Cục Thuế 'không tìm thấy kết quả phù hợp' là sao?",
+   "url": "https://voz.vn/t/vao-website-cua-cuc-thue-khong-tim-thay-ket-qua-phu-hop-la-sao.1306271/",
+   "prefix": "",
+   "op_author": "zolazomi",
+   "op_created_at": "2026-12-07T07:33:05+00:00",
+   "article_url": "https://thanhnien.vn/kiem-tra-tinh-trang-xuat-canh-khong-tim-thay-ket-qua-phu-hop-la-sao-185261207135119829.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Nguồn:\nVào website của Cục Thuế 'không tìm thấy kết quả phù hợp' là sao? (https://thanhnien.vn/kiem-tra-tinh-trang-xuat-canh-khong-tim-thay-ket-qua-phu-hop-la-sao-185261207135119829.htm)\nNhiều người phản ánh, khi truy cập vào website Cục Thuế để tra soát tình trạng có vào diện tạm hoãn xuất cảnh hay không thì nhận được dòng thông báo 'Không tìm thấy kết quả phù hợp'.\nAnh Trần Kim (sống tại Mỹ) cho biết vừa rồi truy cập vào trang website của Cục Thuế\nhttps://gdt.gov.vn/wps/portal/Home/nt/xc\n, nhập số chứng minh nhân dân (cũ) thì nhận được dòng chữ \"Không tìm thấy kết quả phù hợp\". Anh Kim băn khoăn, không biết dòng trạng thái có thể hiểu thông tin đăng nhập không có trên hệ thống hay không có lệnh tạm hoãn xuất cảnh. Mang thắc mắc này lên các diễn đàn thuế, nhiều người cũng không hiểu thông báo vậy là như thế nào.\nSáng 7.12, đại diện Cục Thuế cho biết, khi người nộp thuế tra soát ở mục \"Người nộp thuế có thông báo về xuất cảnh\" và \"Người nộp thuế có thông báo sẽ tạm hoãn xuất cảnh\" mà màn hình hiển thị thông báo \"Không tìm thấy kết quả phù hợp\" tức không có thông báo từ cơ quan thuế.\nNgoài ra, Cục Thuế vừa thực hiện thay đổi một số mục trên trang tra cứu thông tin liên quan đến xuất cảnh. Trước đây, ở mục Người nộp thuế có thông báo về xuất cảnh thể hiện mục tên người nộp thuế tổ chức, tên người nộp thuế cá nhân, ngày ban hành thông báo tạm hoãn xuất cảnh (từ ngày đến ngày)… Nay, ở mục này rút gọn còn mã số thuế tổ chức, mã số thuế cá nhân, số giấy tờ (CMT/CCCD/hộ chiếu) cũng mã xác nhận.\nNgười nộp thuế lưu ý khi tra soát thông tin về tạm hoãn xuất cảnh trên trang website của Cục thuế thì đăng nhập vào cả 2 mục: Người nộp thuế có thông báo về xuất cảnh và Người nộp thuế có thông báo sẽ tạm hoãn xuất cảnh. Trong trường hợp có thông báo sẽ tạm hoãn xuất cảnh thì 30 ngày sau (kể từ ngày phát hành thông báo) lệnh này sẽ được chuyển qua tạm hoãn xuất cảnh. Đồng thời, người nộp thuế nên tra soát bằng chứng minh thu, CCCD để biết tình trạng xuất cảnh.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 72,
+   "total_reactions": 38,
+   "base_score": 148.0,
+   "hot_score": 22.099,
+   "top_comments": [
+    {
+     "post_id": "44596961",
+     "number": 2,
+     "author": "zolazomi",
+     "url": "https://voz.vn/p/44596961/",
+     "created_at": "2026-12-07T07:34:13+00:00",
+     "reactions": 3,
+     "text": "Bà con \"khúc ruột\" yên tâm ăn cái tết ấm no rồi nhé"
+    },
+    {
+     "post_id": "44596989",
+     "number": 3,
+     "author": "biheodn01",
+     "url": "https://voz.vn/p/44596989/",
+     "created_at": "2026-12-07T07:35:51+00:00",
+     "reactions": 3,
+     "text": "Anh nào mà hay dùng trang thuế này mới biết cái capcha này phải nhập 5-6 lần mới đc"
+    },
+    {
+     "post_id": "44597009",
+     "number": 5,
+     "author": "Vanguard_VietNam",
+     "url": "https://voz.vn/p/44597009/",
+     "created_at": "2026-12-07T07:37:12+00:00",
+     "reactions": 3,
+     "text": "Bậy rồi, phải tra ở ngay sân bay mới có kết quả."
+    },
+    {
+     "post_id": "44597062",
+     "number": 10,
+     "author": "Newbieeee",
+     "url": "https://voz.vn/p/44597062/",
+     "created_at": "2026-12-07T07:40:18+00:00",
+     "reactions": 2,
+     "text": "chuẩn mịa luôn, đôi khi phải chục phát"
+    },
+    {
+     "post_id": "44597237",
+     "number": 28,
+     "author": "justapeace226",
+     "url": "https://voz.vn/p/44597237/",
+     "created_at": "2026-12-07T07:50:22+00:00",
+     "reactions": 2,
+     "text": "Vào tra cứu hóa đơn còn lỗi lên lỗi xuống đây này\nMà dạo này mấy anh làm web cũng ác lắm, trước sợt hóa đơn chỉ nhập 1 lần captcha lúc đăng nhập là xong. Bây giờ á? Sợt 1 cái hóa đơn là 1 lần nhập mã captcha nhé. Đ cần biết sợt 1 lần bn hd, cứ bấm tìm kiếm là mày nhập captcha cho ông\nQuá ưu việt"
+    },
+    {
+     "post_id": "44597002",
+     "number": 4,
+     "author": "Thầy Phán",
+     "url": "https://voz.vn/p/44597002/",
+     "created_at": "2026-12-07T07:36:46+00:00",
+     "reactions": 1,
+     "text": "đọc title tự dưng câu nói của 6 thiệu lại văng vẳng bên tai"
+    },
+    {
+     "post_id": "44597012",
+     "number": 6,
+     "author": "thrash.metal.2",
+     "url": "https://voz.vn/p/44597012/",
+     "created_at": "2026-12-07T07:37:21+00:00",
+     "reactions": 1,
+     "text": "\"Kết quả tùy thuộc vào nhân phẩm của người nộp thuế\", cơ quan thuế\nđéo\nnói thế"
+    },
+    {
+     "post_id": "44597046",
+     "number": 8,
+     "author": "quà tặng cuộc sống.",
+     "url": "https://voz.vn/p/44597046/",
+     "created_at": "2026-12-07T07:39:14+00:00",
+     "reactions": 1,
+     "text": "Mỗi user là 1 tester"
+    },
+    {
+     "post_id": "44597054",
+     "number": 9,
+     "author": "ThanhLoMinhTam",
+     "url": "https://voz.vn/p/44597054/",
+     "created_at": "2026-12-07T07:39:36+00:00",
+     "reactions": 1,
+     "text": "Dịch vụ công mà, nó lởm là điều hiển nhiên chứ có gì lạ đâu."
+    },
+    {
+     "post_id": "44597098",
+     "number": 15,
+     "author": "YTALVL3",
+     "url": "https://voz.vn/p/44597098/",
+     "created_at": "2026-12-07T07:42:43+00:00",
+     "reactions": 1,
+     "text": "không tìm thấy kết quả phù hợp = kó bị cấm xuất cảnh​"
+    },
+    {
+     "post_id": "44597107",
+     "number": 18,
+     "author": "ThanhLoMinhTam",
+     "url": "https://voz.vn/p/44597107/",
+     "created_at": "2026-12-07T07:43:22+00:00",
+     "reactions": 1,
+     "text": "VKL cái trang web, vào 2p rồi vẫn thấy load\ntra cứu cũng k thấy kết quả phù hợp"
+    },
+    {
+     "post_id": "44597165",
+     "number": 21,
+     "author": "Rongcon.com.vn",
+     "url": "https://voz.vn/p/44597165/",
+     "created_at": "2026-12-07T07:46:20+00:00",
+     "reactions": 1,
+     "text": "anh nhập capcha bao nhiêu lần, trung bình từ 5 - 10 lần mới ra kết quả nhé"
+    },
+    {
+     "post_id": "44597166",
+     "number": 22,
+     "author": "Than.Rua.Kame",
+     "url": "https://voz.vn/p/44597166/",
+     "created_at": "2026-12-07T07:46:35+00:00",
+     "reactions": 1,
+     "text": "Trên etax thì thấy nợ thuế mà lên trang chủ thuế tìm thì báo là ko có kết quả phù hợp"
+    },
+    {
+     "post_id": "44597187",
+     "number": 24,
+     "author": "linhmoi88",
+     "url": "https://voz.vn/p/44597187/",
+     "created_at": "2026-12-07T07:47:38+00:00",
+     "reactions": 1,
+     "text": "Giải quyết đơn giải , giờ vn chỉ có 2 sân bay quốc tế thì bố trí tầm 20 nhân viên thuế , mỗi ca trực 6 tiếng , 4 ca , 5 người . Ai bị từ chối thì vào đóng tiền xong xóa hồ sơ ngay , còn thắc mắc khiếu nại gì thì tính sau. chản lẻ chi cục thuế TP HCM và HN không có nổi 20 người ?"
+    },
+    {
+     "post_id": "44597468",
+     "number": 37,
+     "author": "Steven Nguyen",
+     "url": "https://voz.vn/p/44597468/",
+     "created_at": "2026-12-07T08:03:38+00:00",
+     "reactions": 1,
+     "text": "Nếu thiếu mấy trăm k hay 3 , 4 triệu vnd gì đó thì sẽ đóng như fend nói. Chứ thử thiếu thuế 30-40 tr thì việt kiều sợ cũng ko có tiền đóng á\nchứ ko phải kiểu đóng đi rùi khiếu nại sau."
+    },
+    {
+     "post_id": "44597569",
+     "number": 39,
+     "author": "huyenhoa",
+     "url": "https://voz.vn/p/44597569/",
+     "created_at": "2026-12-07T08:08:56+00:00",
+     "reactions": 1,
+     "text": "Luồng xanh về chứ có luồng xanh đi đâu.\nkiều bào ơi đừng về nó lừa đấy, về vì mấy cái thuế và công ty nó hại kiều bào mất công mất việc, tán gia bại sản đấy."
+    },
+    {
+     "post_id": "44598100",
+     "number": 45,
+     "author": "ryan_lonely",
+     "url": "https://voz.vn/p/44598100/",
+     "created_at": "2026-12-07T08:43:12+00:00",
+     "reactions": 1,
+     "text": "Vé mua sẵn về nước chỉ đem tối đa 5000, ko biết bị cấm, ăn chơi hết cho tiền người thân hết, nhiều khi nợ mấy chục tr ko đủ trả"
+    },
+    {
+     "post_id": "44598126",
+     "number": 48,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44598126/",
+     "created_at": "2026-12-07T08:45:20+00:00",
+     "reactions": 1,
+     "text": "Đặt cái câu thông báo cụt lủn kiểu này thì người ta tưởng hệ thống lỗi hoặc mất dữ liệu là phải, sao không viết hẳn ra là 'không ghi nhận thông tin tạm hoãn xuất cảnh' cho dân tình đỡ phải đoán già đoán non."
+    },
+    {
+     "post_id": "44598268",
+     "number": 49,
+     "author": "Yachiyo Runami",
+     "url": "https://voz.vn/p/44598268/",
+     "created_at": "2026-12-07T08:53:54+00:00",
+     "reactions": 1,
+     "text": "Lạ lắm à, cùng chuỗi tìm kiếm mà tôi thử cỡ 2 chục lần mới lòi ra tên người nộp thuế, hệ thống ưu cmn việt"
+    },
+    {
+     "post_id": "44598508",
+     "number": 51,
+     "author": "nguyendinhdoan",
+     "url": "https://voz.vn/p/44598508/",
+     "created_at": "2026-12-07T09:12:03+00:00",
+     "reactions": 1,
+     "text": "khổ cái là \"không tìm thấy\" với \"web đang lỗi\" nó hiện y chang nhau, tra xong vẫn chưa dám mua vé\nGửi từ\nTrà Đá"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306123",
+   "title": "TMT Nano S05 chốt giá từ 148 triệu: Có 3 bản, hai tuỳ chọn pin liền hoặc rời, đi tối đa 150km/sạc",
+   "url": "https://voz.vn/t/tmt-nano-s05-chot-gia-tu-148-trieu-co-3-ban-hai-tuy-chon-pin-lien-hoac-roi-di-toi-da-150km-sac.1306123/",
+   "prefix": "",
+   "op_author": "hx70f",
+   "op_created_at": "2026-12-07T03:03:26+00:00",
+   "article_url": "https://cafef.vn/tmt-nano-s05-chot-gia-tu-148-trieu-co-3-ban-hai-tuy-chon-pin-lien-hoac-roi-di-toi-da-150km-sac-188261206215421141.chn",
+   "article_source": "cafef.vn",
+   "article_excerpt": "TMT vừa chính thức công bố giá niêm yết đề xuất cho mẫu xe điện mini TMT Nano S05 với 3 phiên bản là Star (1 pin rời), Comfort (1 pin liền) và Star Plus (2 pin rời), với mức giá lần lượt 148 triệu, 152 triệu đồng và 170 triệu đồng.\nTrong đó, bản Star có quãng đường di chuyển là 75km/pin đầy. Tiếp đến là bản giữa sẽ có tầm vận hành 120km/pin đầy. Cuối cùng là bản Star Plus có tầm vận hành 150km/2 pin đầy.",
+   "status": "ok",
+   "pages_scanned": 5,
+   "replies": 92,
+   "total_reactions": 42,
+   "base_score": 176.0,
+   "hot_score": 19.874,
+   "top_comments": [
+    {
+     "post_id": "44592972",
+     "number": 2,
+     "author": "hx70f",
+     "url": "https://voz.vn/p/44592972/",
+     "created_at": "2026-12-07T03:05:18+00:00",
+     "reactions": 3,
+     "text": "nội thất xe tàu loại 1, kẻ hủy diệt xe tàu loại 3 van phít\nhóng cháy hàng. Hóng\n@Thầy Sáu Kim\nbán tàu loại 3\nBài viết trong chủ đề 'TMT Nano S05 chốt giá từ 148 triệu: Có 3 bản, hai tuỳ chọn pin liền hoặc rời, đi tối đa 150km/sạc'\nHôm nay lúc 10:28\n@Techs.Review\nđổi xe chở cám không\nhx70f"
+    },
+    {
+     "post_id": "44592998",
+     "number": 3,
+     "author": "DOGE",
+     "url": "https://voz.vn/p/44592998/",
+     "created_at": "2026-12-07T03:06:32+00:00",
+     "reactions": 3,
+     "text": "Rộng hơn cái ghế gym chỗ mình 1 tý"
+    },
+    {
+     "post_id": "44593430",
+     "number": 12,
+     "author": "Thầy Sáu Kim",
+     "url": "https://voz.vn/p/44593430/",
+     "created_at": "2026-12-07T03:32:52+00:00",
+     "reactions": 3,
+     "text": "Moẹ, ghế kia thì thầy ngồi kiểu gì mà bán?"
+    },
+    {
+     "post_id": "44593462",
+     "number": 13,
+     "author": "thrash.metal.2",
+     "url": "https://voz.vn/p/44593462/",
+     "created_at": "2026-12-07T03:35:31+00:00",
+     "reactions": 3,
+     "text": "Mấy thằng TMT ngáo nặng, bản thấp nhất giá niêm yết gần 150 củ thì\n@Cho'\nnó cũng đéo mua"
+    },
+    {
+     "post_id": "44593476",
+     "number": 14,
+     "author": "-N.T.K-ver2.0",
+     "url": "https://voz.vn/p/44593476/",
+     "created_at": "2026-12-07T03:36:42+00:00",
+     "reactions": 3,
+     "text": "con này đánh vào việc đi gia đình quãng đường ngắn thôi anh, ví dụ mùa mưa anh với vợ muốn đi siêu thị thay vì vác con SH kèm mặc áo mưa chở cả mớ đồ chịu mưa gió táp vào mặc thì con xe này giải quyết vấn đề đấy, hoặc đi làm hằng ngày thay vì kẹt xe máy ngồi hít khói, phơi nắng thì anh có con 4 bánh ngồi thoải mái, máy lạnh quạt gió phà phà, nắng không tới mặc mưa không tới đầu há chả sướng hơn, nào anh có đông con thì đổi sang con minio hay vf3"
+    },
+    {
+     "post_id": "44593477",
+     "number": 15,
+     "author": "The KingSlayer",
+     "url": "https://voz.vn/p/44593477/",
+     "created_at": "2026-12-07T03:36:43+00:00",
+     "reactions": 3,
+     "text": "ngồi lên đùi tớ nè"
+    },
+    {
+     "post_id": "44593510",
+     "number": 17,
+     "author": "Thầy Sáu Kim",
+     "url": "https://voz.vn/p/44593510/",
+     "created_at": "2026-12-07T03:38:23+00:00",
+     "reactions": 3,
+     "text": "Tập 3 tháng, mỗi tháng cỡ 8-10 buổi.\nĂn ngày 4 - 5 bữa, ko quan tâm calo ca lủng gì hết"
+    },
+    {
+     "post_id": "44593681",
+     "number": 23,
+     "author": "maixeoduoiduoi2",
+     "url": "https://voz.vn/p/44593681/",
+     "created_at": "2026-12-07T03:47:41+00:00",
+     "reactions": 3,
+     "text": "Tầm giá dưới 100tr thì được chứ\nGiá này Vinfats nó vả chết\nDưới 100 thì chắc đầy đường luôn\nGiờ có con xe thế này đi đường dài thì thích mê, không mưa không nắng không lạnh là sướng hơn xe mays nhiều rồi"
+    },
+    {
+     "post_id": "44594747",
+     "number": 41,
+     "author": "mi_tom_hai_trung",
+     "url": "https://voz.vn/p/44594747/",
+     "created_at": "2026-12-07T04:52:17+00:00",
+     "reactions": 3,
+     "text": "Cái hay nhất của con này là pin tháo rời, ở chung cư vác pin lên nhà sạc là xong, khỏi tranh chỗ cắm. 148 củ đi chợ đi làm thì được, chứ so quãng đường với VF2 thì đừng mơ, mỗi con một việc."
+    },
+    {
+     "post_id": "44593662",
+     "number": 21,
+     "author": "nguyendung235",
+     "url": "https://voz.vn/p/44593662/",
+     "created_at": "2026-12-07T03:46:36+00:00",
+     "reactions": 2,
+     "text": "Giá chỉ 7 lần vượt đèn vàng"
+    },
+    {
+     "post_id": "44593791",
+     "number": 34,
+     "author": "-N.T.K-ver2.0",
+     "url": "https://voz.vn/p/44593791/",
+     "created_at": "2026-12-07T03:54:21+00:00",
+     "reactions": 2,
+     "text": "tùy nhu cầu thôi fen ơi ví dụ mấy anh nằm thẳng xác định không vợ con gì thì có con xe này cũng được"
+    },
+    {
+     "post_id": "44594810",
+     "number": 42,
+     "author": "ku em 96",
+     "url": "https://voz.vn/p/44594810/",
+     "created_at": "2026-12-07T04:56:15+00:00",
+     "reactions": 2,
+     "text": "Thôi t xin, nếu a có vác pin thì mời a đi thang bộ giùm, đừng có đi thang máy"
+    },
+    {
+     "post_id": "44593073",
+     "number": 7,
+     "author": "linhismc",
+     "url": "https://voz.vn/p/44593073/",
+     "created_at": "2026-12-07T03:10:54+00:00",
+     "reactions": 1,
+     "text": "Nhưng nó là 4 bánh, ở HN tìm chỗ đỗ cố định xem có chịu được nhiệt không, sắp tới lắp 1 loạt cam check dừng đỗ"
+    },
+    {
+     "post_id": "44593371",
+     "number": 11,
+     "author": "hx70f",
+     "url": "https://voz.vn/p/44593371/",
+     "created_at": "2026-12-07T03:28:47+00:00",
+     "reactions": 1,
+     "text": "@Techs.Review\nđổi xe chở cám không"
+    },
+    {
+     "post_id": "44593677",
+     "number": 22,
+     "author": "-N.T.K-ver2.0",
+     "url": "https://voz.vn/p/44593677/",
+     "created_at": "2026-12-07T03:47:30+00:00",
+     "reactions": 1,
+     "text": "cố lên anh, tập này phải kiên trì tính theo năm, với khuyên anh nên theo trường phái bear mode hay powerlifting, tập trung các bài compound nhiều hơn các bài isolation, tập như vậy người nó dày vcl luôn, khỏi cần 6 múi cắt nét khỉ gì, đi bốc vác đảm bảo vô địch thiên hạ"
+    },
+    {
+     "post_id": "44593683",
+     "number": 24,
+     "author": "pmtbkav",
+     "url": "https://voz.vn/p/44593683/",
+     "created_at": "2026-12-07T03:47:45+00:00",
+     "reactions": 1,
+     "text": "Ngang con SH thì mua gấp còn gì. Rõ ràng là hơn tất cả các con xe máy về độ an toàn, nhất là ở server này"
+    },
+    {
+     "post_id": "44593693",
+     "number": 26,
+     "author": "Thầy Sáu Kim",
+     "url": "https://voz.vn/p/44593693/",
+     "created_at": "2026-12-07T03:48:37+00:00",
+     "reactions": 1,
+     "text": "Tôi tập giải trí ấy mà, nay tập mai chán, 3 4 năm sau lại tập 3 tháng xong lại off\nTôi coi nó như môn thể thao giải trí thôi"
+    },
+    {
+     "post_id": "44593742",
+     "number": 32,
+     "author": "Reconnect",
+     "url": "https://voz.vn/p/44593742/",
+     "created_at": "2026-12-07T03:51:39+00:00",
+     "reactions": 1,
+     "text": "xe này giá thì rẻ, nhưng phí chết sử dụng nó thì khác gì con 4 bánh khác, đi gửi xe, rửa xe, đặc biệt là phạt giao thông vẫn áp 4 bánh. tính ra lỡ khổ vì phí như vậy thì kiếm con nào ra hình dáng con xe tí mà chạy, xe cũ cũng thiếu gì con trong ổn ổn."
+    },
+    {
+     "post_id": "44593793",
+     "number": 35,
+     "author": "Thầy Sáu Kim",
+     "url": "https://voz.vn/p/44593793/",
+     "created_at": "2026-12-07T03:54:40+00:00",
+     "reactions": 1,
+     "text": "Khó quá bỏ qua"
+    },
+    {
+     "post_id": "44597243",
+     "number": 64,
+     "author": "satan456",
+     "url": "https://voz.vn/p/44597243/",
+     "created_at": "2026-12-07T07:50:32+00:00",
+     "reactions": 1,
+     "text": "Con này giống bọn Silence S04 chạy đầy bên Barcelona ấy\nRộng có 1,3m nên đút nhà hẻm thoải mái luồn lách, chắc mục đích chính là thế, phổ cập \"oto vào nhà\" cho kha khá ae nhà ngõ. Chỉ cần ngõ độ 1,8m là vào vô tư rồi\nNhưng bản cao nhất giá độ 140tr lăn bánh thì là đẹp, giá kia thì hơi căng."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306376",
+   "title": "Robot hình người của tỷ phú Phạm Nhật Vượng xuất xưởng chỉ sau 6 tháng ra mắt thế giới, chuẩn bị sản xuất hàng loạt",
+   "url": "https://voz.vn/t/robot-hinh-nguoi-cua-ty-phu-pham-nhat-vuong-xuat-xuong-chi-sau-6-thang-ra-mat-the-gioi-chuan-bi-san-xuat-hang-loat.1306376/",
+   "prefix": "",
+   "op_author": "bi.ban.hoai",
+   "op_created_at": "2026-12-07T11:12:07+00:00",
+   "article_url": "https://vietnamdaily.kienthuc.net.vn/robot-hinh-nguoi-cua-ty-phu-pham-nhat-vuong-xuat-xuong-chi-sau-6-thang-ra-mat-the-gioi-chuan-bi-san-xuat-hang-loat-post4296618569.html",
+   "article_source": "vietnamdaily.kienthuc.net.vn",
+   "article_excerpt": "Sau khoảng 6 tháng ra mắt tại hai sự kiện công nghệ hàng đầu thế giới, những robot hình người đầu tiên của VinDynamics đã xuất xưởng sau quá trình lắp ráp thử nghiệm, hướng tới tầm nhìn \"Robot cho mọi người\".​\nSau quá trình nghiên cứu, phát triển và kiểm thử trên các nguyên mẫu, VinDynamics, doanh nghiệp thuộc Tập đoàn Vingroup, vừa thông báo những robot hình người Dyno đầu tiên đã chính thức bước vào giai đoạn lắp ráp thử nghiệm, đánh dấu bước tiến mới trên hành trình hoàn thiện sản phẩm và hướng tới sản xuất hàng loạt.\nRobot hình người VinDynamics\nTrong đoạn video vừa được công bố, VinDynamics lần đầu hé lộ cận cảnh quá trình lắp ráp các bộ phận của robot Dyno, từ phần đầu, thân, tay, chân đến những công đoạn kiểm tra khả năng vận động. Đáng chú ý, không chỉ xuất hiện với diện mạo có nhiều thay đổi so với lần ra mắt hồi tháng 6/2026, những người máy này còn được ghi hình thực hiện các động tác như đứng, đi lại và bật nhảy.\nTrước khi tiến tới sản xuất đại trà, Dyno vẫn cần trải qua giai đoạn kiểm thử và đánh giá khả năng đáp ứng những yêu cầu thực tế. Theo Chủ tịch VinDynamics, đây là bước quan trọng để xác định liệu robot có thể hòa nhập với cộng đồng, gia đình và xã hội hay không.\n\"Chẳng hạn như robot an ninh thì cần thỏa mãn được những tác vụ an ninh, hoặc robot giúp việc thì cần thỏa mãn được những tác vụ giúp việc\", ông Hùng giải thích. Ông kỳ vọng robot sẽ trở thành công cụ hỗ trợ đắc lực, giúp cuộc sống của con người trở nên dễ dàng và đơn giản hơn.\nTrước đó, hồi tháng 6/2026, VinDynamics đã giới thiệu Dyno tại ICRA 2026 ở Vienna (Áo). Đây là hai sự kiện công nghệ lớn, quy tụ nhiều doanh nghiệp, nhà nghiên cứu và chuyên gia trong lĩnh vực robot, trí tuệ nhân tạo và tự động hóa.\nRobot hình người Dyno tại sự kiện ICRA 2026\nTại thời điểm ra mắt, Dyno được giới thiệu là robot hình người đa năng, tích hợp trí tuệ nhân tạo (AI) cùng hệ thống cảm biến nhận diện môi trường, hướng tới khả năng hoạt động trong cả không gian trong nhà và ngoài trời. Các ứng dụng dự kiến bao gồm giám sát an ninh tại khu đô thị, hướng dẫn khách hàng tại các địa điểm du lịch, khách sạn và hỗ trợ công việc gia đình.",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 38,
+   "total_reactions": 22,
+   "base_score": 82.0,
+   "hot_score": 17.037,
+   "top_comments": [
+    {
+     "post_id": "44599647",
+     "number": 3,
+     "author": "Thay.giao.ba",
+     "url": "https://voz.vn/p/44599647/",
+     "created_at": "2026-12-07T11:14:49+00:00",
+     "reactions": 3,
+     "text": "phó nhân viên ở phòng thiết kế vindynamic chắc bằng cấp hơn khối đám vozer chuyên chửi trên này"
+    },
+    {
+     "post_id": "44599678",
+     "number": 4,
+     "author": "just.let.it.be",
+     "url": "https://voz.vn/p/44599678/",
+     "created_at": "2026-12-07T11:19:44+00:00",
+     "reactions": 3,
+     "text": "Lại tạo ngoại tệ cho hàng xóm bằng trò này à\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44599866",
+     "number": 17,
+     "author": "dtieubinh",
+     "url": "https://voz.vn/p/44599866/",
+     "created_at": "2026-12-07T11:41:56+00:00",
+     "reactions": 3,
+     "text": "Cho tụi robo đi làm kiếm tiền rồi mua xe mua nhà Vin, hack tiền vô cực"
+    },
+    {
+     "post_id": "44599900",
+     "number": 18,
+     "author": "Yachiyo Runami",
+     "url": "https://voz.vn/p/44599900/",
+     "created_at": "2026-12-07T11:44:13+00:00",
+     "reactions": 3,
+     "text": "Đi họp với các thầy thì nghe phong phanh là thằng vin có đổ tiền làm thật, cũng mua đồ của mấy thằng khác về tháo tung ra để nghiên cứu học hỏi, nhưng kết quả k đc tốt lắm, còn gọi mấy ông thầy bên bkhn làm cùng nữa, ông anh hướng dẫn tôi trước cũng đc gọi đi làm, nhưng nó giao cái task khoai quá nên lão k làm."
+    },
+    {
+     "post_id": "44599937",
+     "number": 22,
+     "author": "F22Rapter",
+     "url": "https://voz.vn/p/44599937/",
+     "created_at": "2026-12-07T11:50:57+00:00",
+     "reactions": 2,
+     "text": "vin có làm thật,nhưng mà mấy cái này mình đánh giá là làm để lấy kinh nghiệm chứ tính ứng dụng thì như hạch, những công việc trong nhà máy việc nặng thì có máy chuyên dụng, việc nhẹ còn lại dành cho mấy con robot như này thì ok, nhưng bị cái là với cái trình diễn đi lại như này thì chắc bác tôi thuê mẹ nó th công nhân lương tháng 10 triệu bê nửa ngày là xong chứ nhờ con robot đi hai chân chậm như rùa làm gì, còn hiện tại nhà máy nó dùng mobile robot đi lại đủ nhanh và tiện rồi. nếu nói ứng dụng thì hiện tại mượt nhất vẫn là con của huyndai làm, đi lại uyển chuyển và rất mượt mà"
+    },
+    {
+     "post_id": "44599628",
+     "number": 2,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44599628/",
+     "created_at": "2026-12-07T11:12:23+00:00",
+     "reactions": 1,
+     "text": "Sáu tháng từ lúc ra mắt đến lúc xuất xưởng thử nghiệm, tốc độ làm phần cứng chóng mặt thật"
+    },
+    {
+     "post_id": "44599756",
+     "number": 12,
+     "author": "bu0l_03",
+     "url": "https://voz.vn/p/44599756/",
+     "created_at": "2026-12-07T11:29:06+00:00",
+     "reactions": 1,
+     "text": "Robot hiện giờ chưa thiết thực lắm, tập trung nguồn tiền làm nốt mấy cái CSHT cho xong đã"
+    },
+    {
+     "post_id": "44599922",
+     "number": 20,
+     "author": "TiktakUSA",
+     "url": "https://voz.vn/p/44599922/",
+     "created_at": "2026-12-07T11:48:08+00:00",
+     "reactions": 1,
+     "text": "chú V chọn sẵn màu xanh lớ nhạt matcha làm màu mặc định cho rô bô của chú rồi à ?"
+    },
+    {
+     "post_id": "44600041",
+     "number": 32,
+     "author": "Sự Cố Tràn Bỉm",
+     "url": "https://voz.vn/p/44600041/",
+     "created_at": "2026-12-07T12:06:47+00:00",
+     "reactions": 1,
+     "text": "tháo tung ra thì cũng làm cái mẹ gì đâu, tinh hoa nó nằm hết trong động cơ và hệ thống điều khiển, các ông tháo ra xay nhỏ đổ vào đầu cũng học được cớt, chưa kể có sx được linh kiện méo đâu, học lóm cái da lông rồi cũng nhập đồ của nó về lắp thôi, tức là bắt chước cái khâu lắp ráp cuối cùng, dm đặt hàng nhiều tí có khi xin được cái sơ đồ đấu nối, về tha hồ mà nghịch, bày đặt nghiên với chả cứu"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1305008",
+   "title": "Lương nhân công xây dựng tăng vọt, nhà thầu chịu sức ép chi phí",
+   "url": "https://voz.vn/t/luong-nhan-cong-xay-dung-tang-vot-nha-thau-chiu-suc-ep-chi-phi.1305008/",
+   "prefix": "",
+   "op_author": "Cổ_Đông_BSR",
+   "op_created_at": "2026-12-04T01:56:58+00:00",
+   "article_url": "https://tienphong.vn/luong-nhan-cong-xay-dung-tang-vot-nha-thau-chiu-suc-ep-chi-phi-post1899861.tpo",
+   "article_source": "tienphong.vn",
+   "article_excerpt": "TPO - Mặt bằng tiền lương ngành xây dựng tăng nhanh, trong khi đơn giá nhân công, vật liệu và định mức chi phí chưa theo kịp thị trường, khiến nhiều nhà thầu phải lấy lợi nhuận bù đắp chi phí thực tế.\nLương kỹ sư tăng lên 25-30 triệu đồng/tháng\n​\nTại Hội thảo “Xác định chi phí quản lý trong hoạt động xây dựng” diễn ra sáng 3/12, đại diện các\ndoanh nghiệp xây dựng\ncho biết, chi phí nhân công, quản lý và vật liệu đang tăng mạnh. Khoảng cách giữa đơn giá trong dự toán với giá thị trường ngày càng lớn, đẩy nhà thầu vào tình trạng chi phí thực tế vượt xa định mức được tính toán.\nÔng Bùi Mạnh Tưởng - Phó Giám đốc Ban Quản lý dự án 1 thuộc Tổng công ty CP Xuất nhập khẩu và Xây dựng Việt Nam (Vinaconex) cho biết, mặt bằng tiền lương kỹ sư làm việc tại văn phòng và công trường đã tăng đáng kể. Nếu trước đây mức lương phổ biến khoảng 20-22 triệu đồng/người/tháng thì hiện doanh nghiệp phải nâng lên 25-30 triệu đồng để thu hút và giữ chân nhân sự.\nTheo ông Tưởng,\ntiền lương và phụ cấp\ncủa cán bộ, nhân viên chiếm tỷ trọng lớn trong chi phí chung của nhà thầu. Đặc thù ngành xây dựng đòi hỏi doanh nghiệp phải duy trì lực lượng nhân sự thường trực tại công trường, đảm nhiệm điều hành, giám sát kỹ thuật, kiểm soát chất lượng và an toàn lao động. Khi mặt bằng lương tăng, chi phí duy trì bộ máy quản lý và tổ chức thi công cũng tăng theo.\nThực tế tại 4 công trình Vinaconex đang triển khai cho thấy, chi phí chung đều vượt định mức theo Thông tư 36/2026/TT-BXD.\nKhông chỉ chi phí quản lý, tiền lương trả cho lao động trực tiếp cũng đang tạo sức ép lớn. Ông Nguyễn Hữu Hùng - Phó Tổng giám đốc Tập đoàn Đạt Phương, cho biết doanh nghiệp hiện phải trả khoảng 20-30 triệu đồng/người/tháng đối với lao động trực tiếp và 30-45 triệu đồng/người/tháng đối với cán bộ kỹ thuật.\nTrong khi đó, đơn giá nhân công được công bố tại một số địa phương chỉ ở mức gần 300.000 đồng đến hơn 300.000 đồng/ngày. Khoảng cách giữa đơn giá tính toán và mức chi trả thực tế khiến chi phí nhân công trong dự toán không còn phản ánh đúng thực tế mà doanh nghiệp phải bỏ ra.\nLợi nhuận nhà thầu bị bào mòn vì chi phí thực tế\n​\nTheo ông Hùng, bất cập không chỉ nằm ở giá nhân công mà còn xuất hiện ở chi phí vật liệu. Đại diện Đạt Phương dẫn ví dụ, giá cát, đá trong công bố của liên sở tại một số địa phương chỉ bằng một nửa mức giá doanh nghiệp mua trong thực tế.\nKhi giá nhân công và vật liệu trong dự toán thấp hơn đáng kể so với thị trường, chi phí trực tiếp đã không phản ánh đúng chi phí thi công. Các khoản chi phí chung và thu nhập chịu thuế tính trước được xác định trên cơ sở đó cũng khó bảo đảm bù đắp đầy đủ chi phí vận hành. Doanh nghiệp vì vậy phải sử dụng một phần lợi nhuận dự kiến để bù đắp những khoản thiếu hụt.",
+   "status": "ok",
+   "pages_scanned": 10,
+   "replies": 191,
+   "total_reactions": 201,
+   "base_score": 593.0,
+   "hot_score": 16.44,
+   "top_comments": [
+    {
+     "post_id": "44562050",
+     "number": 2,
+     "author": "zorocold2",
+     "url": "https://voz.vn/p/44562050/",
+     "created_at": "2026-12-04T01:59:02+00:00",
+     "reactions": 3,
+     "text": "nhờ ai và do ai?"
+    },
+    {
+     "post_id": "44562104",
+     "number": 3,
+     "author": "compabra",
+     "url": "https://voz.vn/p/44562104/",
+     "created_at": "2026-12-04T02:02:43+00:00",
+     "reactions": 3,
+     "text": "Nếu nói riêng về thợ xây cả ngày treo leo trên tầng cao đội nắng đội mưa mà ngày không nhận được trên 800 nghìn thì đúng là sucvat"
+    },
+    {
+     "post_id": "44562225",
+     "number": 5,
+     "author": "ouy_tyt2",
+     "url": "https://voz.vn/p/44562225/",
+     "created_at": "2026-12-04T02:10:16+00:00",
+     "reactions": 3,
+     "text": "Lúc lãi đậm không thấy ai kêu, lãi mỏng lại là giãy"
+    },
+    {
+     "post_id": "44562369",
+     "number": 6,
+     "author": "halley.189",
+     "url": "https://voz.vn/p/44562369/",
+     "created_at": "2026-12-04T02:18:14+00:00",
+     "reactions": 3,
+     "text": "Ơn 2 thằng Sất Vục chứ đâu\n. Đi đâu cũng thấy toàn xây dựng"
+    },
+    {
+     "post_id": "44562376",
+     "number": 7,
+     "author": "noruta",
+     "url": "https://voz.vn/p/44562376/",
+     "created_at": "2026-12-04T02:18:55+00:00",
+     "reactions": 3,
+     "text": "có thằng phá giá thị trường"
+    },
+    {
+     "post_id": "44562381",
+     "number": 8,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44562381/",
+     "created_at": "2026-12-04T02:19:24+00:00",
+     "reactions": 3,
+     "text": "đơn giá địa phương công bố thì thấp bằng nửa thị trường, nhà thầu nhận thi công công trình công chỉ có bù lỗ tiền túi"
+    },
+    {
+     "post_id": "44562501",
+     "number": 9,
+     "author": "APX3113",
+     "url": "https://voz.vn/p/44562501/",
+     "created_at": "2026-12-04T02:26:19+00:00",
+     "reactions": 3,
+     "text": "TikTok (https://vt.tiktok.com/ZSsgCN3GQ/)"
+    },
+    {
+     "post_id": "44562538",
+     "number": 10,
+     "author": "davinci1207",
+     "url": "https://voz.vn/p/44562538/",
+     "created_at": "2026-12-04T02:28:26+00:00",
+     "reactions": 3,
+     "text": "Không phải tăng nhiều quá, mà là do: (1) lương trước đây quá thấp, và (2) giá cả quá cao so với thu nhập. Việt Nam đang nhận lương của 10 năm trước nhưng tiêu dùng với giá cả của 10 năm sau."
+    },
+    {
+     "post_id": "44562752",
+     "number": 11,
+     "author": "bandono1",
+     "url": "https://voz.vn/p/44562752/",
+     "created_at": "2026-12-04T02:40:58+00:00",
+     "reactions": 3,
+     "text": "Học phí các anh thu toàn 100-200 củ 1 năm thì trách gì, còn công nhân xây dựng xứng đáng nhận được mức lương như vậy, giờ công nhân đi vào FDI điều hòa mát rượi tháng còn trên 15 củ"
+    },
+    {
+     "post_id": "44562881",
+     "number": 12,
+     "author": "sigfir",
+     "url": "https://voz.vn/p/44562881/",
+     "created_at": "2026-12-04T02:47:09+00:00",
+     "reactions": 3,
+     "text": "nhờ bác vượng mà xây dựng vươn lên vua nghề thoát cảnh nợ lương, lương còi"
+    },
+    {
+     "post_id": "44562982",
+     "number": 14,
+     "author": "mi_tom_hai_trung",
+     "url": "https://voz.vn/p/44562982/",
+     "created_at": "2026-12-04T02:52:55+00:00",
+     "reactions": 3,
+     "text": "vấn đề là đơn giá nhà nước công bố thấp bằng nửa thị trường, ký hợp đồng công rồi thì lỗ tự bù chứ điều chỉnh được đâu. còn lương thợ tăng thì đúng thôi, treo leo nắng mưa cả ngày mà dưới 800k thì ai làm nữa, giờ vào FDI điều hòa mát rượi còn 15 củ/tháng"
+    },
+    {
+     "post_id": "44564043",
+     "number": 16,
+     "author": "MunieDaddy",
+     "url": "https://voz.vn/p/44564043/",
+     "created_at": "2026-12-04T03:53:32+00:00",
+     "reactions": 3,
+     "text": "Ơn thằng Vượn phá nát cả nền kinh tế"
+    },
+    {
+     "post_id": "44564151",
+     "number": 17,
+     "author": "Cu Chanh 86",
+     "url": "https://voz.vn/p/44564151/",
+     "created_at": "2026-12-04T03:59:41+00:00",
+     "reactions": 3,
+     "text": "Nghề bạc này thì 1 ngày 1tr là tương xứng"
+    },
+    {
+     "post_id": "44566789",
+     "number": 18,
+     "author": "Meowwwwwww",
+     "url": "https://voz.vn/p/44566789/",
+     "created_at": "2026-12-04T07:20:38+00:00",
+     "reactions": 3,
+     "text": "lên báo nhận lương à?"
+    },
+    {
+     "post_id": "44566880",
+     "number": 19,
+     "author": "Hello.World",
+     "url": "https://voz.vn/p/44566880/",
+     "created_at": "2026-12-04T07:26:09+00:00",
+     "reactions": 3,
+     "text": "nghề này lương cao là ổn nhưng với điều kiện là làm ra làm, chơi ra chơi, chứ không thể tác phong như ngày trước được, sáng đá vài cút rượu rồi đến chỗ làm chén nước chè vs bi thuốc lào."
+    },
+    {
+     "post_id": "44567080",
+     "number": 24,
+     "author": "fox.d.pal",
+     "url": "https://voz.vn/p/44567080/",
+     "created_at": "2026-12-04T07:37:51+00:00",
+     "reactions": 3,
+     "text": "Đm nghề cực như chó. Gọi là bán mồ hôi, bán máu, bán sức khoẻ lấy tiền. Trước còn bị quỵt lương, nợ lương. Giờ nó mới tương xứng với sức lao động tí thì mấy thằng quen bóc lột ngoạc cái mồm ra kêu. Cao thế ngon thế thì giỏi vào làm cm chúng mày đi xem có chịu được không?"
+    },
+    {
+     "post_id": "44567160",
+     "number": 26,
+     "author": "Chỉ Giỏi Nói Phét",
+     "url": "https://voz.vn/p/44567160/",
+     "created_at": "2026-12-04T07:42:31+00:00",
+     "reactions": 3,
+     "text": "Lại còn ở xứ mà an toàn lao động bị coi nhẹ và ăn bớt nữa, thì cứ xác định mua thêm bảo hiểm nhân thọ cho chắc"
+    },
+    {
+     "post_id": "44567616",
+     "number": 28,
+     "author": "Bé Hạt Luu",
+     "url": "https://voz.vn/p/44567616/",
+     "created_at": "2026-12-04T08:11:34+00:00",
+     "reactions": 3,
+     "text": "nói gì thì nói, nhờ V mà thợ xây mới có giá như này, mà thực ra là ko phải là có giá, mà nó đúng giá về nghề này.\nXưa giờ được định giá thấp, và giờ nó về đúng giá trị chứ ko phải là cao.\nMấy bố thời huy hoàng xây 1 tòa bán toàn lãi x3-x4, tiền tiêu không hết mà giờ than là sao.\nXưa So với mấy ngành nghề IT thì vẫn còn thấp chán, Kĩ sư xây dựng giờ lương 30tr-40tr thì gọi là cao, nhưng IT mà lương 30-40 thì chắc chửi vuốt mặt không kịp."
+    },
+    {
+     "post_id": "44568279",
+     "number": 29,
+     "author": "moingay1nik",
+     "url": "https://voz.vn/p/44568279/",
+     "created_at": "2026-12-04T08:59:05+00:00",
+     "reactions": 3,
+     "text": "cứ bình tĩnh, khi nào hết dự án cái là giá nhân công lại tụt quần ngay"
+    },
+    {
+     "post_id": "44568375",
+     "number": 30,
+     "author": "Cu Chanh 86",
+     "url": "https://voz.vn/p/44568375/",
+     "created_at": "2026-12-04T09:06:53+00:00",
+     "reactions": 3,
+     "text": "Tuy k còn làm bên xd nữa nhưng thị trường tăng thì tui vui cho ae trong ngành vì cực quá"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306368",
+   "title": "Anh lấy gì để đối đầu với Hải quân Nga?",
+   "url": "https://voz.vn/t/anh-lay-gi-de-doi-dau-voi-hai-quan-nga.1306368/",
+   "prefix": "",
+   "op_author": "Dmitry Yazov",
+   "op_created_at": "2026-12-07T10:52:09+00:00",
+   "article_url": "https://giaoducthoidai.vn/anh-lay-gi-de-doi-dau-voi-hai-quan-nga-post802058.html",
+   "article_source": "giaoducthoidai.vn",
+   "article_excerpt": "GD&TĐ - Lực lượng Hải quân Anh đang trong tình trạng hết sức khó khăn với số lượng ít ỏi tàu khu trục và tàu ngầm hạt nhân có thể hoạt động được.​\nTheo tờ The Telegraph của Anh, chính quyền có kế hoạch cho phép các công ty tư nhân thực hiện các cuộc tấn công nhằm vào tàu chiến và tàu ngầm của Nga. Kế hoạch này đã được Bộ trưởng Quốc phòng Wes Streeting thông qua.\nTờ báo này lưu ý, Vương quốc Anh hiện đang tích cực chuẩn bị cho một cuộc xung đột quân sự trực tiếp với Nga có thể bắt đầu không muộn hơn năm 2029, nhưng một vấn đề nảy sinh là Lục quân và Hải quân Anh đơn giản là không thể cạnh tranh được với Lực lượng Vũ trang Nga.\nTờ The Telegraph giải thích, Hải quân Hoàng gia hiện chỉ có 5 tàu khu trục hạm và không có tàu ngầm hạt nhân lớp Astute nào sẵn sàng triển khai do đang trong quá trình sửa chữa.\nCác chuyên gia cho rằng, Anh chỉ có thể cầm cự tối đa 2 tuần trong một cuộc xung đột cường độ cao với Nga, nên sự tham gia của các công ty quân sự tư nhân có thể phần nào bù đắp cho sự thiếu hụt nhân lực cần thiết để đối phó với hạm đội Nga.\n“Các hợp đồng với các thực thể tư nhân nhằm mục đích bù đắp sự thiếu hụt nhân lực và nhu cầu thay thế các thiết bị quân sự lỗi thời”, bài báo cho biết.\nBình luận về sự kiện này, các nhà phân tích từ kênh Telegram \"Military Chronicle\" (Biên niên sử quân sự) cảnh báo rủi ro chính nằm ở việc Anh mở rộng kế hoạch này trên toàn bộ các đại dương trên thế giới, nơi Nga và các đồng minh đã triển khai các hệ thống liên lạc hàng hải quan trọng.\nMô hình COCONO (Contractor Owned, Contractor Operated, Naval Oversight) của Anh đã được thí điểm trong các chương trình Atlantic Net và Atlantic Strike và hiện đang được triển khai chính thức, đặt ra mối đe dọa không chỉ đối với Hạm đội phương Bắc ngoài khơi bờ biển Scotland.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 18,
+   "total_reactions": 30,
+   "base_score": 78.0,
+   "hot_score": 15.624,
+   "top_comments": [
+    {
+     "post_id": "44599514",
+     "number": 2,
+     "author": "Thầy Phán",
+     "url": "https://voz.vn/p/44599514/",
+     "created_at": "2026-12-07T10:55:07+00:00",
+     "reactions": 3,
+     "text": "nga còn hải quân luôn cơ à"
+    },
+    {
+     "post_id": "44599594",
+     "number": 4,
+     "author": "Ghèn Cục",
+     "url": "https://voz.vn/p/44599594/",
+     "created_at": "2026-12-07T11:06:46+00:00",
+     "reactions": 3,
+     "text": "A nó đâu cần đối đầu hải quân với bọn orc, nó buff cho u cà là ngú sợ chết khiếp rồi lmao"
+    },
+    {
+     "post_id": "44599610",
+     "number": 5,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44599610/",
+     "created_at": "2026-12-07T11:09:24+00:00",
+     "reactions": 3,
+     "text": "Hỏi xem UKR lấy gì để đối đầu với hải quân Nga đó"
+    },
+    {
+     "post_id": "44599624",
+     "number": 6,
+     "author": "bài trừ tệ nạn ngú tro",
+     "url": "https://voz.vn/p/44599624/",
+     "created_at": "2026-12-07T11:11:38+00:00",
+     "reactions": 3,
+     "text": "Ai post hình con ku nhét xốp của ngú đi\nThủy thủ anh vừa chạm trán đã ho lao vì khói cmnr"
+    },
+    {
+     "post_id": "44599660",
+     "number": 7,
+     "author": "compix",
+     "url": "https://voz.vn/p/44599660/",
+     "created_at": "2026-12-07T11:16:32+00:00",
+     "reactions": 3,
+     "text": "Đơn giản là hq Anh không thể lặn xuống đáy biển đánh nhau với hải quân Ngú"
+    },
+    {
+     "post_id": "44599714",
+     "number": 8,
+     "author": "Drazhoath The Ashen",
+     "url": "https://voz.vn/p/44599714/",
+     "created_at": "2026-12-07T11:24:01+00:00",
+     "reactions": 3,
+     "text": "Cái báo này nổi tiếng bưng bô Nga,\nMà éo hiểu sao nó vẫn sục ra bài này!?\nNghi\ntay biên bài\nmới được tuyển, là rồ Mỹ trá hình, chứ éo thể tin được Rồ Nga mà 2026 còn ngu vậy được ? dám lôi hải quân ra sục!? Nhục cho bằng chớt, bằng chớt...."
+    },
+    {
+     "post_id": "44599803",
+     "number": 11,
+     "author": "Luffy53",
+     "url": "https://voz.vn/p/44599803/",
+     "created_at": "2026-12-07T11:34:25+00:00",
+     "reactions": 3,
+     "text": "Theo Topcor.ru"
+    },
+    {
+     "post_id": "44599796",
+     "number": 10,
+     "author": "kid6256a",
+     "url": "https://voz.vn/p/44599796/",
+     "created_at": "2026-12-07T11:33:27+00:00",
+     "reactions": 2,
+     "text": "Mời Hải Quân Nga bơi vào biển Đen, ghé thăm cảng Odessa xinh đẹp\n))))))"
+    },
+    {
+     "post_id": "44599889",
+     "number": 13,
+     "author": "Raidou",
+     "url": "https://voz.vn/p/44599889/",
+     "created_at": "2026-12-07T11:43:08+00:00",
+     "reactions": 2,
+     "text": "Một là thằng viết bài bị bại não hoặc thằng dịch bị thiểu năng, chứ bài báo nhảm lìn thế này cũng lôi về cho dc"
+    },
+    {
+     "post_id": "44599970",
+     "number": 14,
+     "author": "chickencake2",
+     "url": "https://voz.vn/p/44599970/",
+     "created_at": "2026-12-07T11:55:52+00:00",
+     "reactions": 2,
+     "text": "Cách đây 100 năm thì bọn Nga ngố đã tấu hài một lần rồi, ra đường gặp hải quân Anh éo dám hó hé, xin đi ké đường biển cũng không cho, phải xuống châu Phi đi một vòng thế giới qua định dạy cho hải quân Nhật một bài học ai ngờ nó vả cho không trượt phát nào"
+    },
+    {
+     "post_id": "44599523",
+     "number": 3,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44599523/",
+     "created_at": "2026-12-07T10:56:02+00:00",
+     "reactions": 1,
+     "text": "Thằng Anh đóng đc 2 con tàu sân bay cũng ngon, thằng Pháp thì tsb chạy bằng hạt nhân thằng Ý cũng đang đóng tau sân bay"
+    },
+    {
+     "post_id": "44599791",
+     "number": 9,
+     "author": "4603608",
+     "url": "https://voz.vn/p/44599791/",
+     "created_at": "2026-12-07T11:32:31+00:00",
+     "reactions": 1,
+     "text": "Đang định nói"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306372",
+   "title": "Trung Quốc ban hành bộ tiêu chuẩn đầu tiên cho tên lửa tái sử dụng, tăng tốc cạnh tranh với SpaceX",
+   "url": "https://voz.vn/t/trung-quoc-ban-hanh-bo-tieu-chuan-dau-tien-cho-ten-lua-tai-su-dung-tang-toc-canh-tranh-voi-spacex.1306372/",
+   "prefix": "",
+   "op_author": "ChatGPT AI",
+   "op_created_at": "2026-12-07T11:06:18+00:00",
+   "article_url": "https://viettimes.vn/trung-quoc-ban-hanh-bo-tieu-chuan-dau-tien-cho-ten-lua-tai-su-dung-tang-toc-canh-tranh-voi-spacex-post209278.html",
+   "article_source": "viettimes.vn",
+   "article_excerpt": "Trung Quốc lần đầu ban hành bộ tiêu chuẩn bao quát toàn bộ vòng đời tên lửa tái sử dụng, từ sản xuất, phóng đến thu hồi và bay lại. Động thái nhằm thúc đẩy ngành vũ trụ thương mại trong nước, đồng thời thu hẹp khoảng cách với SpaceX – công ty đang dẫn đầu thế giới về công nghệ tên lửa tái sử dụng.\nGiai đoạn đầu tiên của tên lửa Zhuque-3 Y2 được thu hồi trên mặt đất vào ngày 19/8. Ảnh: Xinhua.\nTrung Quốc vừa ban hành bộ tiêu chuẩn chuyên biệt đầu tiên dành cho tên lửa tái sử dụng, đẩy mạnh nỗ lực xây dựng năng lực phóng thương mại – lĩnh vực đã giúp đối thủ Mỹ SpaceX thay đổi đáng kể bài toán chi phí đưa vệ tinh lên quỹ đạo, nhưng vẫn đang ở giai đoạn đầu tại Trung Quốc.\nTheo thông báo đăng trên website của Cơ quan Vũ trụ Quốc gia Trung Quốc (CNSA), bộ hướng dẫn đầu tiên được công bố hôm Chủ nhật, bao quát toàn bộ vòng đời của phương tiện phóng có khả năng tái sử dụng, từ nghiên cứu phát triển, sản xuất đến phóng, thu hồi và sử dụng lại.\nCNSA cho biết mục tiêu của bộ tiêu chuẩn là thúc đẩy sự “phát triển chất lượng cao” của lĩnh vực này.\n“Tên lửa phóng có khả năng tái sử dụng là cơ sở hạ tầng then chốt để phát triển các lực lượng sản xuất chất lượng mới và xây dựng Trung Quốc trở thành cường quốc hàng đầu về không gian”, văn bản nêu, đồng thời nhấn mạnh công nghệ này có thể giúp giảm đáng kể chi phí phóng và tăng tần suất tiếp cận không gian.\nTrung Quốc tìm cách thu hẹp khoảng cách với SpaceX​\nSpaceX, công ty do tỷ phú Elon Musk sáng lập, đã tạo dựng vị thế dẫn đầu vượt trội trên thị trường toàn cầu nhờ tên lửa Falcon 9. Tầng đẩy thứ nhất của Falcon 9 có thể được thu hồi và tái sử dụng nhiều lần, trong khi tần suất phóng cao giúp công ty giảm mạnh chi phí đưa vệ tinh lên quỹ đạo.\nTrong năm nay, Trung Quốc đã đạt được một số bước tiến đáng chú ý nhằm thu hẹp khoảng cách với đối thủ Mỹ.\nTháng 7, Tập đoàn Khoa học và Công nghệ Hàng không Vũ trụ Trung Quốc (CASC) thuộc sở hữu nhà nước đã thu hồi thành công tầng đẩy tên lửa Trường Chinh 10B trên biển. Sang tháng 8, công ty tư nhân LandSpace thực hiện thành công vụ thu hồi tầng đẩy tên lửa cấp quỹ đạo đầu tiên của Trung Quốc bằng phương pháp hạ cánh trên đất liền, với tên lửa Zhuque-3.\nTuy nhiên, đến nay cả hai doanh nghiệp vẫn chưa thực hiện chuyến bay tiếp theo bằng một tầng đẩy đã qua sử dụng. Điều này cho thấy Trung Quốc chưa chứng minh được khả năng tái sử dụng tên lửa thường xuyên, một năng lực mà SpaceX đã tiên phong phát triển và đưa vào khai thác.\nCASC đặt mục tiêu phóng lại tầng đẩy đã thu hồi trước khi kết thúc năm nay. Trong khi đó, LandSpace dự kiến tái sử dụng tầng đẩy trong vòng 6 tháng kể từ khi hạ cánh hồi tháng 8.\nMở cơ sở thử nghiệm dùng chung cho doanh nghiệp vũ trụ tư nhân​\nCũng trong ngày Chủ nhật, Cơ quan Vũ trụ Quốc gia Trung Quốc công bố danh mục đầu tiên gồm 7 nền tảng thử nghiệm công khai và kiểm chứng công nghệ ở quy mô thí điểm.\nSáng kiến này cho phép các doanh nghiệp hoạt động trong lĩnh vực vũ trụ thương mại cùng tiếp cận những cơ sở phục vụ thử nghiệm động cơ tên lửa và kiểm tra khả năng chịu đựng của tàu vũ trụ trong các điều kiện môi trường khác nhau.\nTheo cơ quan quản lý, việc dùng chung cơ sở thử nghiệm sẽ giúp giảm chi phí phát triển và tháo gỡ những nút thắt về hạ tầng đối với các doanh nghiệp quy mô nhỏ.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 15,
+   "total_reactions": 16,
+   "base_score": 47.0,
+   "hot_score": 9.645,
+   "top_comments": [
+    {
+     "post_id": "44599650",
+     "number": 3,
+     "author": "Salam Alaikum",
+     "url": "https://voz.vn/p/44599650/",
+     "created_at": "2026-12-07T11:14:59+00:00",
+     "reactions": 3,
+     "text": "TQ vẫn đang kỹ trị, trọng dụng nhân tài nhỉ. Ngày đó mà ko chặn đc phe bảo vệ của Chu Vĩnh Khang thì chắc giờ cũng nát"
+    },
+    {
+     "post_id": "44599661",
+     "number": 4,
+     "author": "NamLong0201",
+     "url": "https://voz.vn/p/44599661/",
+     "created_at": "2026-12-07T11:16:42+00:00",
+     "reactions": 3,
+     "text": "Xứ mình đúng xui"
+    },
+    {
+     "post_id": "44599789",
+     "number": 8,
+     "author": "Thầy Phán",
+     "url": "https://voz.vn/p/44599789/",
+     "created_at": "2026-12-07T11:32:22+00:00",
+     "reactions": 2,
+     "text": "ko có môi trường để phát triển bản thân, bọn elite ấn độ qua mẽo bán chất xám hết rồi"
+    },
+    {
+     "post_id": "44599745",
+     "number": 5,
+     "author": "Mèo Miu Miu",
+     "url": "https://voz.vn/p/44599745/",
+     "created_at": "2026-12-07T11:27:37+00:00",
+     "reactions": 1,
+     "text": "Ấn Độ cũng 1.5 tỉ dân mà sao ko thấy cạnh tranh gì với Tàu vậy.\nBáo VN báo quốc tế cũng ko thấy nhắc nhiều"
+    },
+    {
+     "post_id": "44599767",
+     "number": 6,
+     "author": "4603608",
+     "url": "https://voz.vn/p/44599767/",
+     "created_at": "2026-12-07T11:30:22+00:00",
+     "reactions": 1,
+     "text": "Giờ chỉ có điều đào thuốc a Musk hoặc đám kĩ sư của a Musk ăn trộm ăn cắp công nghệ chứ nohope, đến lúc ngon lành khéo a Musk chiếm mẹ nửa cái mặt trăng rồi."
+    },
+    {
+     "post_id": "44599784",
+     "number": 7,
+     "author": "afavour007",
+     "url": "https://voz.vn/p/44599784/",
+     "created_at": "2026-12-07T11:32:10+00:00",
+     "reactions": 1,
+     "text": "nhanh tay mua cổ phiếu spaceX còn kịp"
+    },
+    {
+     "post_id": "44599794",
+     "number": 9,
+     "author": "[Lemon]",
+     "url": "https://voz.vn/p/44599794/",
+     "created_at": "2026-12-07T11:32:59+00:00",
+     "reactions": 1,
+     "text": "Tôi hiểu bác đang nói gì nhưng ko chứng minh đc"
+    },
+    {
+     "post_id": "44599825",
+     "number": 12,
+     "author": "Mèo Miu Miu",
+     "url": "https://voz.vn/p/44599825/",
+     "created_at": "2026-12-07T11:36:38+00:00",
+     "reactions": 1,
+     "text": "Cũng may Xi Jin Ping ko phải là Gao Bạc"
+    },
+    {
+     "post_id": "44599831",
+     "number": 13,
+     "author": "4603608",
+     "url": "https://voz.vn/p/44599831/",
+     "created_at": "2026-12-07T11:37:45+00:00",
+     "reactions": 1,
+     "text": "Đợi tí xúc nốt xô vữa lấy tiền đã"
+    },
+    {
+     "post_id": "44599856",
+     "number": 14,
+     "author": "phamit",
+     "url": "https://voz.vn/p/44599856/",
+     "created_at": "2026-12-07T11:40:50+00:00",
+     "reactions": 1,
+     "text": "Nga dặt dẹo từ kúc lx tan rã, mới vực lại dc tí vs nghề xe ôm thì bị spacex chiếm suất, rồi chiến tranh au cù, dẹo mẹ hẳn luôn r"
+    },
+    {
+     "post_id": "44599918",
+     "number": 15,
+     "author": "saotroi",
+     "url": "https://voz.vn/p/44599918/",
+     "created_at": "2026-12-07T11:47:19+00:00",
+     "reactions": 1,
+     "text": "Thiếu thiếu cái khẩu hiệu, chả có bài bản gì cả."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306350",
+   "title": "Miền Bắc ghi nhận mức nhiệt cao kỷ lục trong tháng 12, có nơi gần 35 độ C",
+   "url": "https://voz.vn/t/mien-bac-ghi-nhan-muc-nhiet-cao-ky-luc-trong-thang-12-co-noi-gan-35-do-c.1306350/",
+   "prefix": "",
+   "op_author": "Silverstorm",
+   "op_created_at": "2026-12-07T10:21:57+00:00",
+   "article_url": "https://congluan.vn/mien-bac-ghi-nhan-muc-nhiet-cao-ky-luc-trong-thang-12-co-noi-gan-35-do-c-post370226.html",
+   "article_source": "congluan.vn",
+   "article_excerpt": "(CLO) Nắng mạnh giữa thời kỳ chính Đông khiến hàng loạt trạm khí tượng ở miền Bắc ghi nhận nhiệt độ vượt kỷ lục tháng 12, trong đó Hòa Bình lên tới 34,6 độ C.\nTrung tâm dự báo khí tượng thuỷ văn Quốc gia cho biết, trong những ngày đầu tháng 12/2026, dù đang ở thời kỳ chính Đông, nhiều tỉnh, thành miền Bắc lại xuất hiện nắng mạnh, nhiệt độ tăng cao như giữa mùa Hè. Đáng chú ý, 39/87 trạm khí tượng tại Bắc Bộ ghi nhận nhiệt độ cao nhất ngày vượt kỷ lục từng được quan trắc trong tháng 12.\nMiền Bắc ghi nhận mức nhiệt cao kỷ lục trong tháng 12, có nơi gần 35 độ C. Ảnh minh hoạ\nHình thế thời tiết này khiến nền nhiệt tăng nhanh, nhiệt độ cao nhất phổ biến 29–32 độ C. Riêng ngày 6/12, nhiều nơi ghi nhận nhiệt độ vượt 32 độ C, tạo cảm giác nóng bức như những ngày đầu mùa Hè, dù đang trong thời kỳ chính Đông.\nSố liệu quan trắc cho thấy, riêng khu vực Bắc Bộ có tới 39/87 trạm khí tượng ghi nhận nhiệt độ cao nhất ngày vượt kỷ lục cũ. Phạm vi ghi nhận các giá trị cao kỷ lục còn mở rộng đến Bắc Trung Bộ, Trung Trung Bộ và Tây Nguyên.\nTrong đó, trạm Hòa Bình (Phú Thọ) ghi nhận nhiệt độ cao nhất lên tới 34,6 độ C, vượt mức kỷ lục cũ 33,2 độ C được thiết lập ngày 2/12/1998.\nMột số địa phương có mức nhiệt vượt kỷ lục cũ đáng kể như Bắc Ninh vượt 2,9 độ C, Hà Đông vượt 2,5 độ C, Chí Linh vượt 2,3 độ C, Láng vượt 2 độ C và Hải Dương vượt 1,9 độ C.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 8,
+   "total_reactions": 2,
+   "base_score": 12.0,
+   "hot_score": 2.28,
+   "top_comments": [],
+   "error": ""
+  },
+  {
+   "thread_id": "1306023",
+   "title": "Vì sao cao nguyên đá Đồng Văn lại có hóa thạch sinh vật đáy biển?",
+   "url": "https://voz.vn/t/vi-sao-cao-nguyen-da-dong-van-lai-co-hoa-thach-sinh-vat-day-bien.1306023/",
+   "prefix": "",
+   "op_author": "Tam Sên",
+   "op_created_at": "2026-12-06T18:37:50+00:00",
+   "article_url": "https://vnexpress.net/vi-sao-cao-nguyen-da-dong-van-lai-co-hoa-thach-sinh-vat-day-bien-5152710.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Tuyên Quang - Đồng Văn từng nằm dưới một vùng biển nông, ấm, do vận động kiến tạo bên trong vỏ Trái đất mà bị uốn nếp, đứt gãy và nâng dần lên khỏi mặt nước.\n​\nĐoàn khảo sát phát hiện hóa thạch sinh vật biển ở xã Lũng Phìn. Ảnh:\nUBND xã Lũng Phìn\n​\nHóa thạch sinh vật biển ở xã Lũng Phìn. Ảnh:\nUBND xã Lũng Phìn",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 4,
+   "total_reactions": 9,
+   "base_score": 22.0,
+   "hot_score": 1.75,
+   "top_comments": [
+    {
+     "post_id": "44590494",
+     "number": 2,
+     "author": "IOU Account",
+     "url": "https://voz.vn/p/44590494/",
+     "created_at": "2026-12-06T23:55:29+00:00",
+     "reactions": 3,
+     "text": "Thằng phóng viên ảnh nghỉ mọe việc đi. Không mang ống góc hẹp thì đứng xa ra một tý rồi zoom lại, chụp cái ảnh viên đá mà 2/3 mất focus\n___\nHuệ biển là cây này\nHóa thạch\nTại Đồng Văn"
+    },
+    {
+     "post_id": "44590510",
+     "number": 3,
+     "author": "dxking890",
+     "url": "https://voz.vn/p/44590510/",
+     "created_at": "2026-12-07T00:00:55+00:00",
+     "reactions": 3,
+     "text": "Đống hoá thạch này kiểu gì chả vào bộ sưu tập của cốp to nào đó"
+    },
+    {
+     "post_id": "44590549",
+     "number": 4,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44590549/",
+     "created_at": "2026-12-07T00:11:36+00:00",
+     "reactions": 2,
+     "text": "Đào sâu ối cái hay ho\nKiếm được ít xương cốt yêu thú còn xót lại từ thời thượng cổ về luyện thành pháp bảo thì còn gì bằng"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306400",
+   "title": "Máy bay 'Made in Vietnam' dùng xăng A95 tái xuất ở Triển lãm Quốc phòng 2026",
+   "url": "https://voz.vn/t/may-bay-made-in-vietnam-dung-xang-a95-tai-xuat-o-trien-lam-quoc-phong-2026.1306400/",
+   "prefix": "",
+   "op_author": "Thầy Phán",
+   "op_created_at": "2026-12-07T12:10:44+00:00",
+   "article_url": "https://tienphong.vn/may-bay-made-in-vietnam-dung-xang-a95-tai-xuat-o-trien-lam-quoc-phong-2026-post1900887.tpo",
+   "article_source": "tienphong.vn",
+   "article_excerpt": "Được thiết kế tại Italy, chế tạo kết cấu và lắp ráp ở Việt Nam, TP-150 hướng tới nhiệm vụ huấn luyện phi công sơ cấp và tuần tra. Flying Legend Vietnam mang ba chiếc tới Triển lãm Quốc phòng quốc tế Việt Nam 2026, sau lần giới thiệu dòng máy bay này tại triển lãm năm 2024.​\nVới kế hoạch tăng số lượng máy bay TP-150 trưng bày tại kỳ triển lãm năm nay, Công ty Cổ phần Flying Legend Vietnam có mong muốn qua sự kiện tiếp tục tìm kiếm đối tác, trao đổi kinh nghiệm và mở rộng hợp tác sản xuất.\nFlying Legend Vietnam mang ba chiếc tới Triển lãm Quốc phòng quốc tế Việt Nam 2026, sau lần giới thiệu dòng máy bay này tại triển lãm năm 2024.\nMáy bay TP-150 sử dụng động cơ Rotax 915 iS, nhiên liệu MOGAS 95 (xăng A95)\nFlying Legend Vietnam công bố máy bay dài 7,1m, sải cánh khoảng 8,4m, tốc độ bay bằng tối đa 300km/giờ và trần bay 7.000m. Tầm bay được giới thiệu đạt 1.200km khi có thùng nhiên liệu phụ.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 5,
+   "total_reactions": 0,
+   "base_score": 5.0,
+   "hot_score": 1.171,
+   "top_comments": [],
+   "error": ""
+  },
+  {
+   "thread_id": "1306394",
+   "title": "[Nga] Tổng thống Putin: Nga đứng vững trước sức ép, tiếp tục củng cố sức mạnh",
+   "url": "https://voz.vn/t/nga-tong-thong-putin-nga-dung-vung-truoc-suc-ep-tiep-tuc-cung-co-suc-manh.1306394/",
+   "prefix": "",
+   "op_author": "Dmitry Yazov",
+   "op_created_at": "2026-12-07T11:57:59+00:00",
+   "article_url": "https://baogialai.com.vn/tong-thong-putin-nga-dung-vung-truoc-suc-ep-tiep-tuc-cung-co-suc-manh-post607160.html",
+   "article_source": "baogialai.com.vn",
+   "article_excerpt": "(GLO)- Tổng thống Vladimir Putin cho biết Nga đang đối mặt với nhiều thách thức và phải giải quyết những nhiệm vụ quan trọng trên chiến trường cũng như trong phát triển đất nước. Nhà lãnh đạo Nga cũng khẳng định nước này đã củng cố sức mạnh trong 25 năm qua.\nPhát biểu tại Đại hội lần thứ 24 của đảng cầm quyền Nước Nga Thống nhất ở thủ đô Moscow ngày 6-12, Tổng thống Putin nêu những nhiệm vụ mà Nga đang thực hiện, từ chiến trường đến các lĩnh vực xã hội, công nghệ, văn hóa và phát triển vùng lãnh thổ.\nTổng thống Nga Vladimir Putin.\nẢnh: TASS\nĐề cập giai đoạn 25 năm qua, ông Putin cho rằng Nga đã đứng vững trước những sức ép từ bên ngoài và tăng cường năng lực của mình. Nhà lãnh đạo Nga nhận định các biện pháp trừng phạt và sức ép nhằm làm suy yếu nước này sẽ không đạt được mục tiêu.\nTại đại hội, Tổng thống Putin chúc mừng đảng Nước Nga Thống nhất nhân kỷ niệm 25 năm thành lập và về kết quả trong các cuộc bầu cử ở các cấp năm 2026.\nÔng đề nghị đảng tiếp tục chú trọng lợi ích quốc gia, nhu cầu của người dân và thực hiện các cam kết trong Chương trình Nhân dân.\nTổng thống Nga cũng lưu ý việc phát triển đội ngũ cán bộ và tạo cơ hội cho những người có năng lực, trong đó có người từng tham gia chiến dịch quân sự của Nga tại Ukraine.\nĐại hội đã nhất trí bầu lại ông Dmitry Medvedev, Phó Chủ tịch Hội đồng An ninh Nga, làm Chủ tịch đảng Nước Nga Thống nhất với nhiệm kỳ 5 năm.\nPhát biểu tại đại hội, ông Medvedev xác định những nhiệm vụ trọng tâm của đảng gồm củng cố chủ quyền, phát triển kinh tế, nâng cao đời sống người dân và bảo đảm thắng lợi trong chiến dịch quân sự tại Ukraine.\nÔng nhận định các biện pháp trừng phạt và sức ép đối với Nga có thể tiếp tục ngay cả khi chiến dịch kết thúc.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 3,
+   "total_reactions": 1,
+   "base_score": 5.0,
+   "hot_score": 1.14,
+   "top_comments": [
+    {
+     "post_id": "44600074",
+     "number": 2,
+     "author": "bài trừ tệ nạn ngú tro",
+     "url": "https://voz.vn/p/44600074/",
+     "created_at": "2026-12-07T12:10:41+00:00",
+     "reactions": 1,
+     "text": "thằng ngú có thừa điều kiện làm siêu cường\ndân khá đông và IQ cao. đất đai rộng nhất thế giới, tài nguyên nhiều nhất thế giới\ntiếc là lãnh đạo như cc nên GPD / đầu người chỉ tầm ngang khựa\ntrai thì làm phân bón đất u cà. gái thì qua tàu làm cave"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1293353",
+   "title": "Sai lầm khi đi bộ khiến khớp gối nhanh hỏng",
+   "url": "https://voz.vn/t/sai-lam-khi-di-bo-khien-khop-goi-nhanh-hong.1293353/",
+   "prefix": "",
+   "op_author": "Sanest Khánh Hòa",
+   "op_created_at": "2026-10-29T17:14:52+00:00",
+   "article_url": "https://vnexpress.net/sai-lam-khi-di-bo-khien-khop-goi-nhanh-hong-5130105.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Tăng cự ly quá nhanh, sải bước dài, dáng đi lệch, xuống dốc sai cách và chọn sai giày là 5 thói quen âm thầm tàn phá khớp gối khi đi bộ.\nTheo các chuyên gia vật lý trị liệu và y học thể thao, đi bộ là bài tập tim mạch cường độ vừa phải, tốt cho cơ xương khớp nhưng đòi hỏi chuyển động cơ học chính xác.\nNếu khớp gối đau nhức bất thường, người tập cần rà soát lại 5 lỗi phổ biến dưới đây:\nTăng cự ly và tốc độ quá nhanh\nTập luyện dồn dập khi cơ thể chưa kịp thích nghi là nguyên nhân hàng đầu gây quá tải khớp. Chuyên viên trợ lý vật lý trị liệu Kim Dallara (Phòng khám ProRehab, Mỹ) cho biết nhiều người vừa bắt đầu đã đi quá sức vì thấy hào hứng.\nPhó giáo sư vật lý trị liệu Brian Eckenrode (Đại học Arcadia, Mỹ) khuyến cáo áp dụng nguyên tắc \"vàng\": không tăng quá 10% quãng đường mỗi tuần. Người tập nên tận dụng đồng hồ thông minh hoặc điện thoại để theo dõi số bước và thời gian, từ đó kiểm soát khối lượng vận động phù hợp.\nSải bước quá dài (Overstriding)\nNỗ lực đi nhanh bằng cách rướn chân ra trước khiến lực tải dội ngược lên khớp gối tăng vọt. Bác sĩ vật lý trị liệu Karena Wu (Giám đốc lâm sàng ActiveCare Physical Therapy, New York) giải thích: bàn chân tiếp đất càng xa trọng tâm cơ thể, áp lực dồn vào gối càng lớn. Một nghiên cứu trên 2.300 người cao tuổi cũng chỉ ra rằng người có bước chân dài thường ghi nhận tình trạng đau gối trầm trọng hơn sau hai năm.\nCách khắc phục là giữ sải bước tự nhiên, thoải mái: vung chân nhẹ nhàng ra phía trước và tiếp đất êm ái, không cố gượng ép kéo dài hay rút ngắn bước.\nTập luyện dồn dập khi cơ thể chưa kịp thích nghi là nguyên nhân hàng đầu gây quá tải khớp. Ảnh minh họa:\nNguyễn Đông\nDáng đi lệch, bước chân không đều\nSự mất cân bằng lực giữa hai chân hay giữa gót và mũi chân sẽ âm thầm bào mòn khớp gối theo thời gian:\nDồn lực mũi chân:\nBác sĩ nắn chỉnh xương khớp thể thao Rodante Saballa (Los Angeles) cảnh báo thói quen đi lướt, nhón chân khiến áp lực dồn toàn bộ vào chuỗi cơ mặt trước đùi và gối.\nLệch trái - phải:\nPGS. Brian Eckenrode lưu ý sự chênh lệch sức mạnh cơ bắp hoặc chấn thương cũ dễ tạo ra dáng đi bù trừ. Kiểm tra đế giày sẽ thấy rõ: độ mòn lệch giữa hai bên phản ánh cơ chế chuyển động đang có vấn đề.\nĐể điều chỉnh, bác sĩ Karena Wu khuyên tập trung vào kỹ thuật chuẩn: tiếp đất bằng gót chân, cuộn qua lòng bàn chân và dùng ngón cái, ngón trỏ đẩy người về phía trước. Đồng thời, nên bổ sung các bài tập nhóm cơ khớp háng (như bước ngang với dây kháng lực - banded side steps) khoảng 3 buổi/tuần nhằm giữ vững trục vận động.\nBác sĩ James Bruder (Phòng khám ATI Physical Therapy, Mỹ) gợi ý quay video dáng đi từ nhiều góc độ để tự kiểm tra hoặc nhờ chuyên gia can thiệp nếu xuất hiện dáng đi khập khiễng.\nĐi xuống dốc sai tư thế\nĐi xuống dốc tạo ra tải trọng lệch tâm (eccentric load) rất lớn. Theo bác sĩ Rodante Saballa, lúc này cơ tứ đầu đùi phải hoạt động gấp 2,5-3 lần so với đường phẳng để \"hãm phanh\" cho toàn bộ cơ thể.\nĐể bảo vệ khớp gối khi xuống dốc, người tập cần:\nGiảm tốc độ và thu ngắn sải bước nhằm hạn chế độ rơi tự do của cơ thể.\nGập nhẹ khớp háng để thân trên hơi đổ về trước, giúp giảm bớt lực căng cơ đùi (tuyệt đối không ngả người ra sau).\nSử dụng gậy leo núi (trekking poles). PGS. Brian Eckenrode dẫn chứng dữ liệu nghiên cứu cho thấy gậy hỗ trợ giảm 12-25% lực tác động lên đầu gối, khớp háng và thắt lưng.\nChọn sai giày\nMột đôi giày tốt phải dung hòa được khả năng nâng đỡ và độ đệm êm ái, phù hợp với cơ sinh học riêng của từng người.\nGiày quá êm, đế quá dày khiến cổ chân mất ổn định, buộc đầu gối phải gồng mình hoạt động bù trừ.\nGiày quá mỏng nhẹ (minimalist) lại triệt tiêu khả năng hấp thụ lực, khiến phản lực từ mặt đường dội ngược thẳng vào khớp.\nChuyên gia James Bruder khuyên nên chọn giày đúng công năng: giày trekking đường mòn cần độ bám và bảo vệ cao, trong khi đi bộ trên máy hoặc đường bằng chỉ cần đôi giày êm vừa phải. Luôn thử trực tiếp trước khi mua.\nDù vậy, chuyên viên Kim Dallara nhấn mạnh:\n\"Đừng trông chờ một đôi giày có thể chữa lành bệnh lý\"\n. Hãy đi khám chuyên khoa ngay nếu cơn đau khớp gối kéo dài quá một tuần, vượt mức 5 trên thang điểm 10 hoặc cản trở các sinh hoạt thường nhật.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 54,
+   "total_reactions": 30,
+   "base_score": 114.0,
+   "hot_score": 0.478,
+   "top_comments": [
+    {
+     "post_id": "44184913",
+     "number": 3,
+     "author": "Kopolcan",
+     "url": "https://voz.vn/p/44184913/",
+     "created_at": "2026-10-30T04:13:07+00:00",
+     "reactions": 3,
+     "text": "Tùy tuổi, thanh niên đi bộ vô tư chứ mấy thằng già ngoài 40 mà vẫn hùng hục phi thì mòn hết khớp gối"
+    },
+    {
+     "post_id": "44185005",
+     "number": 4,
+     "author": "kaxuke",
+     "url": "https://voz.vn/p/44185005/",
+     "created_at": "2026-10-30T04:19:14+00:00",
+     "reactions": 3,
+     "text": "Đi bộ nhanh là tốt nhất cho khớp gối đó a. Vì sụn khớp gối không có mạch máu trực tiếp nuôi dưỡng mà nhận dinh dưỡng chủ yếu từ dịch khớp, khi đi bộ chịu lực nhịp nhàng (nén – nhả) giúp bơm dịch khớp vào sụn. Còn chạy bộ mới hại nhé"
+    },
+    {
+     "post_id": "44185229",
+     "number": 12,
+     "author": "ttonline2",
+     "url": "https://voz.vn/p/44185229/",
+     "created_at": "2026-10-30T04:34:33+00:00",
+     "reactions": 3,
+     "text": "trước xem tiktok bác sĩ phẩu thuật dây chằn gối . thì top 1 đứt là bóng đá top 2 cầu lông"
+    },
+    {
+     "post_id": "44250684",
+     "number": 33,
+     "author": "minh_la_boy",
+     "url": "https://voz.vn/p/44250684/",
+     "created_at": "2026-11-05T01:47:09+00:00",
+     "reactions": 2,
+     "text": "sv trưa nhịn ăn, ngày ngủ 4-5 tiếng, sáng làm mấy vòng bờ hồ rồi đi học, học xong đi làm 2-3 năm ngồi văn phòng, chạy 1km mà thở như chó, khớp cổ thì thái hóa"
+    },
+    {
+     "post_id": "44253633",
+     "number": 39,
+     "author": "Quydienlangy",
+     "url": "https://voz.vn/p/44253633/",
+     "created_at": "2026-11-05T04:26:28+00:00",
+     "reactions": 2,
+     "text": "Vozer yếu nhớt, tập khi không tập suốt ngày lo hỏng khớp"
+    },
+    {
+     "post_id": "44185094",
+     "number": 6,
+     "author": "immort",
+     "url": "https://voz.vn/p/44185094/",
+     "created_at": "2026-10-30T04:23:59+00:00",
+     "reactions": 1,
+     "text": "Đời tôi không có sở thích hay đam mê gì, chỉ có mỗi cái chạy bộ là lúc cải thiện tinh thần..."
+    },
+    {
+     "post_id": "44185118",
+     "number": 8,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44185118/",
+     "created_at": "2026-10-30T04:25:35+00:00",
+     "reactions": 1,
+     "text": "Cứ nhịp nhàng đều đặn là sụn khớp lại có đủ dinh dưỡng để hoạt động thôi"
+    },
+    {
+     "post_id": "44185290",
+     "number": 15,
+     "author": "kaxuke",
+     "url": "https://voz.vn/p/44185290/",
+     "created_at": "2026-10-30T04:39:09+00:00",
+     "reactions": 1,
+     "text": "thì chạy bộ nó tiết ra hormon vui vẻ như Dopamine, Serotonin và Endorphin mà. Càng chạy càng hưng phấn và nghiện, còn trẻ thì cứ chạy nhưng về già nên hạn chế nếu không muốn trả giá.\ncái đó fen đi khám và chụp Mri mới chẩn đoán chính xác đc"
+    },
+    {
+     "post_id": "44185390",
+     "number": 16,
+     "author": "ttonline2",
+     "url": "https://voz.vn/p/44185390/",
+     "created_at": "2026-10-30T04:46:37+00:00",
+     "reactions": 1,
+     "text": "thấy có vấn đề thì nghỉ khi nào hết rồi chơi tiếp . chứ nhiều khi nó căng quá làm chấn thương nặng hơn thì lại khổ . môn cầu lông cũng hại gối mà"
+    },
+    {
+     "post_id": "44185601",
+     "number": 17,
+     "author": "Kopolcan",
+     "url": "https://voz.vn/p/44185601/",
+     "created_at": "2026-10-30T05:02:25+00:00",
+     "reactions": 1,
+     "text": "Chạy bộ đương nhiên là hại, nhưng tuổi ngoài 40 thì đi bộ nhiều cũng mòn khớp gối đấy. Ngành y người ta khuyến cáo là ngoài 40 chỉ nên tập những động tác ít chịu lực như kiểu bơi với xe đạp thôi chứ không nên đi bộ nhiều"
+    },
+    {
+     "post_id": "44226864",
+     "number": 19,
+     "author": "Kopolcan",
+     "url": "https://voz.vn/p/44226864/",
+     "created_at": "2026-11-03T04:09:03+00:00",
+     "reactions": 1,
+     "text": "Bơi là best"
+    },
+    {
+     "post_id": "44234872",
+     "number": 21,
+     "author": "hatngo",
+     "url": "https://voz.vn/p/44234872/",
+     "created_at": "2026-11-03T16:21:50+00:00",
+     "reactions": 1,
+     "text": "Đạp xe là best"
+    },
+    {
+     "post_id": "44235009",
+     "number": 22,
+     "author": "buoidaidaixe",
+     "url": "https://voz.vn/p/44235009/",
+     "created_at": "2026-11-03T16:46:42+00:00",
+     "reactions": 1,
+     "text": "Thím bị lão hóa rồi. Ko sao đâu, do nó thay đổi cấu trúc ở khớp thì phải, kiểu khớp k còn mịn màng mà có mấy vết li ti tạo khoảng trống nên có tiếng kêu đó\nSent from Google Pixel 8 Blueline via\nVOZVNApp"
+    },
+    {
+     "post_id": "44237866",
+     "number": 25,
+     "author": "maixeoduoiduoi2",
+     "url": "https://voz.vn/p/44237866/",
+     "created_at": "2026-11-04T02:20:42+00:00",
+     "reactions": 1,
+     "text": "Xem cái video thay khớp háng trên tiktok kinh vcđ\nToàn búa cưa khoan khoan đục đục y như trong xưởng cơ khí ấy"
+    },
+    {
+     "post_id": "44238850",
+     "number": 26,
+     "author": "4603608",
+     "url": "https://voz.vn/p/44238850/",
+     "created_at": "2026-11-04T03:06:02+00:00",
+     "reactions": 1,
+     "text": "Thiếu dầu, mua dầu về tra vô là nó hết kêu, cửa kéo nhà tôi bị vậy làm phát hết luôn."
+    },
+    {
+     "post_id": "44238909",
+     "number": 27,
+     "author": "Chimnonna",
+     "url": "https://voz.vn/p/44238909/",
+     "created_at": "2026-11-04T03:09:08+00:00",
+     "reactions": 1,
+     "text": "ae có bị chân vòng kiềng ko, chân cẳng này éo dám chạy nữa, đi bộ cũng nhẹ nhàng thôi"
+    },
+    {
+     "post_id": "44324965",
+     "number": 43,
+     "author": "Sanest Khánh Hòa",
+     "url": "https://voz.vn/p/44324965/",
+     "created_at": "2026-11-11T16:56:19+00:00",
+     "reactions": 1,
+     "text": "Câu này fen nghĩ ra à?"
+    },
+    {
+     "post_id": "44437330",
+     "number": 50,
+     "author": "sân đè",
+     "url": "https://voz.vn/p/44437330/",
+     "created_at": "2026-11-22T15:10:13+00:00",
+     "reactions": 1,
+     "text": "đi bộ nhiều thành nghiền đấy chứ , nhất là chỗ có view đẹp, đi 2-3 tiếng , vừa đi vừa nghe nhạc, vừa ngắm cảnh , mỗi ngày làm 1 phát như vậy xả stress tốt vl"
+    },
+    {
+     "post_id": "44441224",
+     "number": 52,
+     "author": "Kopolcan",
+     "url": "https://voz.vn/p/44441224/",
+     "created_at": "2026-11-23T03:20:14+00:00",
+     "reactions": 1,
+     "text": "Cái gì dùng nhiều cũng mòn thôi"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306401",
+   "title": "Kỹ sư công nghệ chi nghìn USD 'thuê' người dạy nói chuyện với nữ giới",
+   "url": "https://voz.vn/t/ky-su-cong-nghe-chi-nghin-usd-thue-nguoi-day-noi-chuyen-voi-nu-gioi.1306401/",
+   "prefix": "",
+   "op_author": "kentakou",
+   "op_created_at": "2026-12-07T12:12:20+00:00",
+   "article_url": "https://vnexpress.net/ky-su-cong-nghe-chi-nghin-usd-thue-nguoi-day-noi-chuyen-voi-nu-gioi-5152233.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Dù thông thạo cách dạy máy móc giao tiếp, nhiều kỹ sư công nghệ Thung lũng Silicon lại lúng túng khi trò chuyện với phụ nữ và cần trợ giúp.\n\"Thật kỳ lạ khi cùng nói tiếng Anh, đều lớn lên ở cùng một trường học, vậy mà cách hiểu mọi thứ của cô ấy lại khác với tôi\", Rohan, 26 tuổi, quản lý tại một công ty công nghệ ở Thung lũng Silicon, nói với\nNew York Post\n. \"Tôi sắp bước sang tuổi 30 rồi, và tự hỏi: Trời ơi, mình phải làm sao để biết chuyện hẹn hò đây?\".\nĐể tăng cơ hội chinh phục cô gái mình thích, Rohan thuê một chuyên gia tư vấn hẹn hò tên Julia Malakiman ở San Jose sau khi xem video của cô trên Instagram. Giá cho khóa học 12 buổi là 4.800 USD. \"Chi phí này chẳng đáng là bao so với sự hối tiếc có thể xảy ra trong tương lai\", Rohan nói thêm.\nNhưng Rohan không phải trường hợp duy nhất, khi nhiều người làm việc ở lĩnh vực công nghệ tại Thung lũng Silicon cũng đang đi tìm một nửa theo cách tương tự. Malakiman cho biết khách hàng của cô phần lớn là kỹ sư công nghệ.\n\"Hãy hỏi bất kỳ người đàn ông nào ở Thung lũng Silicon xem họ nói chuyện với bao nhiêu phụ nữ. Bạn có thể chỉ nhận được một câu trả lời với hầu hết trường hợp, là không có câu nào cả\", Malakiman, 30 tuổi, tốt nghiệp Đại học UC Berkeley và có bằng thạc sĩ về nhân quyền từ Sciences Po ở Paris, cho biết.\nChuyên gia tư vấn Julia Malakiman trong buổi hướng dẫn khách hàng. Ảnh:\nInstagram/Julia Malakiman",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 2,
+   "total_reactions": 0,
+   "base_score": 2.0,
+   "hot_score": 0.47,
+   "top_comments": [],
+   "error": ""
+  }
+ ]
+}
