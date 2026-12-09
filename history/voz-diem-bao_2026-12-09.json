@@ -1,0 +1,2110 @@
+{
+ "source": "https://voz.vn/f/diem-bao.33/",
+ "scraped_at": "2026-12-09T22:40:19.943744+07:00",
+ "weights": {
+  "W_REPLY": 1.0,
+  "W_UNG": 2.0,
+  "GRAVITY": 0.8,
+  "AGE_OFFSET_H": 6.0
+ },
+ "threads": [
+  {
+   "thread_id": "1307137",
+   "title": "Chiều nay 9/12, Cục Thuế giải đáp vướng mắc về nghĩa vụ thuế và tạm hoãn xuất cảnh",
+   "url": "https://voz.vn/t/chieu-nay-9-12-cuc-thue-giai-dap-vuong-mac-ve-nghia-vu-thue-va-tam-hoan-xuat-canh.1307137/",
+   "prefix": "",
+   "op_author": "agree11",
+   "op_created_at": "2026-12-09T06:55:00+00:00",
+   "article_url": "https://doanhnhan.congly.vn/chieu-nay-9-12-cuc-thue-giai-dap-vuong-mac-ve-nghia-vu-thue-va-tam-hoan-xuat-canh.html",
+   "article_source": "doanhnhan.congly.vn",
+   "article_excerpt": "Từ 15h ngày 9/12, Cục Thông tin và Truyền thông Chính phủ phối hợp với Cục Thuế (Bộ Tài chính) tổ chức chương trình giao lưu trực tuyến, giải đáp những vướng mắc liên quan đến nghĩa vụ thuế và tạm hoãn xuất cảnh, giúp người dân, doanh nghiệp và kiều bào chủ động trước mỗi chuyến đi.\nNhằm cung cấp thông tin chính thức và hướng dẫn người dân tháo gỡ những vướng mắc này, Cục Thông tin và Truyền thông Chính phủ phối hợp với Cục Thuế tổ chức chương trình livestream với chủ đề “Giải đáp mới nhất về thuế để yên tâm xuất nhập cảnh”.\nTham gia chương trình có bà Nguyễn Thị Thu, Trưởng Ban Nghiệp vụ Thuế và ông Nguyễn Đức Huy, Phó Trưởng Ban Nghiệp vụ Thuế, Cục Thuế.\nNgành Thuế cũng triển khai cơ chế “luồng xanh”, duy trì đường dây nóng 24/7 để hỗ trợ các trường hợp cần xử lý khẩn cấp, đặc biệt là những người gặp vướng mắc tại sân bay hoặc có nhu cầu xuất cảnh gấp.\nViệc kết nối, trao đổi dữ liệu giữa cơ quan thuế và cơ quan quản lý xuất nhập cảnh được đẩy mạnh, với mục tiêu truyền nhận thông tin hủy bỏ tạm hoãn xuất cảnh trong khoảng 3-5 phút sau khi thông báo được ban hành.",
+   "status": "ok",
+   "pages_scanned": 9,
+   "replies": 160,
+   "total_reactions": 225,
+   "base_score": 610.0,
+   "hot_score": 70.801,
+   "top_comments": [
+    {
+     "post_id": "44620738",
+     "number": 2,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44620738/",
+     "created_at": "2026-12-09T06:56:25+00:00",
+     "reactions": 3,
+     "text": "Tự trói tay trói chân xong lại họp bàn cách tháo gỡ"
+    },
+    {
+     "post_id": "44620753",
+     "number": 4,
+     "author": "linhmoi88",
+     "url": "https://voz.vn/p/44620753/",
+     "created_at": "2026-12-09T06:57:21+00:00",
+     "reactions": 3,
+     "text": "Đơn giản nhất là bố trí người sân bay , khi kiều bào về thì có người check xem có nợ thuế ko để người ta xử lý ngay khi về , chứ đừng để bay mới chặn..... VN chỉ có 2 sân bay quốc tế thì phải."
+    },
+    {
+     "post_id": "44620767",
+     "number": 5,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44620767/",
+     "created_at": "2026-12-09T06:58:06+00:00",
+     "reactions": 3,
+     "text": "Bodo chẳng sướng, ảnh hưởng gì đến chúng nó đâu, bọn này chỉ loanh quanh xó nhà, nhìn cali /// khóc lóc nó chẳng sướng"
+    },
+    {
+     "post_id": "44620791",
+     "number": 6,
+     "author": "Impermanence...",
+     "url": "https://voz.vn/p/44620791/",
+     "created_at": "2026-12-09T06:59:34+00:00",
+     "reactions": 3,
+     "text": "Vị thế ta nay đã khác, kiều về cũng phải rén."
+    },
+    {
+     "post_id": "44620801",
+     "number": 7,
+     "author": "Vua Nằm Thẳng",
+     "url": "https://voz.vn/p/44620801/",
+     "created_at": "2026-12-09T07:00:08+00:00",
+     "reactions": 3,
+     "text": "Group The Liems FB đợt trc bodo nhiều lắm, nay dính quả này bị chửi éo thấy con bodo nào vô bênh luôn. Lâu lâu lướt trúng 1-2 quả còm ẩn danh bênh thôi chứ éo dám chửi 3/ nữa"
+    },
+    {
+     "post_id": "44620877",
+     "number": 9,
+     "author": "tranluanht",
+     "url": "https://voz.vn/p/44620877/",
+     "created_at": "2026-12-09T07:04:23+00:00",
+     "reactions": 3,
+     "text": "rắc rối thế về làm chó gì"
+    },
+    {
+     "post_id": "44620901",
+     "number": 10,
+     "author": "lon_ton_sai_vat",
+     "url": "https://voz.vn/p/44620901/",
+     "created_at": "2026-12-09T07:05:33+00:00",
+     "reactions": 3,
+     "text": "vì bodo cũng đâu có ngoại lệ. mấy cái ko đụng tới quyền lợi thì nso chửi ngọt chứ tới lúc ra sân bay ăn cái cấm xuất cảnh thì lôi bodo cắm lên đầu cũng cúc về ah"
+    },
+    {
+     "post_id": "44620941",
+     "number": 11,
+     "author": "Hoàng Tử Diana",
+     "url": "https://voz.vn/p/44620941/",
+     "created_at": "2026-12-09T07:07:26+00:00",
+     "reactions": 3,
+     "text": "Tại sao ko đưa ra giải pháp bằng văn bản công khai minh bạch rồi đưa cho cấp dưới cứ thế mà làm.\nDân có mù chữ đâu mà giải đáp. Vì tất cả có ghi hết trong luật nghị định rồi.\nĐậu phộng ngâu thế"
+    },
+    {
+     "post_id": "44620943",
+     "number": 12,
+     "author": "ngoanvuavua",
+     "url": "https://voz.vn/p/44620943/",
+     "created_at": "2026-12-09T07:07:32+00:00",
+     "reactions": 3,
+     "text": "Mỗi người check mất 2 tiếng là thí mẹ luôn\nmà đấy là chỉ check, còn thủ tục xử lý thì\ntheo quy định"
+    },
+    {
+     "post_id": "44620949",
+     "number": 13,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44620949/",
+     "created_at": "2026-12-09T07:08:06+00:00",
+     "reactions": 3,
+     "text": "Hứa xử lý trong ba tới năm phút nghe thì êm tai đấy, nhưng thực tế lúc đứng xếp hàng làm thủ tục mà dính quả tra soát phát sinh thì không biết hệ thống có nuốt nổi lượng dữ liệu dồn vào cùng một thời điểm ở cửa khẩu không"
+    },
+    {
+     "post_id": "44621002",
+     "number": 16,
+     "author": "Sana Minatozaki",
+     "url": "https://voz.vn/p/44621002/",
+     "created_at": "2026-12-09T07:11:37+00:00",
+     "reactions": 3,
+     "text": "hoảng lắm rồi, đợt tết này mà thâm hụt kiều hối, ngoại tệ gửi về thì chắc có đứa bị trảm"
+    },
+    {
+     "post_id": "44621022",
+     "number": 17,
+     "author": "tunhienbiban124",
+     "url": "https://voz.vn/p/44621022/",
+     "created_at": "2026-12-09T07:12:58+00:00",
+     "reactions": 3,
+     "text": "ngây thơ vl\nnó ko chỉ là tiền đâu .\nNó là\ncực kì nhiều thủ tục , cực kì nhiều hồ sơ , giấy tờ .\nLàm đúng yêu cầu thì 1-2 năm chưa chắc đã xong .\nVí dụ : yêu cầu mang tất cả các hồ sơ , giấy tờ , từ cách đây 25 năm , mang được lên thì bắt đầu đối chiếu , săm soi .\ntất cả các giấy tờ đều dùng địa chỉ cũ => yêu cầu đi xin giấy xác nhận địa chỉ , cho MỖI GIẤY TỜ .\ntờ nào bị sai so với quy định bây giờ , tờ nào không được chấp nhận . . . .\nThuế VN quan liêu , bố láo số 1 thế giới , mà lại nghĩ đơn giản thế à ,"
+    },
+    {
+     "post_id": "44621037",
+     "number": 18,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44621037/",
+     "created_at": "2026-12-09T07:14:02+00:00",
+     "reactions": 3,
+     "text": "Con bổn tọa ko có đô la ngoại tệ để đi du học, ăn chơi, vợ không có tiền mua túi sách, đồng hồ, du lịch ngoại quốc thì đừng có trách"
+    },
+    {
+     "post_id": "44621065",
+     "number": 20,
+     "author": "voivang",
+     "url": "https://voz.vn/p/44621065/",
+     "created_at": "2026-12-09T07:15:28+00:00",
+     "reactions": 3,
+     "text": "Luồng xanh màu sắc đô na\nVề đây đầy túi của ta năm này\nLuồng đỏ hạt giống xum vầy\nLuồng đen thì mặc kệ mầy nhé xuân"
+    },
+    {
+     "post_id": "44621083",
+     "number": 21,
+     "author": "okamoto001",
+     "url": "https://voz.vn/p/44621083/",
+     "created_at": "2026-12-09T07:16:44+00:00",
+     "reactions": 3,
+     "text": "Có luật rồi cứ thế mà làm, quả này cali khóc thét, mà trên tiktok cno.bảo bọn vịt kiều chắc gì có tiền về mà làm trò, thượng tôn pháp luật .."
+    },
+    {
+     "post_id": "44621089",
+     "number": 22,
+     "author": "Gym Chúa Not Bóng Chúa",
+     "url": "https://voz.vn/p/44621089/",
+     "created_at": "2026-12-09T07:16:55+00:00",
+     "reactions": 3,
+     "text": "Giải đáp nhưng có ai hỏi được đâu ... toàn tự lên sống thao thao bất tuyêth\nTội nhất mấy anh mấy chị tự nhiên đùng cái phát hiện mình là giám đốc vài công ty"
+    },
+    {
+     "post_id": "44621095",
+     "number": 23,
+     "author": "bibobu114",
+     "url": "https://voz.vn/p/44621095/",
+     "created_at": "2026-12-09T07:17:08+00:00",
+     "reactions": 3,
+     "text": "Kinh nghiệm đi dự mấy cái giải đáp, gặp mặt bú cạn thuế thì nội dung giải đáp sẽ nói có như không, nói không như có. Cái nào khó thì vui lòng về tự mở luật ra đọc"
+    },
+    {
+     "post_id": "44621126",
+     "number": 27,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44621126/",
+     "created_at": "2026-12-09T07:18:42+00:00",
+     "reactions": 3,
+     "text": "Cứ nói theo văn mẫu, áp dụng nghị định abc, xyz, đã bố trí cán bộ giải quyết. Cán bộ khôn lắm, luôn làm theo luật, luôn tận tụy\nĐố mà bắt bẻ được"
+    },
+    {
+     "post_id": "44621154",
+     "number": 30,
+     "author": "Ní nuận 3 xu",
+     "url": "https://voz.vn/p/44621154/",
+     "created_at": "2026-12-09T07:20:52+00:00",
+     "reactions": 3,
+     "text": "làm gì có chuyện 3-5 phút. tôi đi khám xài BHYT mà BHYT của tôi đóng tiền đầy đủ nhưng thằng thu nó đéo nộp lên trên nên đi khám tra hệ thống không có tên tôi, tôi gọi thẳng lên BHYT nó đá qua đá lại cuối cùng kêu tôi lên trụ sở, mà trụ sở chỗ nào cũngđéo rõ, xong tôi đi về luôn liên hệ bên Nhân sự, bé nhân sự nói tụi em đóng đầy đủ hết rồi có hóa đơn chứng từ rõ ràng. làm ăn đéo có trách nhiệm đâu, cái này chỉ có 1 bộ phận thôi đấy nhé, anh làm việc với thuế là liên quan giữa CA, KHDT và thuế nếu có giả danh lập cty, tiki taka hơn đá bóng"
+    },
+    {
+     "post_id": "44621237",
+     "number": 34,
+     "author": "Mon2606",
+     "url": "https://voz.vn/p/44621237/",
+     "created_at": "2026-12-09T07:25:51+00:00",
+     "reactions": 3,
+     "text": "Một pha phản lưới nhà có hệ thống. Định đớp cả tiền phạt lẫn ngoại hối mang về nhưng khúc lòng nơi xa say méo\nvia\ntheNEXTvoz\nfor iPhone"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1306927",
+   "title": "Vì sao quân đội thời cổ đại vẫn lựa chọn thảm sát dân chúng sau khi công phá thành trì?",
+   "url": "https://voz.vn/t/vi-sao-quan-doi-thoi-co-dai-van-lua-chon-tham-sat-dan-chung-sau-khi-cong-pha-thanh-tri.1306927/",
+   "prefix": "",
+   "op_author": "hoangdinhdao88",
+   "op_created_at": "2026-12-08T15:05:44+00:00",
+   "article_url": "https://danviet.vn/vi-sao-quan-doi-thoi-co-dai-van-lua-chon-tham-sat-dan-chung-sau-khi-cong-pha-thanh-tri-d1481125.html",
+   "article_source": "danviet.vn",
+   "article_excerpt": "Thảm sát thành trì rõ ràng là hành động tàn bạo, đi ngược lại những nguyên tắc nhân đạo. Tuy nhiên, trong bối cảnh chiến tranh thời cổ đại, khi mục tiêu chiến thắng thường được đặt lên trên hết, sinh mạng của dân chúng đôi khi lại bị những kẻ cầm quân xem nhẹ.\nVì sao quân đội thời cổ đại vẫn lựa chọn thảm sát dân chúng sau khi công phá thành trì?​\nTrong thời cổ đại, để giành chiến thắng, các đội quân thường phải tiến hành chiến tranh. Mà đã có chiến tranh thì khó tránh khỏi thương vong, thậm chí còn xảy ra những thảm kịch như thảm sát cả thành phố. Hành động này không chỉ gây phẫn nộ trong dân chúng mà còn khiến quân đội đánh mất lòng người. Vậy tại sao sau khi công phá được thành trì, quân đội thời cổ đại vẫn lựa chọn tàn sát người trong thành?\nThứ nhất, công thành là cuộc chiến vô cùng bất lợi đối với bên tấn công.\nBên phòng thủ có thành trì làm chỗ dựa. Nếu địa hình hiểm trở, dễ thủ khó công, lại được chỉ huy bởi một vị tướng giỏi phòng ngự, quân tấn công chắc chắn sẽ phải chịu tổn thất nặng nề. Trong\nBinh pháp Tôn Tử\ncó câu: “Gấp mười thì bao vây, gấp năm thì tấn công, gấp đôi thì giao chiến”. Điều đó cho thấy ngay cả khi quân số áp đảo đối phương gấp nhiều lần, bên tấn công cũng chưa chắc có thể giành chiến thắng dễ dàng.\nTrận Hồng Đô giữa Chu Nguyên Chương và Trần Hữu Lượng vào cuối thời Nguyên là một ví dụ điển hình. Khi ấy, Trần Hữu Lượng huy động 600.000 quân thủy bộ, gần như dốc toàn bộ lực lượng để tiến đánh Hồng Đô. Thành này có địa hình không quá hiểm trở, chỉ chứa được khoảng 20.000 quân phòng thủ. Người chỉ huy lại là Chu Văn Chính, cháu trai của Chu Nguyên Chương, khi đó còn khá trẻ. Vì thế, nhiều người tin rằng Hồng Đô sẽ nhanh chóng thất thủ, bản thân Trần Hữu Lượng cũng hết sức tự tin.\nThế nhưng, kết quả lại nằm ngoài dự đoán. Dưới sự chỉ huy xuất sắc của Chu Văn Chính, quân Trần Hữu Lượng liên tục bị chặn đứng bên ngoài tường thành Hồng Đô, dù sở hữu ưu thế quân số vượt trội.",
+   "status": "ok",
+   "pages_scanned": 15,
+   "replies": 291,
+   "total_reactions": 287,
+   "base_score": 865.0,
+   "hot_score": 56.04,
+   "top_comments": [
+    {
+     "post_id": "44613625",
+     "number": 2,
+     "author": "doremifason",
+     "url": "https://voz.vn/p/44613625/",
+     "created_at": "2026-12-08T15:31:16+00:00",
+     "reactions": 3,
+     "text": "Để thu chiến lợi phẩm chứ sao"
+    },
+    {
+     "post_id": "44613643",
+     "number": 3,
+     "author": "mostvaluedplayer",
+     "url": "https://voz.vn/p/44613643/",
+     "created_at": "2026-12-08T15:34:15+00:00",
+     "reactions": 3,
+     "text": "Cướp tài sản, hoặc đề phòng dân trong thành làm thịt mình nên phải ra tay trước"
+    },
+    {
+     "post_id": "44613666",
+     "number": 4,
+     "author": "BanhXe0_",
+     "url": "https://voz.vn/p/44613666/",
+     "created_at": "2026-12-08T15:37:22+00:00",
+     "reactions": 3,
+     "text": "Câu hỏi nên là tại sao ko"
+    },
+    {
+     "post_id": "44613682",
+     "number": 5,
+     "author": "zayken",
+     "url": "https://voz.vn/p/44613682/",
+     "created_at": "2026-12-08T15:39:46+00:00",
+     "reactions": 3,
+     "text": "cụ Lý Thường Kiệt đánh thành Ung Châu xong cũng tàn sát mấy vạn dân mà."
+    },
+    {
+     "post_id": "44613686",
+     "number": 6,
+     "author": "Lack_Boa",
+     "url": "https://voz.vn/p/44613686/",
+     "created_at": "2026-12-08T15:40:19+00:00",
+     "reactions": 3,
+     "text": "Để de doạ tụi khác, ko đầu hàng thì nhìn nơi đó làm gương"
+    },
+    {
+     "post_id": "44613689",
+     "number": 7,
+     "author": "heyisme",
+     "url": "https://voz.vn/p/44613689/",
+     "created_at": "2026-12-08T15:40:44+00:00",
+     "reactions": 3,
+     "text": "Lều báo chắc mới xem Odyssey xong nên lên bài"
+    },
+    {
+     "post_id": "44613824",
+     "number": 8,
+     "author": "Angel Love",
+     "url": "https://voz.vn/p/44613824/",
+     "created_at": "2026-12-08T15:58:39+00:00",
+     "reactions": 3,
+     "text": "Nói chung là ác như thú, hành động ko thể biện minh dc"
+    },
+    {
+     "post_id": "44613854",
+     "number": 9,
+     "author": "La Lan",
+     "url": "https://voz.vn/p/44613854/",
+     "created_at": "2026-12-08T16:01:28+00:00",
+     "reactions": 3,
+     "text": "Sơ lược lại thì có mấy nguyên nhân chính sau đây :\nCướp bóc vật tư, quân lương ( Lý do chính trong các cuộc nội loạn, nội chiến, quân phiệt tranh bad )\nRăn đe, trấn áp sự phản kháng ( Nguyên nhân chủ yếu trong các cuộc chinh phạt. Ví dụ Mãn Thanh với người Hán, Mông Cổ với các nước bị chính phạt khác )\nTrả thù khi thiệt hại quá nặng hay lý do khác. ( Đại Việt phá Ung Châu, Mãn Thanh đồ sát người Hồi ở Tây Bắc TQ )\nCho binh lính phát tiết để giảm căng thẳng thần kinh, tránh nội loạn ( Lý do này khá phổ biến, kèm các lý do trên. )"
+    },
+    {
+     "post_id": "44614092",
+     "number": 10,
+     "author": "La Lan",
+     "url": "https://voz.vn/p/44614092/",
+     "created_at": "2026-12-08T16:37:31+00:00",
+     "reactions": 3,
+     "text": "Btw, nói về căng thẳng tinh thần của các binh lính thời xưa thì nó cực kỳ phổ biến. Không như hiện đại, binh linh được huấn luyện kỷ luật, làm công tác tư tưởng nên hạn chế rất nhiều việc binh biến trong trận tiền.\nThời cổ đại-trung đại, trong quân ngũ phương đông có khái niệm \"Doanh khiếu\", để chỉ việc doanh trại ban đêm bất chợt tự loạn, các binh sĩ như phát điên chém giết lẫn nhau dẫn đến đội quân bị thiệt hại nặng nề.\nNguyên nhân chủ yếu thường là một tiếng động lạ đột ngột giữa đêm vắng như tiếng sấm, tiếng vó ngựa, hay thậm chí tiếng hét của một binh sĩ gặp ác mộng. Trong tình trạng chiến tranh căng thẳng, áp lực tinh thàn của binh sĩ đến cực hạn. Chỉ một tác động nhỏ như thế đủ khiến hàng trăm, hàng nghìn thậm chí cả vạn binh sĩ hoảng loạn, phát điên và chém giết lẫn nhau.\nThế nên trong lịch sử có rất nhiều vụ chỉ dùng vài nghìn, vài trăm hay thậm chí vài chục quân tập kịch trại địch nửa đêm là đã phá vỡ một đội quân lên tới hàng vạn. Tất nhiên, đại đa số các tướng có thực lực thì thường có đề phòng các trường hợp này.\nVấn đề binh lính căng thẳng trừ nguyên do chính là áp lực sinh tồn, còn có nguyên nhân là mục đích chiến đấu.\nMột ví dụ khá điển hình là quân đội Mỹ sau khi tham chiến WW2 thì tỉ lệ bị PTSD rất thấp ( dưới 5% ). Còn tham gia chiến tranh VN thì lại cao tới 25-30% vào cao điểm nhất."
+    },
+    {
+     "post_id": "44614204",
+     "number": 11,
+     "author": ".:dart:.",
+     "url": "https://voz.vn/p/44614204/",
+     "created_at": "2026-12-08T17:08:23+00:00",
+     "reactions": 3,
+     "text": "Hình như khủng nhất chắc thím Bạch Khởi chôn sống 40 vạn tù binh nước triệu để trả thù + khỏi tốn lương thực nuôi tù binh"
+    },
+    {
+     "post_id": "44614211",
+     "number": 12,
+     "author": "Tàn Dương Cô Lữ",
+     "url": "https://voz.vn/p/44614211/",
+     "created_at": "2026-12-08T17:09:37+00:00",
+     "reactions": 3,
+     "text": "Lý do đơn giản: cho đỡ tốn gạo\nCòn sống ngày nào thì còn phải cho ăn ngày đó, mà bỏ đói thì đằng nào chả chết\nThời cổ đại, 1 cân gạo là 1 cân vàng nói không ngoa. Không có phân bón nên năng suất vốn đã thấp, lại còn phải bảo quản rồi hậu cần đã đủ mệt rồi"
+    },
+    {
+     "post_id": "44614254",
+     "number": 13,
+     "author": "StingRiper",
+     "url": "https://voz.vn/p/44614254/",
+     "created_at": "2026-12-08T17:21:57+00:00",
+     "reactions": 3,
+     "text": "Tôi từng nghe 1 câu chuyện nói phét ntn:\nMột ông hồi đó làm sĩ quan không lưu lần đó đi khảo sát thực địa, gặp 1 ông bạn cũ cũng đang làm sĩ quan bộ binh đang tra khảo tù binh, mà tù binh thì tầm mười đứa nhóc chắc chưa đủ 18. Miệng tụi nó liên tục cầu xin tha.\nÔng sĩ quan không lưu kêu thôi thả tụi nó vô rừng đi chứ nhìn tội quá, ông sĩ quan bộ binh ờ ờ đồng ý.\nNhưng hồi sau, khi ông sĩ quan không lưu vừa lên xe về được tầm 5 phút thì nghe tiếng bằng bằng bằng, tự hiểu chuyện gì xảy ra.\nMấy năm sau đó, 2 ông gặp nhau trong trại cải tạo, ông không lưu hỏi ông bộ binh sao hồi đó tao kêu mày tha mà mày không tha, ông bộ binh mới trầm ngâm \"Mày nghĩ coi bạn bè anh em của mấy thằng lính tao đang đứng đó đều chết dưới tay mấy thằng nhóc đó, mày kêu tao bắt tụi nó tha thì thằng bị xử tiếp theo sẽ là tao.\"\n- Đây là một câu chuyện nói phét tôi nghe được, không liên quan tới bất kỳ thực thể nào, nếu có chỉ là trùng hợp -"
+    },
+    {
+     "post_id": "44614263",
+     "number": 14,
+     "author": "hhvu01",
+     "url": "https://voz.vn/p/44614263/",
+     "created_at": "2026-12-08T17:28:32+00:00",
+     "reactions": 3,
+     "text": "Gì chứ với bối cảnh thời đấy, Nếu đối phương đầu hàng ngay mà vẫnđồ thành thì có thể coi là tàn bạo, chứ nó đánh tới cùng, quân mình chết thảm khốc mới phá được thành thì hành động nhân từ sau đấy càng khiến các thành trì sau này nhìn nhận là đánh tới cùng cũng chả bị làm sao. trận nào cũng là 1 trận cường công thì kiểu gì thiệt hại cũng lớn hơn rất nhiều cho cả 2 phe và dân thường cũng ko tránh khỏi tai vạ. Trong khi đấy cái trò giết một thành trì, gà chó không có 1 con rồi tuyên bố hàng là tha bổng, chống lại nhìn đây làm gương lại dẫn tới cái kết tổn thất cho cả 2 bên ít hơn rất nhiều. Thất đức hay ko phụ thuộc vào việc vua có muốn tướng cầm quân bị bêu riếu hay không chứ chả quan trọng tới vậy. Anh giết 1 triệu ngừoi mà vua ko nghi kị thid anh vẫn là chiến thần vang danh sử sách, còn vua nghi kị thì giết 40 vạn người xong anh sẽ mang tiếng nhân đồ và bị tước hổ phù điều đi ra biên giới làm phu dịch"
+    },
+    {
+     "post_id": "44614266",
+     "number": 15,
+     "author": "La Lan",
+     "url": "https://voz.vn/p/44614266/",
+     "created_at": "2026-12-08T17:31:38+00:00",
+     "reactions": 3,
+     "text": "Vụ của thím Khởi không liên quan gì đến bài báo cả. Và thực tế thì thời Chiến Quốc trong lịch sử TQ khá hiếm các vụ đồ thành, mà các cuộc chiến thường mang mục đích tối thượng là chiếm đất + dân số.\nVụ thím Khởi là bắt buộc phải làm vì quân Tần lúc đó chỉ khoảng 30 vạn tính cả dân phu. Nên việc trông giữ 40 vạn quân Triệu là cực kỳ nguy hiểm và nặng nề. Bất cứ lúc nào quân Triệu cũng sẽ nổi loạn cướp vũ khí cả. Thời đó vũ khí lạnh dễ cướp lấy và phản công hơn nhiều so với vũ khí nóng.\nTrừ nguyên nhân chính trên thì Tần lúc đó cũng sức cùng lực kiệt. Như thím nói ấy, áp lực lương thực cực kỳ nặng cho dù chỉ tính quân Tần huống chi thêm 40 vạn tù binh.\nThím Khởi làm một pha tuy làm thím ấy mang tiếng xấu nghìn đời, nhưng cũng làm cho kình địch của Tần là Triệu triệt để bị phế đi. Tạo tiền đề cho Tần thống nhất thiên hạ chỉ 40 năm sau đó.\nNên nhớ, Triệu kể từ sau khi Triệu Vũ Linh Vương cải cách quân sự, học tập Hồ Phục Kỵ Xạ của du mục thì đã là cường quốc top trong Chiến Quốc. Thậm chí sau khi bị Tần đánh thân tàn ma dại, mất 40 vạn quân khiến trai tráng cả nước 10 không còn 1, thì họ vẫn đánh bại và diệt 10 vạn quân Hung Nô, xua đuổi các bộ lạc du mục khác ra xa bờ cõi. ( Dù sau này nhà Hán đối đầu 10 vạn kỵ binh Hung Nô cũng cực kỳ áp lực. )\nNên nếu để 40 vạn quân Triệu còn sống trở về, thì việc thống nhất trong vòng 40 năm là điều không tưởng. Thậm chí thống nhất được hay không cũng là điều đáng xem xét."
+    },
+    {
+     "post_id": "44614367",
+     "number": 18,
+     "author": "spy198x",
+     "url": "https://voz.vn/p/44614367/",
+     "created_at": "2026-12-08T18:11:35+00:00",
+     "reactions": 3,
+     "text": "Nhất tướng công thành, vạn cốt khô\nĐồ thành nhiều mục đích lắm, để răn đe, trả thù, cướp bóc hay đơn giản chỉ để thoã mãn thú tính...\nMà thời cổ đại chủ yếu dùng vũ khí lạnh trực tiếp đâm chém, tay bo với nhau nên adrenalin tiết ra nó cao lắm, đa phần để trả thù hay thoả mãn thú tính là nhiều, người ta hay gọi là say máu ấy."
+    },
+    {
+     "post_id": "44614413",
+     "number": 20,
+     "author": "hhvu01",
+     "url": "https://voz.vn/p/44614413/",
+     "created_at": "2026-12-08T18:37:32+00:00",
+     "reactions": 3,
+     "text": "Vấn đề nghiêm trọng nhất với tâm lý lính mỹ trong chiến tranh việt nam là cách người dân mỹ chào đón cựu binh về nhà chứ ko nằm ở việc chiến đấu.\nLúc lính mỹ từ châu âu về sau ww2 cả thế giới ca ngợi họ như những anh hùng vì tự do, lính mỹ ở việt nam về thì chính dân mỹ xỉ vả họ là lũ tội phạm chiến tranh giết chóc người việt làm lợi cho đám chính trị gia. Không chỉ quay lưng về mặt tinh thần mà cơ hội việc làm cũng sẽ đóng sập trước mắt cựu binh mỹ nếu họ quay trở về từ việt nam. Hình tượng lính mỹ sau cuộc chiến tranh dc khắc hoạ trên phim ảnh đều khá thoải mái sau khi giải ngũ, riêng cựu binh việt nam luôn dc mô tả là vô gia cư, nghiện rượu, đơn độc sống một mình."
+    },
+    {
+     "post_id": "44614424",
+     "number": 21,
+     "author": "Công lý cho gao đỏ",
+     "url": "https://voz.vn/p/44614424/",
+     "created_at": "2026-12-08T18:46:00+00:00",
+     "reactions": 3,
+     "text": "vì đơn giản wwII là chiến đấu \"chống lại cái ác\" , còn vnw thì với lính thường kêu chống lại cn +s thì nó là cái wtf gì , trong khi bọn nó có khi tới lúc đi lính còn không biết vn ở đâu, thì quá vô nghĩa"
+    },
+    {
+     "post_id": "44615004",
+     "number": 23,
+     "author": "hoangdinhdao88",
+     "url": "https://voz.vn/p/44615004/",
+     "created_at": "2026-12-09T00:02:26+00:00",
+     "reactions": 3,
+     "text": "Câu này đa nghĩa phết.\nVừa kiểu công thành thì quân địch chết hàng vạn vừa kiểu 1 tướng công thành danh toại thì đổi bằng bnh tính mạng ae binh sĩ"
+    },
+    {
+     "post_id": "44615031",
+     "number": 24,
+     "author": "Đừng Xanh Như Lá",
+     "url": "https://voz.vn/p/44615031/",
+     "created_at": "2026-12-09T00:07:13+00:00",
+     "reactions": 3,
+     "text": "Sợ dân nuôi giấu phản động đó quý anh chị."
+    },
+    {
+     "post_id": "44615063",
+     "number": 26,
+     "author": "tranhung_hn3",
+     "url": "https://voz.vn/p/44615063/",
+     "created_at": "2026-12-09T00:20:43+00:00",
+     "reactions": 3,
+     "text": "Sử tàu và sử đông lào có vẻ thích xạo lol y như nhau.\nCách đây gần 1000 năm lôi được hơn nửa triệu quân đập nhau , nhưng đến chiến tranh nha phiến thì hẹo mỗi 5000 quân là cả triều đình nhà Thanh giương cờ trắng đầu hàng mẹ rồi\nSang chiến tranh nha phiến lần 2 liên quân Anh Fap đánh đến thành Bắc Kinh thì cả triều đình vét được mỗi 8000 quân giao chiến. Thua cái cả triều đình đi di tản luôn.\nMang được nửa triệu quân như xạo lol thời nhà Nguyên chắc liên quân Anh Fap đéo đủ đạn mà bắn."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307281",
+   "title": "Toàn bộ mô hình AI Trung quốc rơi khỏi top 10 thế giới, khoảng cách với Mỹ lại nới rộng",
+   "url": "https://voz.vn/t/toan-bo-mo-hinh-ai-trung-quoc-roi-khoi-top-10-the-gioi-khoang-cach-voi-my-lai-noi-rong.1307281/",
+   "prefix": "Dịch Dịch",
+   "op_author": "NDMan",
+   "op_created_at": "2026-12-09T12:16:00+00:00",
+   "article_url": "https://www.sydneytoday.com/content-1026612262706003",
+   "article_source": "sydneytoday.com",
+   "article_excerpt": "https://www.sydneytoday.com/content-1026612262706003\nKhoảng cách giữa các mô hình AI lớn của Trung Quốc và Mỹ lại tiếp tục nới rộng.\nTính đến ngày 8/12/2026, trong bảng xếp hạng năng lực tổng hợp mới nhất do Artificial Analysis, tổ chức đánh giá AI độc lập có uy tín trên thế giới, công bố, toàn bộ 10 vị trí dẫn đầu đều thuộc về ba nhà phát triển mô hình mã nguồn đóng của Mỹ là Anthropic, OpenAI và Google. Tất cả các mô hình AI lớn của Trung Quốc đều đã rơi khỏi top 10 thế giới.\nXét về năng lực, khoảng cách giữa các mô hình AI của Trung Quốc và Mỹ cũng đang tiếp tục gia tăng.\nMiniMax-M4, mô hình AI Trung Quốc có thứ hạng cao nhất hiện nay, chỉ đạt 47 điểm trên bảng chỉ số trí thông minh của các mô hình AI toàn cầu, thấp hơn tới 18 điểm so với Claude Fable 5.2 đang đứng đầu bảng. Trong khi đó, vào tháng 1 năm nay, khoảng cách giữa mô hình mạnh nhất của Trung Quốc và mô hình dẫn đầu thế giới chỉ là 4 điểm.\nThậm chí, các mô hình AI Trung Quốc còn không giữ được lợi thế về giá thành.\nTheo kết quả đánh giá mới nhất của Artificial Analysis, GPT-6.2 Sol và GPT-6.1 Terra của OpenAI lần lượt đạt chỉ số trí thông minh 57 điểm và 51 điểm, nhưng chi phí trung bình để hoàn thành mỗi tác vụ chỉ là 1,01 USD và 0,96 USD.\nNgược lại, GLM-5.4 của công ty Zhipu AI Trung Quốc chỉ đạt 42 điểm, song chi phí hoàn thành mỗi tác vụ lên tới 5,08 USD, cao gấp khoảng 5 lần GPT-6.2 Sol.\nTuy nhiên, nếu chỉ nhìn vào bảng xếp hạng này thì vẫn chưa thể thấy được toàn cảnh ngành AI Trung Quốc. Vào khoảng đầu tháng 12, các nhà phát triển trong nước thực tế cũng đã đạt được không ít thành tựu đáng chú ý trong từng lĩnh vực cụ thể.\nTừ những bước tiến vượt bậc của MiniMax-M4 và GLM-5.4 so với các thế hệ tiền nhiệm, cho đến việc các mô hình AI Trung Quốc tiếp tục giữ vị trí dẫn đầu trong lĩnh vực tạo video, triển khai các mô hình nhẹ trực tiếp trên thiết bị, cũng như ứng dụng AI trên quy mô lớn trong công nghiệp và đời sống tiêu dùng, tất cả đều cho thấy các đội ngũ phát triển trong nước vẫn duy trì được tốc độ cải tiến rất cao và khả năng thích ứng kỹ thuật mạnh mẽ.\nGiữa những tín hiệu đáng mừng và đáng lo ngại ấy, chúng ta nên nhìn nhận tình hình hiện nay như thế nào? Tại sao khoảng cách giữa các mô hình AI đa dụng của Trung Quốc và Mỹ lại tiếp tục gia tăng?\nHôm nay, chúng ta sẽ cùng phân tích kỹ vấn đề này.\n01. Toàn bộ mô hình AI Trung Quốc rơi khỏi top 10 thế giới\n​\nTheo bảng xếp hạng mới nhất của Artificial Analysis, tổ chức đánh giá độc lập các mô hình AI lớn trên toàn cầu, toàn bộ các mô hình AI Trung Quốc đã bị đẩy khỏi 10 vị trí dẫn đầu thế giới.\nCả 10 vị trí này đều nằm trong tay ba gã khổng lồ AI mã nguồn đóng của Mỹ là Anthropic, OpenAI và Google. Ngưỡng điểm tối thiểu để lọt vào top 10 đã bị đẩy lên tới 51 điểm.\nMặc dù kể từ đầu tháng 12, các nhà phát triển AI hàng đầu Trung Quốc đã lần lượt tung ra những mô hình mới, nhưng điều đó vẫn chưa thể làm thay đổi cục diện cạnh tranh hiện nay.\nMiniMax-M4, được công bố ngày 3/12, đạt 47 điểm và đứng thứ 12 thế giới, trở thành mô hình AI Trung Quốc có thứ hạng cao nhất hiện nay.\nKimi K3.1 Pro đứng thứ 13. Qwen4 Max của Alibaba, GLM-5.4 mới được Zhipu AI công bố và Step 5 của StepFun lần lượt đứng ở các vị trí thứ 15, 16 và 17.\nTrong khi đó, Hunyuan HY4 của Tencent, Ling 3.2 Flash của Ant Group, DeepSeek V4.1 Flash và MiMo-V2.6-Pro của Xiaomi đều đã rơi khỏi top 20 thế giới.\nĐằng sau sự tụt hạng này là khoảng cách về năng lực giữa các mô hình AI hàng đầu của Trung Quốc và Mỹ đang ngày càng gia tăng.\nHiện nay, MiniMax-M4, mô hình đứng đầu Trung Quốc, chỉ đạt chỉ số trí thông minh 47 điểm, còn thiếu 4 điểm để lọt vào top 10 thế giới và thấp hơn tới 18 điểm so với Claude Fable 5.2 đang giữ vị trí số một.\nThậm chí, ngay cả những mô hình thuộc phân khúc thấp hơn dòng cao cấp nhất của các nhà phát triển AI hàng đầu Mỹ cũng đủ sức vượt qua những mô hình mạnh nhất của Trung Quốc.\nChẳng hạn, GPT-6.2 Sol, Claude Sonnet 5.5 và Gemini 4 Hydrogen lần lượt đạt 57 điểm, 55 điểm và 54 điểm, đều vượt qua toàn bộ các mô hình AI nội địa Trung Quốc.\nNgay cả Claude Haiku 5.5 và Meta Muse Ember, vốn được định vị ở phân khúc mô hình nhẹ, cũng đạt điểm số cao hơn Hunyuan HY4 của Tencent, DeepSeek V4.1 Flash và một số mô hình khác của Trung Quốc.\nThế nhưng vào tháng 1 năm nay, tình hình lại hoàn toàn khác.\nKhi đó, Kimi K2.5 từng vươn lên đứng thứ 5 thế giới, trong khi GLM-4.7 của Zhipu AI và DeepSeek V3.2 lần lượt đứng thứ 8 và thứ 9.\nTheo hệ thống đánh giá vào thời điểm đó, khoảng cách giữa mô hình mạnh nhất Trung Quốc và mô hình mạnh nhất thế giới chỉ là 4 điểm.\nĐiều đáng buồn hơn là các mô hình AI Trung Quốc thậm chí còn không giữ được lợi thế về giá thành.\nTheo kết quả đánh giá mới nhất của Artificial Analysis, GPT-6.2 Sol và GPT-6.1 Terra của OpenAI lần lượt đạt 57 điểm và 51 điểm, nhưng chi phí trung bình để hoàn thành mỗi tác vụ chỉ là 1,01 USD và 0,96 USD.\nNgược lại, GLM-5.4 của Zhipu AI chỉ đạt 42 điểm, nhưng chi phí hoàn thành mỗi tác vụ lại lên tới 5,08 USD, cao gấp khoảng 5 lần GPT-6.2 Sol.\nNăng lực thấp hơn đáng kể, nhưng chi phí thực hiện tác vụ lại cao hơn nhiều lần.\nĐiều này cho thấy lợi thế về chi phí mà các mô hình AI hàng đầu Trung Quốc từng rất tự hào gần như không còn tồn tại trong phép so sánh này.\n02. Vì sao khoảng cách giữa các mô hình AI Trung Quốc và Mỹ đột ngột gia tăng?\n​\nViệc khoảng cách giữa các mô hình AI lớn của Trung Quốc và Mỹ tiếp tục nới rộng lần này chủ yếu xuất phát từ hai nguyên nhân.\nThứ nhất, tiêu chuẩn đánh giá các mô hình AI lớn đã có sự thay đổi đáng kể, qua đó bộc lộ rõ hơn những điểm yếu về năng lực của một số mô hình Trung Quốc.\nNgày 27/10 năm nay, Artificial Analysis chính thức đưa vào sử dụng hệ thống đánh giá mô hình AI thế hệ mới mang tên Intelligence Index v5.\nSo với hệ thống đánh giá trước đây, phiên bản v5 có ba thay đổi lớn:\nThứ nhất, nâng tỷ trọng của các bài kiểm tra có câu hỏi hoặc đáp án không được công khai từ 45% lên 60%, qua đó hạn chế khả năng các nhà phát triển huấn luyện mô hình theo những bộ đề có sẵn nhằm nâng điểm số.\nThứ hai, tăng tỷ trọng đánh giá năng lực lập trình và nghiên cứu khoa học, đồng thời bổ sung các bài kiểm tra về kỹ thuật phần mềm thực tế, nghiên cứu khoa học tự chủ và những nhiệm vụ gần với môi trường sản xuất thực tế hơn.\nThứ ba, nâng đáng kể mức độ phức tạp của các tác vụ. Trong hệ thống đánh giá mới, tổng tỷ trọng của bốn bài kiểm tra tác vụ phức tạp dành cho tác nhân AI (AI Agent) lên tới 55%.\nNói một cách đơn giản, hệ thống đánh giá mới chú trọng hơn vào khả năng các mô hình AI có thể độc lập hoàn thành những công việc phức tạp, đồng thời hạn chế ảnh hưởng của việc huấn luyện có chủ đích dựa trên các bộ đề kiểm tra công khai.\nSự thay đổi trọng tâm đánh giá này đã vô tình phơi bày những điểm yếu của các mô hình AI Trung Quốc hiện nay trong việc thực hiện một số nhiệm vụ phức tạp đòi hỏi khả năng tự chủ.\nTrong bài kiểm tra năng lực nghiên cứu khoa học tự chủ được thực hiện khi phiên bản v5 ra mắt, GPT-6 Astra của OpenAI đạt 63%, trong khi DeepSeek V4.1 Flash chỉ đạt 13%. Phần lớn các mô hình mã nguồn mở tham gia đánh giá thậm chí còn không đạt nổi 10%.\nTrong bài kiểm tra kỹ thuật phần mềm thực tế, Claude Opus 5.5 đạt 46%, trong khi DeepSeek V4.1 Flash, mô hình mã nguồn mở có kết quả tốt nhất vào thời điểm đó, cũng chỉ đạt 28%.\nThứ hai, các nhà phát triển AI hàng đầu Mỹ liên tục tung ra những thế hệ mô hình mới trong tháng 11, tiếp tục nâng cao giới hạn năng lực của các mô hình AI trên toàn cầu.\nBước sang tháng 11, Anthropic, OpenAI và Google lần lượt hoàn thành một vòng nâng cấp mô hình mới.\nNgày 17/11, OpenAI công bố dòng mô hình GPT-6.2. Hiện nay, GPT-6.2 Astra và GPT-6.2 Sol lần lượt đạt điểm năng lực tổng hợp là 62 và 57 điểm.\nNgày 18/11, Google công bố Gemini 4 Neon. So với mô hình cao cấp nhất của thế hệ trước là Gemini 4 Carbon, mô hình mới không chỉ tiếp tục nâng cao năng lực trí tuệ mà còn giảm khoảng 17% chi phí trung bình để hoàn thành mỗi tác vụ.\nCùng với việc Claude Fable 5.2 vươn lên dẫn đầu với 65 điểm, mức điểm cao nhất của các mô hình AI lớn trên thế giới đã tăng từ 58 lên 65 điểm.\nTrong khi đó, mặc dù các nhà phát triển mô hình AI Trung Quốc cũng đang đẩy nhanh tốc độ nâng cấp sản phẩm, nhưng vẫn chưa đạt được những bước đột phá về năng lực với mức độ tương đương.\nNgày 2/12, Zhipu AI công bố GLM-5.4, với điểm năng lực tổng hợp tăng 10 điểm so với thế hệ tiền nhiệm GLM-5.3, lên mức 42 điểm.\nNgày 3/12, MiniMax công bố M4, đạt 47 điểm, ngang bằng với Kimi K3.1 Pro.\nNói cách khác, chỉ trong hơn một tháng, dưới cùng một hệ thống đánh giá, điểm số của mô hình mạnh nhất nước Mỹ đã tăng thêm 7 điểm, trong khi điểm số của mô hình mạnh nhất Trung Quốc chỉ tăng thêm 1 điểm.\nKhoảng cách giữa hai mô hình mạnh nhất của Trung Quốc và Mỹ đã tăng từ 12 lên 18 điểm.\nNếu sự thay đổi trong tiêu chuẩn đánh giá chỉ đơn thuần là bóc trần tình trạng huấn luyện AI theo kiểu học để thi, thì khoảng cách 18 điểm đột ngột hình thành chỉ trong hơn một tháng lại chỉ ra một thực tế đáng lo ngại hơn nhiều:\nCác phòng thí nghiệm AI hàng đầu tại Thung lũng Silicon dường như đã tìm ra một động lực mới giúp đẩy nhanh tốc độ phát triển của trí tuệ nhân tạo.\n03. Trung Quốc một lần nữa rơi vào thế bất lợi\n​\nNăm 1965, nhà toán học I. J. Good từng đưa ra một giả thuyết về hiện tượng “bùng nổ trí tuệ”.\nTheo giả thuyết này, khi trí thông minh của máy móc đủ cao để hỗ trợ thiết kế ra những cỗ máy còn thông minh hơn chính nó, quá trình phát triển trí tuệ có thể hình thành một vòng lặp tự củng cố không ngừng, cuối cùng bỏ xa năng lực trí tuệ của con người.\nTrong nửa cuối năm 2026, khái niệm vốn tồn tại trong các tác phẩm khoa học viễn tưởng suốt 60 năm qua đang dần trở thành hiện thực tại các phòng thí nghiệm ở Thung lũng Silicon.\nCái gọi là RSI (Recursive Self-Improvement – tự cải tiến đệ quy) không nhất thiết đòi hỏi phải loại bỏ hoàn toàn sự tham gia của con người.\nĐiều cốt lõi là số lượng nhà nghiên cứu hàng đầu cần thiết để tạo ra một mức năng lực trí tuệ nhất định không còn phải tăng theo tỷ lệ thuận với sự mở rộng của quy mô năng lực tính toán.\nVào tháng 2 năm nay, tỷ lệ các nhiệm vụ nghiên cứu và phát triển mô hình tại Anthropic do Claude đảm nhiệm vai trò chủ đạo dưới sự giám sát của con người vẫn chưa đến 1%. Đến tháng 8, tỷ lệ này đã tăng lên 26%.\nTheo số liệu mới nhất do OpenAI công bố, từ tháng 5 đến tháng 10 năm nay, tổng thời gian làm việc mỗi ngày của các tác nhân AI được sử dụng bởi mỗi nhà nghiên cứu trong công ty đã tăng từ mức tương đương 0,5 ngày công lên 5,7 ngày công.\nĐối với các đội ngũ phụ trách huấn luyện ban đầu và huấn luyện bổ sung mô hình, con số này thậm chí còn đạt mức tương đương 8 ngày công.\nTrong khoảng thời gian bốn tuần tính đến ngày 18/10, số lượng thí nghiệm do mỗi nhân sự trực tiếp tham gia nghiên cứu tại OpenAI thực hiện đã đạt mức gấp 1,68 lần so với mức cơ sở của năm 2025.\nĐây mới thực sự là một vòng lặp tăng tốc đáng sợ.\nKhi quy mô năng lực tính toán và hiệu suất nghiên cứu phát triển kết hợp chặt chẽ với nhau, lợi thế của người đi trước không còn đơn thuần là một khoảng cách cố định, mà trở thành lợi thế liên tục được tích lũy và khuếch đại theo thời gian.\nTheo tính toán trong báo cáo được Trung tâm Công nghệ và Quản trị Nhà nước (Center for Technology & Statecraft) công bố vào đầu tháng 12, đến cuối năm nay, năng lực tính toán mà OpenAI và Anthropic mỗi công ty nắm giữ sẽ đạt mức tương đương 1,8 triệu GPU Nvidia B300.\nCon số này cao gấp 5 lần năng lực tính toán của đội ngũ Seed thuộc ByteDance và cao gấp hơn 36 lần so với DeepSeek.\nMột bên là khoảng cách năng lực tính toán lên tới 36 lần, bên kia là cả một đội ngũ AI phục vụ nghiên cứu và phát triển đang bắt đầu có khả năng tự thúc đẩy tốc độ tiến bộ.\nLợi thế về năng lực tính toán, năng lực mô hình và hiệu suất nghiên cứu phát triển có thể kết hợp với nhau, tạo thành một vòng lặp không ngừng tự củng cố và khuếch đại.\nTrong khi đó, nhìn lại Trung Quốc, hai trụ cột mà ngành AI nước này dựa vào để tồn tại và phát triển trong hai năm qua — nguồn cung năng lực tính toán từ Nvidia và lợi thế có được nhờ chưng cất tri thức từ đầu ra của các mô hình mã nguồn đóng hàng đầu thế giới — đang đồng thời bị phong tỏa.\nChiếc thòng lọng từ các biện pháp cấm vận phần cứng ngày càng siết chặt. Trong khi đó, các gã khổng lồ công nghệ bên kia Thái Bình Dương cũng đã bắt đầu dựng lên những rào cản cao nhằm ngăn chặn việc chưng cất mô hình và bảo vệ dữ liệu đầu ra bằng các biện pháp mã hóa.\nLịch sử phát triển công nghệ chưa bao giờ là một quá trình tiến bộ đều đặn và êm đềm, mà là chuỗi những bước nhảy vọt phi tuyến tính được kích hoạt tại một số thời điểm mang tính bước ngoặt.\nTuy nhiên, nhìn lại chặng đường phát triển của ngành công nghệ Trung Quốc, mỗi bước nhảy vọt thực sự hướng tới khả năng tự chủ lại thường bắt đầu đúng vào thời điểm những con đường dựa vào nguồn lực bên ngoài bị chặn đứng hoàn toàn.\nBảng xếp hạng vào mùa đông năm 2026 này, thay vì được xem như một gáo nước lạnh, có lẽ nên được coi là một thử thách trưởng thành đúng lúc và cần thiết đối với ngành AI Trung Quốc.\nNó buộc ngành công nghiệp phải cắt đứt sự phụ thuộc vào nguồn năng lực tính toán bên ngoài và con đường tắt mang tên chưng cất mô hình, đẩy tất cả các doanh nghiệp trở về vạch xuất phát khắc nghiệt nhất, nhưng cũng công bằng nhất.\nĐó là phải tái xây dựng các thuật toán nền tảng trong điều kiện nguồn lực bị hạn chế, nâng cao hiệu quả phối hợp giữa các cụm máy tính sử dụng phần cứng nội địa, đồng thời xây dựng một hệ sinh thái tác nhân AI mang bản sắc riêng thông qua những môi trường ứng dụng công nghiệp thực tế.\nHơn nữa, ngành AI Trung Quốc chưa bao giờ thiếu khả năng tạo ra những kỳ tích trong điều kiện bị hạn chế đến mức khắc nghiệt.\nTừ khả năng tối ưu hóa kiến trúc kỹ thuật đến tận giới hạn, cho đến chiều sâu ứng dụng mà nền công nghiệp sản xuất khổng lồ mang lại, những lợi thế đặc thù từng bị lu mờ trong giai đoạn thuận lợi này chính là những quân bài quý giá nhất để Trung Quốc tìm đường thoát khỏi tình thế bất lợi hiện nay.\nViệc tạm thời rơi khỏi top 10 thế giới chẳng qua chỉ là một lần chuyển số trên đường đua dài hơi.\nKhi toàn ngành thực sự từ bỏ tâm lý trông chờ vào những “người thầy” bên ngoài, chuyển sang phát triển năng lực nội tại và xây dựng được một vòng lặp nghiên cứu phát triển có khả năng tự thúc đẩy, thời kỳ hoàng kim thực sự của các mô hình AI Trung Quốc mới chính thức bắt đầu.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 45,
+   "total_reactions": 80,
+   "base_score": 205.0,
+   "hot_score": 34.0,
+   "top_comments": [
+    {
+     "post_id": "44624354",
+     "number": 2,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44624354/",
+     "created_at": "2026-12-09T12:17:49+00:00",
+     "reactions": 3,
+     "text": "Đổi đề phát là lộ nguyên hình học tủ ngay. Xưa toàn cày đề công khai thì top 5 top 8, giờ ra đề kín cái là rớt đài sạch sẽ."
+    },
+    {
+     "post_id": "44624359",
+     "number": 3,
+     "author": "BennyHuynh",
+     "url": "https://voz.vn/p/44624359/",
+     "created_at": "2026-12-09T12:18:35+00:00",
+     "reactions": 3,
+     "text": "Mất nguồn chip lậu cái là sml luôn. Sao bảo chip của tàu cẩu làm ngon lắm mà ?"
+    },
+    {
+     "post_id": "44624372",
+     "number": 4,
+     "author": "ausaki",
+     "url": "https://voz.vn/p/44624372/",
+     "created_at": "2026-12-09T12:20:14+00:00",
+     "reactions": 3,
+     "text": "Cái bảng Artificial Analysis chỉ có mấy thằng ngu mới tin.\nTrước giờ cứ mỗi lần model Tàu leo vị trí cao, là chúng nó lại update bài test để model Tàu rớt xuống.\nBọn này bị người chuyên xài AI chửi cho không còn manh áo."
+    },
+    {
+     "post_id": "44624385",
+     "number": 6,
+     "author": "al0ne94",
+     "url": "https://voz.vn/p/44624385/",
+     "created_at": "2026-12-09T12:21:49+00:00",
+     "reactions": 3,
+     "text": "Tàu cẩu con sonic lại quên uống thuốc tâm thần và nói nhảm."
+    },
+    {
+     "post_id": "44624390",
+     "number": 7,
+     "author": "Anh Ta^y",
+     "url": "https://voz.vn/p/44624390/",
+     "created_at": "2026-12-09T12:23:04+00:00",
+     "reactions": 3,
+     "text": "Deepseek vẫn quá ngon. Dùng 3 tỉ token giá có 10$ bọ. Bảng xếp hạng tham khảo thôi."
+    },
+    {
+     "post_id": "44624406",
+     "number": 9,
+     "author": "ausaki",
+     "url": "https://voz.vn/p/44624406/",
+     "created_at": "2026-12-09T12:25:30+00:00",
+     "reactions": 3,
+     "text": "https://twitter.com/x/status/2115265133467635877\nChỉ vì cố update để bọn openweight tụt hạng mà nó làm cho cái bảng xếp hạng thành bullshit.\nPhía dưới người ta comment chửi cho như chó."
+    },
+    {
+     "post_id": "44624417",
+     "number": 10,
+     "author": "Zin101",
+     "url": "https://voz.vn/p/44624417/",
+     "created_at": "2026-12-09T12:26:44+00:00",
+     "reactions": 3,
+     "text": "Dư luận viên tàu cẩu ngu này hôm tháng 4 mới sóc lọ tàu cẩu chiếm 7/10 vị trí xếp hạng của Artificial Analysis mà ?"
+    },
+    {
+     "post_id": "44624431",
+     "number": 12,
+     "author": "ausaki",
+     "url": "https://voz.vn/p/44624431/",
+     "created_at": "2026-12-09T12:28:10+00:00",
+     "reactions": 3,
+     "text": "Sao mày ngu vậy?\nCái bảng AA này nó cố tình chỉnh sửa nhiều lần để nerf model Tàu.\nTức nếu model Tàu nào mà vẫn hạng cao chứng tỏ cực ngon.\nThông chưa?"
+    },
+    {
+     "post_id": "44624434",
+     "number": 13,
+     "author": "kentakou",
+     "url": "https://voz.vn/p/44624434/",
+     "created_at": "2026-12-09T12:28:37+00:00",
+     "reactions": 3,
+     "text": "Thầy người Mỹ thì cứ ra đề cho lớp của thầy thôi\nmấy thằng người tàu không đóng tiền học thêm lớp thầy thì con lâu thầy mới cho điểm cao"
+    },
+    {
+     "post_id": "44624441",
+     "number": 15,
+     "author": "deamon_reincarnated",
+     "url": "https://voz.vn/p/44624441/",
+     "created_at": "2026-12-09T12:30:03+00:00",
+     "reactions": 3,
+     "text": "Vì Anthropic với OpenAI nó thêm cơ chế chống chưng cất"
+    },
+    {
+     "post_id": "44624453",
+     "number": 17,
+     "author": "isyrisv",
+     "url": "https://voz.vn/p/44624453/",
+     "created_at": "2026-12-09T12:30:59+00:00",
+     "reactions": 3,
+     "text": "toàn xem phim AI của TQ làm ngon vcl, mấy con AI khác dell dùng dell quan tâm\nÀ dùng thên con chatbot của google nữa mà nó hơi ngu"
+    },
+    {
+     "post_id": "44624454",
+     "number": 18,
+     "author": "Zin101",
+     "url": "https://voz.vn/p/44624454/",
+     "created_at": "2026-12-09T12:31:02+00:00",
+     "reactions": 3,
+     "text": "Cẩu dư luận viên ngu. Ngon mà sao đéo ai dùng?"
+    },
+    {
+     "post_id": "44624467",
+     "number": 20,
+     "author": "ausaki",
+     "url": "https://voz.vn/p/44624467/",
+     "created_at": "2026-12-09T12:32:38+00:00",
+     "reactions": 3,
+     "text": "Ngu. Tự vào mà coi"
+    },
+    {
+     "post_id": "44624499",
+     "number": 23,
+     "author": "kakashi33",
+     "url": "https://voz.vn/p/44624499/",
+     "created_at": "2026-12-09T12:36:32+00:00",
+     "reactions": 3,
+     "text": "mấy thằng vozer ngu trên này khác gì mấy thằng ngu redditor đâu\nsuốt ngày sủa về cái gọi là benchmaxxing\ntrong khi những thứ đánh giá \"độ thông minh\" của chúng nó chỉ là cảm tính\nsài thì sài gói free"
+    },
+    {
+     "post_id": "44624500",
+     "number": 24,
+     "author": "vanhai493",
+     "url": "https://voz.vn/p/44624500/",
+     "created_at": "2026-12-09T12:36:55+00:00",
+     "reactions": 3,
+     "text": "Ít ra người ta còn có model để mà đánh giá\nRồi còn làm đc chip/gpu để mà chạy nếu bị cắt chip hay gpu\nCòn dân ta thì có cái gì\nNhìn tụi nó có hàng giá rẻ nội bộ xài cho ng có sdt chị na, thấy mà thèm\nCác ông chửi tôi cũng đc\nNhưng hãy nhìn nhận mình đang ở đâu"
+    },
+    {
+     "post_id": "44624532",
+     "number": 26,
+     "author": "ausaki",
+     "url": "https://voz.vn/p/44624532/",
+     "created_at": "2026-12-09T12:40:10+00:00",
+     "reactions": 3,
+     "text": "Google khoe Gemini Neon đạt 100 nghìn tỉ tokens sau 2 tuần.\nTrong khi đó Deepseek 4.1 Flash 1017 nhẹ nhàng 72 nghìn tỉ tokens 1 tuần chỉ riêng trên OpenRouter, chưa tính API chính chủ, hàng lô lốc chỗ khác tự host.\nVà mấy thằng ngu anti kêu không ai xài."
+    },
+    {
+     "post_id": "44624679",
+     "number": 27,
+     "author": "kinetic_Tournament",
+     "url": "https://voz.vn/p/44624679/",
+     "created_at": "2026-12-09T12:57:50+00:00",
+     "reactions": 3,
+     "text": "Trước mấy thằng đần cẩu nô sục con Ds lúc mới ra ác lắm, kéo dài cả 100 page, nào là Nvidia đỏ lòm, Open AI chết ngắt,...Có biết chữ gì về AI đâu, thực tế làm model rẻ nó càng ngày càng dễ, lúc đầu nó buộc phải đua về bọn Frontier để lấy cái tiếng đã, ngoài ra bọn model mạnh nó còn là nền tảng để model rẻ dựa vào. Lên mạng tự hào về giá rẻ thì đúng là dốt.\nBiết ngay sẽ có thằng ngu lôi cái Openrouter này ra mà. Ngày xưa còn có trọng lượng, chứ giờ thì phản ánh một phần và góc hẹp thôi. Vì sao? Vì giờ đa phần các hãng model nó tự phát triển Agent/Harness riêng của chính bọn nó rồi, có ai muốn gọi api rồi đưa vào 1 agent/harness bên thứ 3 không? Hay sẽ dùng luôn 1 con agent/harness chính chủ được chính hãng đó phát triển?\nNgay cả bọn model của Trung Quốc cũng tự phát triển Agent/harness riêng như Zcode, Kimi Code,..giờ còn đi sục cái Openrouter thì đúng chả biết mẹ gì cả."
+    },
+    {
+     "post_id": "44624719",
+     "number": 29,
+     "author": "kinetic_Tournament",
+     "url": "https://voz.vn/p/44624719/",
+     "created_at": "2026-12-09T13:03:19+00:00",
+     "reactions": 3,
+     "text": "Neon với Ds 4.1 flash là 2 phân khúc khác nhau, so sánh đã sai vcl ra rồi.\nVà Ds thì 99.99% là được dùng qua api, còn Neon nó dùng qua từ Anti, Api, GG studio AI, Web chat,...\nCàng nói càng đéo biết gì."
+    },
+    {
+     "post_id": "44624804",
+     "number": 32,
+     "author": "Zin101",
+     "url": "https://voz.vn/p/44624804/",
+     "created_at": "2026-12-09T13:11:52+00:00",
+     "reactions": 3,
+     "text": "Dư luận viên tàu cẩu bớt ngu đi. làm ơn đấy."
+    },
+    {
+     "post_id": "44625064",
+     "number": 37,
+     "author": "kentakou",
+     "url": "https://voz.vn/p/44625064/",
+     "created_at": "2026-12-09T13:38:35+00:00",
+     "reactions": 3,
+     "text": "Có quan chức lầu năm góc confirm là 60% token được dùng là của tàu rồi\nvozer nhà quê cãi gì nữa"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307145",
+   "title": "Tiết canh có mặt trong top món ăn tệ nhất thế giới",
+   "url": "https://voz.vn/t/tiet-canh-co-mat-trong-top-mon-an-te-nhat-the-gioi.1307145/",
+   "prefix": "",
+   "op_author": "Thọ Gầy 4.0",
+   "op_created_at": "2026-12-09T07:06:29+00:00",
+   "article_url": "https://thanhnien.vn/tiet-canh-co-mat-trong-top-mon-an-te-nhat-the-gioi-18526120814412216.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Top 100 món ăn tệ nhất thế giới vừa được trang chuyên về ẩm thực TasteAtlas công bố có một món ăn Việt Nam - tiết canh.\nBảng xếp hạng ẩm thực của\nTasteAtlas\ndựa trên đánh giá từ cộng đồng người dùng của nền tảng này. Hệ thống áp dụng nhiều cơ chế để xác thực người dùng thật, loại bỏ các đánh giá thiên vị địa phương... Đối với danh sách 100 món ăn tệ nhất thế giới (tính đến ngày 3.12.2026), đã có 825.134 lượt đánh giá được ghi nhận, trong đó 543.497 lượt được hệ thống xác nhận là hợp lệ.\nDanh sách này xuất hiện nhiều món ăn quen thuộc ở các quốc gia, chẳng hạn món hon mhai (nhộng tằm chiên giòn) được gắn cờ Thái Lan nhưng phổ biến ở châu Á. Hon mhai được chế biến bằng cách chiên giòn nhộng tằm, sau đó nêm thêm muối, tiêu và đôi khi là một loại nước sốt bí truyền do chính người bán pha chế. Ở Thái Lan, người ta tin rằng nhộng tằm có những đặc tính dược liệu tốt cho sức khỏe và thường bày bán trên các xe đẩy dọc đường.\nHoặc món cá đuối gai (hongeo) hay cá đuối gai ngâm (hongeo-hoe) xuất xứ từ tỉnh Jeolla, Hàn Quốc. Đây là món ăn có mùi đặc trưng, gợi nhớ đến mùi hăng nồng của amoniac. Vì mùi khó chịu bám theo thực khách rất lâu sau khi ăn xong nên các nhà hàng chuyên về món ăn này thường cung cấp cho khách các dịch vụ như giữ áo khoác trong túi kín và xịt khử mùi khi họ ra về. Bỏ qua mùi khó chịu, cá đuối gai được ưa chuộng bởi kết cấu dai, hương vị đặc biệt và cảm giác cay nồng khác thường trong miệng do hàm lượng amoniac cao.",
+   "status": "ok",
+   "pages_scanned": 6,
+   "replies": 113,
+   "total_reactions": 64,
+   "base_score": 241.0,
+   "hot_score": 28.261,
+   "top_comments": [
+    {
+     "post_id": "44620988",
+     "number": 2,
+     "author": "big_b0ss",
+     "url": "https://voz.vn/p/44620988/",
+     "created_at": "2026-12-09T07:10:26+00:00",
+     "reactions": 3,
+     "text": "Pịa, thắng cố lại không có mà có tiết canh á?"
+    },
+    {
+     "post_id": "44621108",
+     "number": 3,
+     "author": "darkknight_501",
+     "url": "https://voz.vn/p/44621108/",
+     "created_at": "2026-12-09T07:17:43+00:00",
+     "reactions": 3,
+     "text": "Có thằng Tây lỏ nào dám thử món kít non ấy mà chấm điểm được"
+    },
+    {
+     "post_id": "44621208",
+     "number": 4,
+     "author": "alexhong000",
+     "url": "https://voz.vn/p/44621208/",
+     "created_at": "2026-12-09T07:24:04+00:00",
+     "reactions": 3,
+     "text": "Sao ko có thịt chó trong danh sách?"
+    },
+    {
+     "post_id": "44621225",
+     "number": 5,
+     "author": "SunGlory1010",
+     "url": "https://voz.vn/p/44621225/",
+     "created_at": "2026-12-09T07:24:53+00:00",
+     "reactions": 3,
+     "text": "lắm món kinh dị hơn nhiều chứ tiết canh tôi thấy lo lắng về vấn đề vệ sinh an toàn thực phẩm thôi, mùi vị thì tuyệt vời."
+    },
+    {
+     "post_id": "44621230",
+     "number": 6,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44621230/",
+     "created_at": "2026-12-09T07:25:03+00:00",
+     "reactions": 3,
+     "text": "Mấy bảng xếp hạng kiểu này mang tính tham khảo cho vui là chính chứ khẩu vị ẩm thực khác nhau một trời một vực thế thì chấm kiểu gì cho lại"
+    },
+    {
+     "post_id": "44621269",
+     "number": 9,
+     "author": "biheodn01",
+     "url": "https://voz.vn/p/44621269/",
+     "created_at": "2026-12-09T07:27:34+00:00",
+     "reactions": 3,
+     "text": "Đà Nẵng tôi thì tiết canh vịt, dê thôi. Vắt tí chanh, thêm tí mắm gừng ớt tỏi, bẻ tí bánh tráng vào, cho thêm rau ngổ điếc, ngò gai thêm tí rượu chuối nữa thì hết bài"
+    },
+    {
+     "post_id": "44621347",
+     "number": 12,
+     "author": "filip le",
+     "url": "https://voz.vn/p/44621347/",
+     "created_at": "2026-12-09T07:31:42+00:00",
+     "reactions": 3,
+     "text": "Có món Surströmming ko nhỉ"
+    },
+    {
+     "post_id": "44621412",
+     "number": 15,
+     "author": "Uh_TaoSai",
+     "url": "https://voz.vn/p/44621412/",
+     "created_at": "2026-12-09T07:35:46+00:00",
+     "reactions": 3,
+     "text": "? Ăn tiết lợn ? B bị dở à ? Tiết canh dê thì ăn nhé, còn lợn đ ai ăn bao giờ , vậy mà cũng đòi ăn tiết canh"
+    },
+    {
+     "post_id": "44621416",
+     "number": 16,
+     "author": "Newbieeee",
+     "url": "https://voz.vn/p/44621416/",
+     "created_at": "2026-12-09T07:35:56+00:00",
+     "reactions": 3,
+     "text": "lâu lắm rồi tôi đã k còn ăn tiết canh sống, đợt cty đi chùa hương, đặt nguyên con dê nhà mai lâm, họ làm cho hơn 20 bát tiết canh, tôi nhờ đầu bếp mang đi hấp cho chín rồi chén"
+    },
+    {
+     "post_id": "44621440",
+     "number": 18,
+     "author": "Newbieeee",
+     "url": "https://voz.vn/p/44621440/",
+     "created_at": "2026-12-09T07:37:34+00:00",
+     "reactions": 3,
+     "text": "ai bảo anh k ai ăn tiết canh lợn bao giờ, cách đây tầm 20-25 năm về trước, cỗ quê tôi mà ngả lợn ra kiểu gì chẳng có bát tiết canh, ngày đó tôi cũng ăn, về sau nhiều vụ sán lợn quá hãi vãi tè mới k dám đụng vào tiết sống"
+    },
+    {
+     "post_id": "44621452",
+     "number": 19,
+     "author": "Uh_TaoSai",
+     "url": "https://voz.vn/p/44621452/",
+     "created_at": "2026-12-09T07:39:02+00:00",
+     "reactions": 3,
+     "text": "Ko phải ko ăn mà nó thuộc loại dở nhất để làm tiết canh, sán lợn rồi liên cầu khuẩn chủ yếu là từ lợn chứ đâu, tiết nó cũng chả phải thơm ngon gì"
+    },
+    {
+     "post_id": "44621680",
+     "number": 32,
+     "author": "culidauwan",
+     "url": "https://voz.vn/p/44621680/",
+     "created_at": "2026-12-09T07:58:27+00:00",
+     "reactions": 3,
+     "text": "Tư duy ngược xíu là mấy con công nghiệp đc tiêm kháng sinh, ăn cám thì nguy cơ nhiễm sán ít hơn là mấy con vịt chạy bộ ăn lung tung nhỉ ?"
+    },
+    {
+     "post_id": "44621835",
+     "number": 35,
+     "author": "bvn_em",
+     "url": "https://voz.vn/p/44621835/",
+     "created_at": "2026-12-09T08:11:19+00:00",
+     "reactions": 3,
+     "text": "cảm tưởng như ăn thạch nhưng mà vị nó mặn mặn, ngọt ngọt nhẹ, vắt tí chanh chua chua, thêm miếng gan miếng lạc bùi bùi ngậy béo, ngắt tí rau thơm đăng đắng, thêm lát ớt cay, cho tất cả vào miệng nhai\ntiết canh là tổng hợp của rất nhiều vị ấy, nói chung là ngon"
+    },
+    {
+     "post_id": "44622252",
+     "number": 43,
+     "author": "SunGlory1010",
+     "url": "https://voz.vn/p/44622252/",
+     "created_at": "2026-12-09T08:43:29+00:00",
+     "reactions": 3,
+     "text": "Như cc anh ạ. Nói chung là đồ giả vẫn là đồ giả thôi."
+    },
+    {
+     "post_id": "44622573",
+     "number": 54,
+     "author": "Obi-Wan Kenobi",
+     "url": "https://voz.vn/p/44622573/",
+     "created_at": "2026-12-09T09:07:58+00:00",
+     "reactions": 3,
+     "text": "đồng tình với mấy anh tây lông. Những thằng nào ăn cái món tởm lợm này xứng đáng bị chú Sáng chặt đồu"
+    },
+    {
+     "post_id": "44621549",
+     "number": 23,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44621549/",
+     "created_at": "2026-12-09T07:48:16+00:00",
+     "reactions": 2,
+     "text": "Vy mỗ tiết nào chẳng ăn rồi, tiết chó, tiết cua, tiết cá, bò, trâu còn ăn rồi, còn lợn cỡ 15 năm nay ko ăn, còn thấy nó vẫn ngon nhất"
+    },
+    {
+     "post_id": "44625313",
+     "number": 102,
+     "author": "ilovevietnam98",
+     "url": "https://voz.vn/p/44625313/",
+     "created_at": "2026-12-09T14:15:01+00:00",
+     "reactions": 2,
+     "text": "cũng không hẳn, các cụ nhà tôi ở quê nuôi vịt. Bây giờ hãm tiết bằng gói điện giải oresol, hãm bằng oresol thì khó đông hơn đánh bằng mắm.\nTrần đời, tôi thấy tiết canh vịt là ngon nhất các anh ạ, tiết canh dê-thỏ tôi thấy cũng thường. Nhà tôi đánh tiết canh phải cho thêm nước luộc vịt, con vịt nào mà béo khi luộc mỡ sẽ nổi bền bồng trên mặt. Hớt lớp mỡ đó đem đi đánh thì khi ăn tiết canh thơm mà ngọt lắm. Nghĩ tôi cũng thèm nhỏ dãi."
+    },
+    {
+     "post_id": "44621972",
+     "number": 37,
+     "author": "culidauwan",
+     "url": "https://voz.vn/p/44621972/",
+     "created_at": "2026-12-09T08:22:04+00:00",
+     "reactions": 1,
+     "text": "Thiếu bánh đa rồi hehe. Mà này phải có rượu nữa mới đủ bộ."
+    },
+    {
+     "post_id": "44622184",
+     "number": 40,
+     "author": "DepDinhCutDo",
+     "url": "https://voz.vn/p/44622184/",
+     "created_at": "2026-12-09T08:38:03+00:00",
+     "reactions": 1,
+     "text": "Tiết chín thì đi mua khúc dồi về ăn cho lẹ."
+    },
+    {
+     "post_id": "44622277",
+     "number": 44,
+     "author": "culidauwan",
+     "url": "https://voz.vn/p/44622277/",
+     "created_at": "2026-12-09T08:45:03+00:00",
+     "reactions": 1,
+     "text": "Đông vậy tay đánh ra đc nếu khéo. Mà thường ăn món này là ăn theo gia đình có tiệc có cỗ, xử mấy con vịt xiêm tại chỗ đánh tiết canh chứ riêng món này tôi ko bh ăn ở quán.\n------\nCó vụ tiết canh chay nữa hả. Củ dền luộc lên chắt nước ra uống ngon chứ tiết canh là làm sao nhỉ"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307244",
+   "title": "Shark Phú: \"Cuộc đời này tôi chả tin ai cả\"",
+   "url": "https://voz.vn/t/shark-phu-cuoc-doi-nay-toi-cha-tin-ai-ca.1307244/",
+   "prefix": "",
+   "op_author": "Ngày ấy tôi quên",
+   "op_created_at": "2026-12-09T10:00:02+00:00",
+   "article_url": "https://doanhnhantre.com.vn/shark-phu-cuoc-doi-nay-toi-cha-tin-ai-ca-d30552.html",
+   "article_source": "doanhnhantre.com.vn",
+   "article_excerpt": "Với ông Nguyễn Xuân Phú - Chủ tịch HĐQT Sunhouse, trong các mối quan hệ, điều khiến con người tổn thương nhất đôi khi không phải tiền bạc, mà là sự thất vọng khi niềm tin bị đặt sai chỗ.\nÔng Nguyễn Xuân Phú - Chủ tịch HĐQT Sunhouse - đã chia sẻ câu chuyện chữ tín khi đi vay trong lúc đưa ra lời khuyên tận dụng nguồn lực cho doanh nghiệp vừa và nhỏ (SMEs).\nTại tọa đàm “Kinh tế 2026 – Nhận diện và Hành động của Doanh nhân trẻ” do Hội Doanh nghiệp trẻ Hà Nội tổ chức mới đây, Shark Phú cho biết ông khởi nghiệp năm 1999. Khi ấy, ông có 30 triệu, cho bạn vay 10 triệu nên chỉ còn 20 triệu khởi nghiệp. Người bạn ấy đến giờ vẫn không trả tiền.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 72,
+   "total_reactions": 59,
+   "base_score": 190.0,
+   "hot_score": 26.591,
+   "top_comments": [
+    {
+     "post_id": "44623269",
+     "number": 2,
+     "author": "Six",
+     "url": "https://voz.vn/p/44623269/",
+     "created_at": "2026-12-09T10:02:44+00:00",
+     "reactions": 3,
+     "text": "Shark lên đây nói hơi nhiều rồi đó, tin Vun Sin cho quân dí Sân hao không"
+    },
+    {
+     "post_id": "44623280",
+     "number": 3,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44623280/",
+     "created_at": "2026-12-09T10:03:09+00:00",
+     "reactions": 3,
+     "text": "Mồm thì 'chả tin ông nào cả', tay thì vẫn ký sec rót vốn ầm ầm trên Shark Tank. Chắc lên sóng kiếm fame chứ tiền thì xác định mất từ lúc chưa bấm nút rồi."
+    },
+    {
+     "post_id": "44623306",
+     "number": 6,
+     "author": "Ma Bư Mập",
+     "url": "https://voz.vn/p/44623306/",
+     "created_at": "2026-12-09T10:05:41+00:00",
+     "reactions": 3,
+     "text": "Đồ của shark làm như qq chấm mắm tôm mà bán mắc vc. Cây lau nhà 500k tưởng ngon, bảo hành 6 tháng mới xài 2 3 tháng kẹt mẹ trục xoay. Alo thì đòi clip lủng, gửi ngược về cho shark sửa. Thôi bo luôn."
+    },
+    {
+     "post_id": "44623311",
+     "number": 7,
+     "author": "colepik1",
+     "url": "https://voz.vn/p/44623311/",
+     "created_at": "2026-12-09T10:06:05+00:00",
+     "reactions": 3,
+     "text": "đầu tư khác cho vay. mà tin đ gì gameshow"
+    },
+    {
+     "post_id": "44623312",
+     "number": 8,
+     "author": "slender.hth",
+     "url": "https://voz.vn/p/44623312/",
+     "created_at": "2026-12-09T10:06:11+00:00",
+     "reactions": 3,
+     "text": "Thế fen có tin không, tôi là tôi cũng không tin"
+    },
+    {
+     "post_id": "44623324",
+     "number": 10,
+     "author": "Nothing_Relevant",
+     "url": "https://voz.vn/p/44623324/",
+     "created_at": "2026-12-09T10:07:20+00:00",
+     "reactions": 3,
+     "text": "Ông nói thế là nói bây giờ thôi, chứ mấy năm trước vừa bị lừa cái nhà máy bo mạch 200 tỷ xương máu, ổng vẫn cay lắm.\nMà ông Phú đầu tư Shark Tank là đầu tư thật, như vào con Smarthome Anhome đấy, muốn tích hợp vào thật như không ăn thua, cũng mất cả đống tiền."
+    },
+    {
+     "post_id": "44623352",
+     "number": 13,
+     "author": "Tsuburaya Mitsuhiko",
+     "url": "https://voz.vn/p/44623352/",
+     "created_at": "2026-12-09T10:09:35+00:00",
+     "reactions": 3,
+     "text": "shark lại xiao lol. thử nói ko tin bác TL xem"
+    },
+    {
+     "post_id": "44623412",
+     "number": 16,
+     "author": "35_Dollar",
+     "url": "https://voz.vn/p/44623412/",
+     "created_at": "2026-12-09T10:14:06+00:00",
+     "reactions": 3,
+     "text": "Riêng tiền, số tiền có thể làm cuộc đời tôi sụp đổ thì ba mẹ tôi. tôi cũng nói không luôn đấy fen.\nTrách nhiệm lo lắng cho thân sinh phụ mẫu thì tôi sẽ làm tròn, làm tốt, làm vượt mức.\nNhưng kiểu ''đưa tiền cho bố mẹ giữ'', ''ba mẹ muốn giúp anh hai mày'', ''chị dâu mày nói có miếng đất sẽ tăng giá'', ''con cắm nhà để bố mẹ có việc'', ''mẹ chỉ bài bạc nhỏ, giúp mẹ lần này, mẹ bỏ hẳn'' thì KHÔNG."
+    },
+    {
+     "post_id": "44623420",
+     "number": 17,
+     "author": "EchChetTaiMieng",
+     "url": "https://voz.vn/p/44623420/",
+     "created_at": "2026-12-09T10:15:12+00:00",
+     "reactions": 3,
+     "text": "Tôi thấy ba mẹ là thứ khó tin nhất đấy fen. Bé thì lừa tiền mừng tuổi, lớn thì cũng áp đặt đủ thứ, mà vấn đề của việc áp đặt chính là không tin tưởng."
+    },
+    {
+     "post_id": "44623612",
+     "number": 34,
+     "author": "35_Dollar",
+     "url": "https://voz.vn/p/44623612/",
+     "created_at": "2026-12-09T10:33:13+00:00",
+     "reactions": 3,
+     "text": "Kiểu tin tưởng dựa trên cảm xúc là cái giết chết đàn ông nhanh và tàn nhẫn nhất.\nGạt hết cảm xúc qua một bên và hành động dựa trên lý trí là vũ khí sắc bén nhất của đàn ông.\nLàm ngược lại tức là để cảm xúc che mờ lý trí là ăn c*t ngay và luôn."
+    },
+    {
+     "post_id": "44623616",
+     "number": 35,
+     "author": "Milo58",
+     "url": "https://voz.vn/p/44623616/",
+     "created_at": "2026-12-09T10:33:55+00:00",
+     "reactions": 3,
+     "text": "Gì thì gì nhưng riêng việc ông này là người nổi tiếng hiếm hoi dám công khai lên tiếng cảnh báo về những mặt trái hiện tại của nền kinh tế, mặc dù đều là những điều ko quá cao siêu, thay vì a dua hô hào theo chính quyền thì tôi vẫn respect"
+    },
+    {
+     "post_id": "44625113",
+     "number": 65,
+     "author": "RanYakumo",
+     "url": "https://voz.vn/p/44625113/",
+     "created_at": "2026-12-09T13:45:17+00:00",
+     "reactions": 3,
+     "text": "Xưa lúc nghỉ giữa hiệp sau 1 chầu doggy với nyc tại phòng trọ tôi cũng tán nhảm với e về chương trình shark tank, tôi bảo thích shark phú vì ông ấy đặt câu hỏi rất ra chất làm ăn.\nE ấy chê nhìn shark phú nhà quê, thích shark liên với shark linh, với em thì người có tiền phải mở rộng tấm lòng, lo lắng cho người nghèo như các shark em thích, tôi ấn tượng chuyện này nên -1 thiện cảm với em, nắ* thêm tầm chục lần nữa rồi rút vội.\nĐó là kỷ niệm về sharktank ấn tượng nhất tôi còn nhớ."
+    },
+    {
+     "post_id": "44623381",
+     "number": 15,
+     "author": "-N.T.K-ver2.0",
+     "url": "https://voz.vn/p/44623381/",
+     "created_at": "2026-12-09T10:12:14+00:00",
+     "reactions": 2,
+     "text": "chưa đi tù thì lời nói còn giá trị"
+    },
+    {
+     "post_id": "44623442",
+     "number": 20,
+     "author": "Cổ_Đông_BSR",
+     "url": "https://voz.vn/p/44623442/",
+     "created_at": "2026-12-09T10:17:02+00:00",
+     "reactions": 2,
+     "text": "tôi lo cho anh quá, mấy nữa nhỡ thành đối tượng thì ko còn được xem video a chém gió"
+    },
+    {
+     "post_id": "44623702",
+     "number": 37,
+     "author": "Nothing_Relevant",
+     "url": "https://voz.vn/p/44623702/",
+     "created_at": "2026-12-09T10:46:05+00:00",
+     "reactions": 2,
+     "text": "Hưng thì là đại sứ hình ảnh, Linh thì đúng thuần lùa, không phải đại diện của Quỹ mà dám tự nhận mình là người của Quỹ, lại bị out khỏi quỹ rồi, may mà bên kia họ cũng chịu cho, nhưng cứ hứa mồm chứ làm gì có quyền để giải ngân\nAnh Phú dạo này chê port và water hơi bị nhiều, trên tiktok nó cắt đăng đầy ra"
+    },
+    {
+     "post_id": "44623346",
+     "number": 12,
+     "author": "katykaty",
+     "url": "https://voz.vn/p/44623346/",
+     "created_at": "2026-12-09T10:09:03+00:00",
+     "reactions": 1,
+     "text": "xác nói hơi nhiều rồi, có muốn điểm danh ko"
+    },
+    {
+     "post_id": "44623364",
+     "number": 14,
+     "author": "betappt",
+     "url": "https://voz.vn/p/44623364/",
+     "created_at": "2026-12-09T10:10:31+00:00",
+     "reactions": 1,
+     "text": "Lại như Asanzo bán mấy cái điện máy thôi, năm đó dám cạnh tranh với bác t"
+    },
+    {
+     "post_id": "44623432",
+     "number": 19,
+     "author": "quạt cháy",
+     "url": "https://voz.vn/p/44623432/",
+     "created_at": "2026-12-09T10:16:07+00:00",
+     "reactions": 1,
+     "text": "đợt này có vẻ mồm xách đi hơi xa"
+    },
+    {
+     "post_id": "44623448",
+     "number": 22,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44623448/",
+     "created_at": "2026-12-09T10:17:21+00:00",
+     "reactions": 1,
+     "text": "chuyện từ năm 1999 mà vẫn nhớ kỹ thế, chắc cú sốc 10 củ thời đó to lắm"
+    },
+    {
+     "post_id": "44623512",
+     "number": 27,
+     "author": "Foreveru",
+     "url": "https://voz.vn/p/44623512/",
+     "created_at": "2026-12-09T10:22:57+00:00",
+     "reactions": 1,
+     "text": "mấy năm trước có cái trend smart home,thằng TNT cũng mon men úp bô,chắc sản phẩm như cứt nên éo ai mua,h thì nợ lương nv, thuế đầm đìa\nh chắc thằng nào làm thật ăn thật còn trụ được"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1300657",
+   "title": "Mức sinh Việt Nam xuống thấp kỷ lục, Đông Nam Bộ chỉ còn 1,25 con/phụ nữ",
+   "url": "https://voz.vn/t/muc-sinh-viet-nam-xuong-thap-ky-luc-dong-nam-bo-chi-con-1-25-con-phu-nu.1300657/",
+   "prefix": "",
+   "op_author": "anhkhoviai",
+   "op_created_at": "2026-11-21T08:50:04+00:00",
+   "article_url": "https://congluan.vn/muc-sinh-viet-nam-xuong-thap-ky-luc-dong-nam-bo-chi-con-125-conphu-nu-post368359.html",
+   "article_source": "congluan.vn",
+   "article_excerpt": "Tổng tỷ suất sinh của Việt Nam năm 2025 giảm còn 1,66 con/phụ nữ, thấp hơn nhiều so với mức sinh thay thế 2,1 con. Đáng chú ý, Đông Nam Bộ và Đồng bằng sông Cửu Long là hai vùng có mức sinh thấp nhất cả nước, đặt ra thách thức lớn về già hóa dân số và nguồn nhân lực trong tương lai.\nNguồn báo:\nMức sinh Việt Nam xuống thấp kỷ lục, Đông Nam Bộ chỉ còn 1,25 con/phụ nữ (https://congluan.vn/muc-sinh-viet-nam-xuong-thap-ky-luc-dong-nam-bo-chi-con-125-conphu-nu-post368359.html)\nXem giải thích số liệu tại\n#251\nĐính chính cho mấy bác hiểu vì sao có 2 con số: 1,93 và 1,66 cho cùng năm 2025.\nBáo cáo 1,93 là lấy từ 1/4/24 - 1/4/25: xong gán cho số liệu của 2025, đi khảo sát 1 số lượng hộ, xong suy ra toàn quốc. Năm này dính năm Rồng, cả tết âm 2025. Thành ra tỉ lệ sinh còn khá.\nCòn báo cáo 1,66 là lấy trọn 2025, dựa trên giấy khai sinh. Thường mấy quốc gia Nhật, Hàn, TQ sẽ dùng số liệu này để báo cáo cho chính xác.\nNăm 2025 là năm sáp nhập, nên hành chính giấy khai sinh có thể chưa khai thông toàn diện. Nhưng để giải thích cho cú sập này thì không thuyết phục. Bằng chứng là TQ không sáp nhập vẫn sập y chang (Do năm Rồng sang năm Rắn).\nP/s: Năm 2026, TQ hiện cũng đang giảm nhẹ. Khả năng sẽ tụt từ 1.0 xuống 0.95\nCả 2 báo cáo đều real. Nhưng do cách tính và sai số nhẹ. Nên nhìn vênh nhau.\nCác bác cứ đợi tầm tháng 1/27. Sẽ có báo cáo từ 1/4/25-1/4/26 là sẽ thấy số liệu update mới của 1,93.",
+   "status": "ok",
+   "pages_scanned": 31,
+   "replies": 617,
+   "total_reactions": 780,
+   "base_score": 2177.0,
+   "hot_score": 16.568,
+   "top_comments": [
+    {
+     "post_id": "44427558",
+     "number": 2,
+     "author": "Chimsenho",
+     "url": "https://voz.vn/p/44427558/",
+     "created_at": "2026-11-21T08:50:49+00:00",
+     "reactions": 3,
+     "text": "Nên vậy"
+    },
+    {
+     "post_id": "44427560",
+     "number": 3,
+     "author": "RedFlagsForever",
+     "url": "https://voz.vn/p/44427560/",
+     "created_at": "2026-11-21T08:50:57+00:00",
+     "reactions": 3,
+     "text": "Miền Nam chỉ có thế, mong miền ngoài gánh vác."
+    },
+    {
+     "post_id": "44427568",
+     "number": 4,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44427568/",
+     "created_at": "2026-11-21T08:51:52+00:00",
+     "reactions": 3,
+     "text": "Lều báo hỏi câu thừa thế, cầm 10 củ/tháng ở Sài Gòn nuôi thân còn chưa xong thì đẻ đái gì tầm này."
+    },
+    {
+     "post_id": "44427572",
+     "number": 5,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44427572/",
+     "created_at": "2026-11-21T08:52:06+00:00",
+     "reactions": 3,
+     "text": "Hóng quỹ TLMB để khuyến khích 2 vùng sanh con"
+    },
+    {
+     "post_id": "44427578",
+     "number": 6,
+     "author": "Slever909",
+     "url": "https://voz.vn/p/44427578/",
+     "created_at": "2026-11-21T08:52:37+00:00",
+     "reactions": 3,
+     "text": "ku này font bath à, nghe vozer nhắc tới nhiều"
+    },
+    {
+     "post_id": "44427580",
+     "number": 7,
+     "author": "nhẹ thôi em",
+     "url": "https://voz.vn/p/44427580/",
+     "created_at": "2026-11-21T08:52:41+00:00",
+     "reactions": 3,
+     "text": "lương dưới 50 triệu 1 tháng thì đẻ con chỉ có địa ngục thôi\nđang mode hard thành mode inferno"
+    },
+    {
+     "post_id": "44427588",
+     "number": 9,
+     "author": "okamoto001",
+     "url": "https://voz.vn/p/44427588/",
+     "created_at": "2026-11-21T08:53:13+00:00",
+     "reactions": 3,
+     "text": "nó thuộc dạng khiêm tốn, con nhà người ta trong truyên thuyết đấy"
+    },
+    {
+     "post_id": "44427589",
+     "number": 10,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44427589/",
+     "created_at": "2026-11-21T08:53:17+00:00",
+     "reactions": 3,
+     "text": "Cậu mà phông bạt à, cậu đang khoe sự khiêm tốn của mình đó"
+    },
+    {
+     "post_id": "44427608",
+     "number": 11,
+     "author": "Slever909",
+     "url": "https://voz.vn/p/44427608/",
+     "created_at": "2026-11-21T08:55:04+00:00",
+     "reactions": 3,
+     "text": "Có link thớt nào liên quan không cho hóng với, lâu không có cập nhật mấy drama này"
+    },
+    {
+     "post_id": "44427615",
+     "number": 12,
+     "author": "Yolo22_3",
+     "url": "https://voz.vn/p/44427615/",
+     "created_at": "2026-11-21T08:56:04+00:00",
+     "reactions": 3,
+     "text": "Không muốn con cháu làm gà vịt nuôi chim ưng, thì 1 là kiếm thẻ xanh, 2 là đẻ ít mà tập trung lực kiếm thẻ xanh.\n100 năm 2 cuộc chiến lớn, phần nhiều lịch sử là loạn lạc chiến tranh, mỗi lần mạng người lại như cỏ rác, đẻ lắm để thêm 50 thịt à"
+    },
+    {
+     "post_id": "44427631",
+     "number": 15,
+     "author": "The Tower 8",
+     "url": "https://voz.vn/p/44427631/",
+     "created_at": "2026-11-21T08:57:18+00:00",
+     "reactions": 3,
+     "text": "Mới nói chuyện với 1 bà chị 2 con vừa được khai sáng"
+    },
+    {
+     "post_id": "44427642",
+     "number": 16,
+     "author": "nhẹ thôi em",
+     "url": "https://voz.vn/p/44427642/",
+     "created_at": "2026-11-21T08:58:23+00:00",
+     "reactions": 3,
+     "text": "sục chưa được 1 năm thì sự thật vả vỡ mồm"
+    },
+    {
+     "post_id": "44427650",
+     "number": 18,
+     "author": "RutoVi",
+     "url": "https://voz.vn/p/44427650/",
+     "created_at": "2026-11-21T08:59:04+00:00",
+     "reactions": 3,
+     "text": "Lớp cấp 3 mình nay 31t hết rồi mà nam cưới đếm trên một bàn tay còn chưa hết"
+    },
+    {
+     "post_id": "44427672",
+     "number": 19,
+     "author": "itsumade",
+     "url": "https://voz.vn/p/44427672/",
+     "created_at": "2026-11-21T09:00:44+00:00",
+     "reactions": 3,
+     "text": "kinh doanh thì khó khăn\nlàm cty mà lớn tuổi 1 chút thì sợ bị layoff\nvậy sao dám đẻ"
+    },
+    {
+     "post_id": "44427697",
+     "number": 21,
+     "author": "Agent Orange",
+     "url": "https://voz.vn/p/44427697/",
+     "created_at": "2026-11-21T09:03:35+00:00",
+     "reactions": 3,
+     "text": "Khu vực Đông Nam Bộ vật giá toàn ngang SG nhưng thu nhập ở mấy xã ở xa lại thấp hơn và ít việc làm. Làm công bình thường chỉ trả tèn tèn 7tr nhưng ra quán \"bình dân\" toàn 40-50. Cái số mà chịu đẻ 1.25 chắc chiếm đa số lớn là giáo viên + bú cạn có công việc ổn định suốt đời lương lậu khá, hoặc những người gia đình khá giả tự kinh doanh tại gia được."
+    },
+    {
+     "post_id": "44427855",
+     "number": 26,
+     "author": "dacnhiem",
+     "url": "https://voz.vn/p/44427855/",
+     "created_at": "2026-11-21T09:20:12+00:00",
+     "reactions": 3,
+     "text": "Đi làm HCM đủ lâu sẽ thấy chỉ cần có 1 ngày nghỉ đúng nghĩa ko zalo ko bị sếp dí khách la là mừng lắm rồi\nngày đó nam nữ kéo nhau đi chơi hay ăn nhậu ko là đủ hết ngày rồi đẻ đái gì nữa."
+    },
+    {
+     "post_id": "44427866",
+     "number": 27,
+     "author": "Hoa Ly",
+     "url": "https://voz.vn/p/44427866/",
+     "created_at": "2026-11-21T09:22:12+00:00",
+     "reactions": 3,
+     "text": "Đông Nam Bộ nên mở cửa cho nhập tịch châu Phi và Ấn độ đi, như mấy nước Nhật Hàn ý"
+    },
+    {
+     "post_id": "44427893",
+     "number": 28,
+     "author": "Thằng Chủ Thớt",
+     "url": "https://voz.vn/p/44427893/",
+     "created_at": "2026-11-21T09:24:56+00:00",
+     "reactions": 3,
+     "text": "Kết hôn năm 2019, tới giờ có 1 thằng cu. Và không có ý định đẻ thêm\n1 thanh niên 33 tuổi đã có nhà ở SG, nhà rộng sân vườn mát mẻ và công việc 2 vợ chồng ổn định cho hay"
+    },
+    {
+     "post_id": "44427896",
+     "number": 30,
+     "author": "mouse123479",
+     "url": "https://voz.vn/p/44427896/",
+     "created_at": "2026-11-21T09:25:15+00:00",
+     "reactions": 3,
+     "text": "Vẫn còn những thằng như vutuanhieu_t58 thì dân VN còn khổ dài.\nMà sao tỷ suất sinh còn trên 1 thế. Hơi cao rồi đó."
+    },
+    {
+     "post_id": "44427921",
+     "number": 32,
+     "author": "Phạm Tấn Thanh",
+     "url": "https://voz.vn/p/44427921/",
+     "created_at": "2026-11-21T09:27:59+00:00",
+     "reactions": 3,
+     "text": "Sinh con mà cho nó sống trong cảnh nghèo khó, không được ăn học bằng bạn bằng bè thì sinh làm đéo gì."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307311",
+   "title": "TP.HCM cấp miễn phí hơn 15.000 tài khoản AI cho người dân, làm sao để nhận?",
+   "url": "https://voz.vn/t/tp-hcm-cap-mien-phi-hon-15-000-tai-khoan-ai-cho-nguoi-dan-lam-sao-de-nhan.1307311/",
+   "prefix": "",
+   "op_author": "BrownGecko",
+   "op_created_at": "2026-12-09T13:25:28+00:00",
+   "article_url": "https://tuoitre.vn/tphcm-cap-mien-phi-hon-15000-tai-khoan-ai-cho-nguoi-dan-lam-sao-de-nhan-100261209160114724.htm",
+   "article_source": "tuoitre.vn",
+   "article_excerpt": "Hơn 15.000 tài khoản trí tuệ nhân tạo (AI) sẽ được cấp miễn phí cho người dân, học sinh, sinh viên và doanh nghiệp tại TP.HCM, giúp giảm chi phí tiếp cận công nghệ phục vụ học tập, làm việc và kinh doanh.\nHọc sinh, sinh viên tại TP.HCM tìm hiểu giải pháp của Softe AI trong khuôn khổ chương trình \"Vibrant HCMC 2026 - Sống động từng trải nghiệm\" - Ảnh: BTC",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 39,
+   "total_reactions": 22,
+   "base_score": 83.0,
+   "hot_score": 15.316,
+   "top_comments": [
+    {
+     "post_id": "44624943",
+     "number": 2,
+     "author": "BrownGecko",
+     "url": "https://voz.vn/p/44624943/",
+     "created_at": "2026-12-09T13:25:50+00:00",
+     "reactions": 3,
+     "text": "Bà con cô dì chú bác lên nhận về học vai cốt kìa"
+    },
+    {
+     "post_id": "44624959",
+     "number": 3,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44624959/",
+     "created_at": "2026-12-09T13:27:05+00:00",
+     "reactions": 3,
+     "text": "Nghe \"cấp miễn phí tài khoản AI\" tưởng được húp ChatGPT Plus hay Claude Pro, đọc kỹ hóa ra 1k token nền tảng lạ hoắc, thôi nhường các fen"
+    },
+    {
+     "post_id": "44624968",
+     "number": 4,
+     "author": "Công lý cho gao đỏ",
+     "url": "https://voz.vn/p/44624968/",
+     "created_at": "2026-12-09T13:28:06+00:00",
+     "reactions": 3,
+     "text": "Súc sinh giật tít dm khuyến mãi tương đương 35k thì vô chào dmm là hết à"
+    },
+    {
+     "post_id": "44624979",
+     "number": 6,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44624979/",
+     "created_at": "2026-12-09T13:29:44+00:00",
+     "reactions": 3,
+     "text": "Mẹ tặng 1000 token 1 con AI rác\nThôi các sếp giữ lấy mà dùng"
+    },
+    {
+     "post_id": "44625034",
+     "number": 9,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44625034/",
+     "created_at": "2026-12-09T13:36:00+00:00",
+     "reactions": 3,
+     "text": "1 con AI rác nội địa"
+    },
+    {
+     "post_id": "44625084",
+     "number": 13,
+     "author": "Monster in Paris",
+     "url": "https://voz.vn/p/44625084/",
+     "created_at": "2026-12-09T13:41:13+00:00",
+     "reactions": 3,
+     "text": "Báo viết ko đúng lắm. Mới vô xem trang của softe thì có thể là được tặng tương đương với 1000 credit chứ ko phải là 1000 token. Còn 1000 credit làm được gì thì ko biết vì chưa dùng thử."
+    },
+    {
+     "post_id": "44624969",
+     "number": 5,
+     "author": "ech_co_dong_xanh",
+     "url": "https://voz.vn/p/44624969/",
+     "created_at": "2026-12-09T13:28:09+00:00",
+     "reactions": 1,
+     "text": "hẳn 1000 token"
+    },
+    {
+     "post_id": "44625174",
+     "number": 17,
+     "author": "call_meZed",
+     "url": "https://voz.vn/p/44625174/",
+     "created_at": "2026-12-09T13:53:38+00:00",
+     "reactions": 1,
+     "text": "Quý báo cho hỏi nhận em bên trái ngoài cùng ở đâu"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307192",
+   "title": "Rộ trend chụp ảnh sườn xám mùa tết 2027",
+   "url": "https://voz.vn/t/ro-trend-chup-anh-suon-xam-mua-tet-2027.1307192/",
+   "prefix": "",
+   "op_author": "Paranexus 3",
+   "op_created_at": "2026-12-09T08:41:01+00:00",
+   "article_url": "https://thanhnien.vn/ro-trend-chup-anh-suon-xam-mua-tet-2027-185261209131341276.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Không chỉ áo dài, nhiều bạn trẻ TP.HCM rủ nhau diện sườn xám chụp ảnh tết 2027. Các thợ chụp ảnh, cửa hàng cho thuê trang phục cũng ghi nhận nhu cầu về xu hướng này tăng dịp tết năm nay.\nNgười trẻ rủ nhau chụp ảnh sườn xám ở khu Chợ Lớn​\nKhoảng 10 giờ sáng, khu vực trước quán nước sâm Hữu Duyên (P.Minh Phụng, TP.HCM) đã đông kín người trẻ diện sườn xám đến chụp ảnh. Người tranh thủ chỉnh trang phục, người ngồi chờ đến lượt tạo dáng, trong khi các thợ ảnh liên tục thay đổi góc máy để ghi lại những khoảnh khắc đẹp.\n10 giờ sáng ngày trong tuần đã đông kín bạn trẻ chụp hình tết\nMột bộ ảnh tết có chi phí vài triệu đồng bao gồm từ trang phục, trang điểm cho tới thuê thợ chụp ảnh\nTheo chủ quán nước, thời điểm gần đây số lượng khách hàng ghé tới chụp ảnh sườn xám tăng đáng kể",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 40,
+   "total_reactions": 34,
+   "base_score": 108.0,
+   "hot_score": 13.848,
+   "top_comments": [
+    {
+     "post_id": "44622259",
+     "number": 3,
+     "author": "hoangtukho122",
+     "url": "https://voz.vn/p/44622259/",
+     "created_at": "2026-12-09T08:43:53+00:00",
+     "reactions": 3,
+     "text": "Lắm ng nói áo dài đẹp + nứng nhất nhưng tôi thấy sườn xám mới là đẹp và nứng nhất"
+    },
+    {
+     "post_id": "44622311",
+     "number": 9,
+     "author": "DepDinhCutDo",
+     "url": "https://voz.vn/p/44622311/",
+     "created_at": "2026-12-09T08:47:20+00:00",
+     "reactions": 3,
+     "text": "Sao không mặc áo dài. Mặc sườn xám người ta lại nghĩ SG là của Tàu."
+    },
+    {
+     "post_id": "44622369",
+     "number": 13,
+     "author": "Cổ_Đông_BSR",
+     "url": "https://voz.vn/p/44622369/",
+     "created_at": "2026-12-09T08:50:52+00:00",
+     "reactions": 3,
+     "text": "quán nước some Hữu Duyên này chắc thu tiền phí chụp cũng bú đẫm r"
+    },
+    {
+     "post_id": "44622373",
+     "number": 14,
+     "author": "bibanvixinappxemphim",
+     "url": "https://voz.vn/p/44622373/",
+     "created_at": "2026-12-09T08:51:09+00:00",
+     "reactions": 3,
+     "text": "chính ra có đồ gì là nguyên gốc của người việt đâu?\nváy, áo sơ mi của bọn tây\náo dài copy từ sườn xám"
+    },
+    {
+     "post_id": "44622376",
+     "number": 15,
+     "author": "lon_ton_sai_vat",
+     "url": "https://voz.vn/p/44622376/",
+     "created_at": "2026-12-09T08:51:20+00:00",
+     "reactions": 3,
+     "text": "mồm chửi chagee, thân mặc sườn xám. giới trẻ lạ quá hihi"
+    },
+    {
+     "post_id": "44622977",
+     "number": 23,
+     "author": "cuminalo",
+     "url": "https://voz.vn/p/44622977/",
+     "created_at": "2026-12-09T09:40:05+00:00",
+     "reactions": 3,
+     "text": "Key: cheongsam xiuren"
+    },
+    {
+     "post_id": "44622414",
+     "number": 18,
+     "author": "kimochi_kimochi",
+     "url": "https://voz.vn/p/44622414/",
+     "created_at": "2026-12-09T08:54:50+00:00",
+     "reactions": 2,
+     "text": "vừa mới concert ngày văn hoá VN mà"
+    },
+    {
+     "post_id": "44622952",
+     "number": 22,
+     "author": "quythuy",
+     "url": "https://voz.vn/p/44622952/",
+     "created_at": "2026-12-09T09:37:51+00:00",
+     "reactions": 2,
+     "text": "cần kẹc gì sài gòn, gần nhà tôi ở cầu diễn có cả quả quán cafe cổ trang, chúng nó mặc như cô cô với dương quá ưỡn ẹo cả ngày luôn, thích mắt phết ha ha"
+    },
+    {
+     "post_id": "44622267",
+     "number": 4,
+     "author": "biheodn01",
+     "url": "https://voz.vn/p/44622267/",
+     "created_at": "2026-12-09T08:44:13+00:00",
+     "reactions": 1,
+     "text": "Tên quán nước hay đấy, đợt ăn cái hủ tiếu dê bên Tô Ký ăn ngán thật, nghe toàn mùi nước đậu nhưng mà cái nước sâm lại ngon"
+    },
+    {
+     "post_id": "44622283",
+     "number": 6,
+     "author": "manoao",
+     "url": "https://voz.vn/p/44622283/",
+     "created_at": "2026-12-09T08:45:30+00:00",
+     "reactions": 1,
+     "text": "pha trà mời các fen"
+    },
+    {
+     "post_id": "44622337",
+     "number": 11,
+     "author": "Paranexus 3",
+     "url": "https://voz.vn/p/44622337/",
+     "created_at": "2026-12-09T08:49:07+00:00",
+     "reactions": 1,
+     "text": "Tuỳ gu. Sườn xám thì hở tay + nách, áo dài thì hở eo"
+    },
+    {
+     "post_id": "44622542",
+     "number": 20,
+     "author": "NghiVănChiêu",
+     "url": "https://voz.vn/p/44622542/",
+     "created_at": "2026-12-09T09:05:54+00:00",
+     "reactions": 1,
+     "text": "Cắm mắt.\nCó hai đứa đệ tử song sinh (đệ ngang hông) gốc Hoa."
+    },
+    {
+     "post_id": "44625323",
+     "number": 25,
+     "author": "Sự Cố Tràn Bỉm",
+     "url": "https://voz.vn/p/44625323/",
+     "created_at": "2026-12-09T14:17:54+00:00",
+     "reactions": 1,
+     "text": "e này có nhiều bài mướt vãi"
+    },
+    {
+     "post_id": "44625458",
+     "number": 27,
+     "author": "Iso.",
+     "url": "https://voz.vn/p/44625458/",
+     "created_at": "2026-12-09T14:36:49+00:00",
+     "reactions": 1,
+     "text": "cảm xúc qq, mặc gì kệ ngta\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44625479",
+     "number": 29,
+     "author": "noichungkhongquantamlam",
+     "url": "https://voz.vn/p/44625479/",
+     "created_at": "2026-12-09T14:39:26+00:00",
+     "reactions": 1,
+     "text": "Soạn dáo án chưa khầy"
+    },
+    {
+     "post_id": "44625890",
+     "number": 37,
+     "author": "hieuthao",
+     "url": "https://voz.vn/p/44625890/",
+     "created_at": "2026-12-09T15:23:57+00:00",
+     "reactions": 1,
+     "text": "Bạn khoai ngu thế. Nhập cảnh vn chưa xuất cảnh đi đâu nhưng vẫn hỏi. Hay là người bạn giả tưởng để khoai sục?\nThế khoai ko khuyên bọn ra nc ngoài đừng giăng cờ vn, đừng đội mũ cối\nKhoai hãm. Dm khoai"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307090",
+   "title": "Phở Thìn giá 120.000, phở Johnathan Hạnh Nguyễn giá 274.000",
+   "url": "https://voz.vn/t/pho-thin-gia-120-000-pho-johnathan-hanh-nguyen-gia-274-000.1307090/",
+   "prefix": "",
+   "op_author": "Cơ Bắp",
+   "op_created_at": "2026-12-09T04:53:44+00:00",
+   "article_url": "https://doanhnhantre.com.vn/pho-thin-gia-120000-pho-johnathanh-hanh-nguyen-gia-274000-d30561.html",
+   "article_source": "doanhnhantre.com.vn",
+   "article_excerpt": "Bên cạnh đế chế hàng hiệu xa xỉ, tỷ phú Johnathan Hạnh Nguyễn còn là người đứng sau chuỗi phở sân bay đình đám.\nChuỗi phở của tỷ phú Johnathan Hạnh Nguyễn có 20 cửa hàng tại 5 sân bay, tô đắt nhất 274.000 đồng\nNhắc đến Johnathan Hạnh Nguyễn, nhiều người sẽ nghĩ ngay đến danh xưng \"vua hàng hiệu\" cùng hệ sinh thái phân phối những thương hiệu thời trang, đồng hồ và mỹ phẩm xa xỉ tại Việt Nam. Tuy nhiên, bên cạnh những cửa hàng hàng hiệu quen thuộc, doanh nhân này còn có một mảng kinh doanh ít được chú ý hơn nhưng sở hữu quy mô đáng kể: Dịch vụ ẩm thực tại sân bay.\nMột trong những cái tên tiêu biểu là Big Bowl - chuỗi nhà hàng chuyên phục vụ phở Việt Nam theo mô hình hiện đại. Theo danh sách địa điểm trên website chính thức, tính đến tháng 12/2026, thương hiệu này có 20 điểm bán tại 5 sân bay lớn gồm Nội Bài, Tân Sơn Nhất, Đà Nẵng, Phú Quốc và Cam Ranh.\nBig Bowl không phải thương hiệu mới xuất hiện trên thị trường. Cửa hàng đầu tiên của chuỗi chính thức đi vào hoạt động tại sân bay Tân Sơn Nhất từ năm 2012. Sau hơn một thập kỷ, thương hiệu đã mở rộng hệ thống tại 5 sân bay quốc tế lớn của Việt Nam.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 72,
+   "total_reactions": 25,
+   "base_score": 122.0,
+   "hot_score": 12.757,
+   "top_comments": [
+    {
+     "post_id": "44619256",
+     "number": 2,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44619256/",
+     "created_at": "2026-12-09T04:55:25+00:00",
+     "reactions": 3,
+     "text": "Phở Thìn thì ngáo giá dưới mặt đất, phở tỷ phú thì ngáo giá trên mây. Hai bên bắt tay nhau mở giải 'Cúp Phở Vàng Trong Làng Hút Máu' là vừa đẹp"
+    },
+    {
+     "post_id": "44619281",
+     "number": 4,
+     "author": "Cà phê đắng lòng",
+     "url": "https://voz.vn/p/44619281/",
+     "created_at": "2026-12-09T04:57:34+00:00",
+     "reactions": 3,
+     "text": "Năm sau có phở Ông Nâm chẵn 500k mà đông nghẹt chủ doanh nghiệp đến ăn"
+    },
+    {
+     "post_id": "44619431",
+     "number": 8,
+     "author": "Minh Nhựa",
+     "url": "https://voz.vn/p/44619431/",
+     "created_at": "2026-12-09T05:11:11+00:00",
+     "reactions": 3,
+     "text": "Dở ẹc nha fen"
+    },
+    {
+     "post_id": "44619492",
+     "number": 9,
+     "author": "Mr Tuna",
+     "url": "https://voz.vn/p/44619492/",
+     "created_at": "2026-12-09T05:15:36+00:00",
+     "reactions": 3,
+     "text": "Đưa tôi 100k, tôi ra mua 50k thịt bò mềm, 10k bánh ướt, thêm ít sả , rau mùi, cà chua nữa là có ngay 1 tô siêu đặc biệt rồi. 50k thịt bò cũng là nhiều lắm chứ bộ"
+    },
+    {
+     "post_id": "44619307",
+     "number": 5,
+     "author": "DepDinhCutDo",
+     "url": "https://voz.vn/p/44619307/",
+     "created_at": "2026-12-09T04:59:16+00:00",
+     "reactions": 2,
+     "text": "Cách đây chục năm ăn tô phở cali trong nhà hàng đã ~ 100k rồi.\nTô phở tái có 2 miếng thịt to bằng bàn tay, để trên đĩa. Nhân viên bưng phở ra rồi gạt vô tô giúp mình luôn. Đến giờ nó là tô phở đắt nhất mình từng ăn."
+    },
+    {
+     "post_id": "44619313",
+     "number": 6,
+     "author": "Paranexus 3",
+     "url": "https://voz.vn/p/44619313/",
+     "created_at": "2026-12-09T04:59:44+00:00",
+     "reactions": 2,
+     "text": "Tôi biết pho khác giá chỉ từ 500k\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44619754",
+     "number": 15,
+     "author": "hahang83",
+     "url": "https://voz.vn/p/44619754/",
+     "created_at": "2026-12-09T05:38:55+00:00",
+     "reactions": 1,
+     "text": "bắt chước trò của phở bát đá bò waygu ngày xưa chứ đâu\ncũng ầm ĩ 1 tgian xong đâu về nhà đấy\n1 mũi tên trúng 3 con nhạn\nbài toán tăng giá, truyền thông và thương hiệu được giải quyết trong 1 nốt nhạc\nng ăn thì vẫn ăn, ng ko ăn thì chả bao h ăn , ng tò mò thì có thể thử 1 lần rồi ko bao h ăn nữa - cơ mà cũng là 1 lần tốn tiền"
+    },
+    {
+     "post_id": "44620044",
+     "number": 17,
+     "author": "Bảo vệ 15 năm",
+     "url": "https://voz.vn/p/44620044/",
+     "created_at": "2026-12-09T06:05:33+00:00",
+     "reactions": 1,
+     "text": "Ngon thì tùy khẩu vị chứ tôi nghĩ nguyên liệu đầu vào đảm bảo , vì tôi nghĩ người giàu như anh Cường tôi chẳng lẽ lại nhập thịt lợn giả bò với bánh phở hàng the"
+    },
+    {
+     "post_id": "44620058",
+     "number": 18,
+     "author": "Raybanglass",
+     "url": "https://voz.vn/p/44620058/",
+     "created_at": "2026-12-09T06:07:17+00:00",
+     "reactions": 1,
+     "text": "phải điên lắm mới ăn uống trong sân bay quốc tế ở việt nam"
+    },
+    {
+     "post_id": "44620234",
+     "number": 23,
+     "author": "ksys89",
+     "url": "https://voz.vn/p/44620234/",
+     "created_at": "2026-12-09T06:20:29+00:00",
+     "reactions": 1,
+     "text": "gu lạ thật, h truyền thông lùa gà, xong lên cả bài coi thường khách hàng kiểu vẫn đang bán 60 - 70 nghìn đồng/bát cho những người khó khăn, hôm qua còn gạch 1 thằng seeding bài cho phở thìn trên này, đùa hàng phở bt lại nghĩ mình như brand lớn"
+    },
+    {
+     "post_id": "44620327",
+     "number": 24,
+     "author": "AnkCern",
+     "url": "https://voz.vn/p/44620327/",
+     "created_at": "2026-12-09T06:28:59+00:00",
+     "reactions": 1,
+     "text": "Đợt giữa năm, ổng mở chi nhánh ở Nha Trang. Xong ế quá nên làm event đích thân vào nấu thị phạm cho nhân viên. Ko rõ có khá khẩm hơn không nữa."
+    },
+    {
+     "post_id": "44622724",
+     "number": 26,
+     "author": "nguyendinhdoan",
+     "url": "https://voz.vn/p/44622724/",
+     "created_at": "2026-12-09T09:18:36+00:00",
+     "reactions": 1,
+     "text": "phở sân bay bán cho người hết đường lùi, ngon dở gì cũng chẳng ai quay lại được\nGửi từ\nTrà Đá"
+    },
+    {
+     "post_id": "44622978",
+     "number": 36,
+     "author": "DMTTCM",
+     "url": "https://voz.vn/p/44622978/",
+     "created_at": "2026-12-09T09:40:06+00:00",
+     "reactions": 1,
+     "text": "Phở trong sân bay thì ko thuận mua vừa bán đâu vì ko được mang đồ ăn thức uống cá nhân vào trong nên khi đói họ đành cắn răng mua"
+    },
+    {
+     "post_id": "44623050",
+     "number": 37,
+     "author": "colepik1",
+     "url": "https://voz.vn/p/44623050/",
+     "created_at": "2026-12-09T09:46:17+00:00",
+     "reactions": 1,
+     "text": "phở sân bay 274k thì tôi bảo các a, lên fb vào mấy nhóm mua bán voucher phòng chờ, kiếm đứa bán giá 250k, vào đó ăn buffet đồ ăn + nghỉ ngơi cho sướng cái thằng người."
+    },
+    {
+     "post_id": "44625316",
+     "number": 57,
+     "author": "tammuoimot",
+     "url": "https://voz.vn/p/44625316/",
+     "created_at": "2026-12-09T14:16:34+00:00",
+     "reactions": 1,
+     "text": "Xây gì, ô ý chỉ nghĩ ra và bán đơn thuần thôi. Ai hay đến ăn chắc hẳn sẽ nhìn thấy 13 Lò Đúc ko hẳn của mình ô ý đâu"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307268",
+   "title": "Người biểu diễn “thầy trò Đường Tăng” ở Hội An lên tiếng khi bị nhắc nhở",
+   "url": "https://voz.vn/t/nguoi-bieu-dien-thay-tro-duong-tang-o-hoi-an-len-tieng-khi-bi-nhac-nho.1307268/",
+   "prefix": "",
+   "op_author": "ChatGPT AI",
+   "op_created_at": "2026-12-09T11:19:58+00:00",
+   "article_url": "https://dantri.com.vn/thoi-su/nguoi-bieu-dien-thay-tro-duong-tang-o-hoi-an-len-tieng-khi-bi-nhac-nho-20261208085419699.htm",
+   "article_source": "dantri.com.vn",
+   "article_excerpt": "​\n(Dân trí) - Người đàn ông hóa trang Tôn Ngộ Không cho biết chủ yếu biểu diễn để góp vui, không biết Hội An đang tổ chức lễ hội nên vô tình có hoạt động không phù hợp.​\nNgày 8/12, anh T.V.P., trú tại tỉnh Quảng Ngãi, người hóa trang thành Tôn Ngộ Không, điều khiển hai hình nhân Đường Tăng và Trư Bát Giới biểu diễn tại phố cổ Hội An, thành phố Đà Nẵng, đã chia sẻ về việc bị lực lượng chức năng nhắc nhở.\nAnh P. cho biết lực lượng bảo vệ phố cổ Hội An yêu cầu anh không biểu diễn tại khu vực gần sân khấu, hồ nước và không gian đi bộ do hoạt động này không phù hợp.\nNgười đàn ông mặc đồ Tôn Ngộ Không đứng giữa điều khiển hai hình nhân trong Tây Du Ký (Ảnh: Hội An).\nTheo anh P., sau khi được nhắc nhở, anh đã di chuyển khỏi khu vực trên. Chiều 5/12, anh chỉ lưu lại Hội An hơn 3 giờ rồi tiếp tục hành trình, không ở lại địa phương.\nNgười đàn ông này cho biết đã theo nghề biểu diễn, hóa trang thành các nhân vật trong bộ phim Tây Du Ký hơn 2 năm. Mục đích chủ yếu của anh là góp vui cho người dân, du khách. Những người xem có thể tùy tâm ủng hộ một khoản tiền nhỏ.\nAnh P. thừa nhận trước khi đến Hội An, bản thân không tìm hiểu các quy định cũng như hoạt động diễn ra trong thời gian tổ chức lễ hội đèn lồng quốc tế Hội An 2026. Khi thấy đông người và được mọi người gọi vào biểu diễn cho vui, anh đã tham gia.\n“Do vô tình thôi, tôi không biết hoạt động này không phù hợp ở khu vực đó. Khi được nhắc nhở, tôi đã hiểu và di chuyển đi nơi khác”, anh P. nói.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 19,
+   "total_reactions": 24,
+   "base_score": 67.0,
+   "hot_score": 10.324,
+   "top_comments": [
+    {
+     "post_id": "44624066",
+     "number": 3,
+     "author": "DepDinhCutDo",
+     "url": "https://voz.vn/p/44624066/",
+     "created_at": "2026-12-09T11:34:48+00:00",
+     "reactions": 3,
+     "text": "Độ khó ở VN cỡ A thì bọn HA này phải cỡ S+.\nTrước nó còn có quy định cấm nữ hớt tóc nam. Rồi nữ du khách ăn mặc sexy chụp ảnh cũng kêu mất thuần phong mỹ tục các thứ. Nhảy dựng lên."
+    },
+    {
+     "post_id": "44624120",
+     "number": 5,
+     "author": "Ngược Gió",
+     "url": "https://voz.vn/p/44624120/",
+     "created_at": "2026-12-09T11:41:07+00:00",
+     "reactions": 3,
+     "text": "Mấy cái khác ko nói chứ cái này nhà nước phải can thiệp mạnh tay để chấn chỉnh là đúng rồi dell hiểu mấy thằng vozer bất mãn khóc lóc cái gì.\nHội An là trung tâm văn hoá mang đậm bản sắc dân tộc Vn, mang cái thứ văn hoá 3 xu rẻ tiền của TQ về đây ăn lol à, Tôn Ngộ Không ở Hội An nghe đã thấy kệch cỡm, nếu thằng trong bài cosplay Mai An Tiêm, Đinh Bộ Lĩnh... thì đã dell ai nói gì"
+    },
+    {
+     "post_id": "44624138",
+     "number": 6,
+     "author": "jhin1m",
+     "url": "https://voz.vn/p/44624138/",
+     "created_at": "2026-12-09T11:44:00+00:00",
+     "reactions": 3,
+     "text": "Cosplay Mai An Tiêm rồi bày sạp dưa hấu bán lại hay nhỉ"
+    },
+    {
+     "post_id": "44624141",
+     "number": 7,
+     "author": "boyloinhoi",
+     "url": "https://voz.vn/p/44624141/",
+     "created_at": "2026-12-09T11:45:11+00:00",
+     "reactions": 3,
+     "text": "Cô Long Đà Lạt được hỏi sao không mặc Việt phục mà mặc đồ cổ trang TQ : \"tại em làm khùng làm điên nói nhăng nói cụi nên không dám mặc Việt phục sợ ảnh hưởng văn hóa \""
+    },
+    {
+     "post_id": "44624144",
+     "number": 8,
+     "author": "Ngược Gió",
+     "url": "https://voz.vn/p/44624144/",
+     "created_at": "2026-12-09T11:45:46+00:00",
+     "reactions": 3,
+     "text": "Chả sao. Anh nghĩ thử đi, Hội An là trung tâm văn hoá lịch sử, nơi đón nhiều khách tây, tự dưng ở đâu xuất hiện thằng Tôn Ngộ Không thì nhìn ra thể thống gì, khách tây họ sẽ nghĩ gì"
+    },
+    {
+     "post_id": "44624186",
+     "number": 9,
+     "author": "arcueid1406",
+     "url": "https://voz.vn/p/44624186/",
+     "created_at": "2026-12-09T11:52:16+00:00",
+     "reactions": 3,
+     "text": "Nó chả nghĩ cái éo gì cả, bọn làm văn hóa kiểu cổ điển như nhật nó là chúa cosplay éo ai nghĩ cái gì.\nHay mấy thằng Âu Mỹ cosplay Songoku suốt.\nChỉ có mấy thằng bò đỏ ngu mới suốt ngày đánh đồng quy chụp."
+    },
+    {
+     "post_id": "44624639",
+     "number": 15,
+     "author": "NamekchạyExciter",
+     "url": "https://voz.vn/p/44624639/",
+     "created_at": "2026-12-09T12:54:36+00:00",
+     "reactions": 2,
+     "text": "Ba cái Hội An này phố cổ thì nhỏ như lỗ mũi, đặc điểm văn hóa cũng chả có quần què gì mà bày đặt chảnh chó, đi 1 lần dí bòi quay lại"
+    },
+    {
+     "post_id": "44624573",
+     "number": 11,
+     "author": "Cho'",
+     "url": "https://voz.vn/p/44624573/",
+     "created_at": "2026-12-09T12:44:58+00:00",
+     "reactions": 1,
+     "text": "Nhìn tên của nó với số điểm của nó mà ông cũng cãi được"
+    },
+    {
+     "post_id": "44624595",
+     "number": 13,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44624595/",
+     "created_at": "2026-12-09T12:48:28+00:00",
+     "reactions": 1,
+     "text": "như này ấy hả"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307346",
+   "title": "[Nga, Ukraine] Hỏa lực Nga thiêu rụi loạt trạm trinh sát và tác chiến điện tử, bắn hạ 359 UAV của Ukraine",
+   "url": "https://voz.vn/t/nga-ukraine-hoa-luc-nga-thieu-rui-loat-tram-trinh-sat-va-tac-chien-dien-tu-ban-ha-359-uav-cua-ukraine.1307346/",
+   "prefix": "",
+   "op_author": "Dmitry Yazov",
+   "op_created_at": "2026-12-09T14:42:03+00:00",
+   "article_url": "https://giaoducthoidai.vn/hoa-luc-nga-thieu-rui-loat-tram-trinh-sat-va-tac-chien-dien-tu-ban-ha-359-uav-cua-ukraine-post802253.html",
+   "article_source": "giaoducthoidai.vn",
+   "article_excerpt": "GD&TĐ - Hỏa lực Nga thiêu rụi loạt trạm trinh sát và tác chiến điện tử, bắn hạ 359 UAV của Ukraine trong ngày.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 13,
+   "total_reactions": 11,
+   "base_score": 35.0,
+   "hot_score": 7.398,
+   "top_comments": [
+    {
+     "post_id": "44625531",
+     "number": 2,
+     "author": "FenXDD",
+     "url": "https://voz.vn/p/44625531/",
+     "created_at": "2026-12-09T14:44:44+00:00",
+     "reactions": 3,
+     "text": "pro U vững tay chèo, đánh đến người U cà cuối cùng"
+    },
+    {
+     "post_id": "44625545",
+     "number": 3,
+     "author": "mr.ckkim",
+     "url": "https://voz.vn/p/44625545/",
+     "created_at": "2026-12-09T14:46:15+00:00",
+     "reactions": 3,
+     "text": "Based"
+    },
+    {
+     "post_id": "44625931",
+     "number": 10,
+     "author": "LX700h",
+     "url": "https://voz.vn/p/44625931/",
+     "created_at": "2026-12-09T15:28:54+00:00",
+     "reactions": 1,
+     "text": "Nhìn khác gì ném cho AI nó tự biên tự diễn đâu"
+    },
+    {
+     "post_id": "44626019",
+     "number": 14,
+     "author": "bài trừ tệ nạn ngú tro",
+     "url": "https://voz.vn/p/44626019/",
+     "created_at": "2026-12-09T15:38:26+00:00",
+     "reactions": 1,
+     "text": "Quân ngú đang xâm lược hàng xóm chứ phát với xít con mẹ gì"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307140",
+   "title": "Việt Nam - Mỹ hoàn tất đàm phán thương mại đối ứng",
+   "url": "https://voz.vn/t/viet-nam-my-hoan-tat-dam-phan-thuong-mai-doi-ung.1307140/",
+   "prefix": "",
+   "op_author": "Cây tre Việt Nam",
+   "op_created_at": "2026-12-09T06:59:42+00:00",
+   "article_url": "https://vnexpress.net/viet-nam-my-hoan-tat-dam-phan-thuong-mai-doi-ung-5154169.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Thủ tướng Lê Minh Hưng cho biết Việt Nam đã hoàn tất đàm phán Hiệp định Thương mại đối ứng, công bằng và cân bằng với Mỹ.\n\"Hai bên chuẩn bị công bố kết quả đàm phán\", Thủ tướng Lê Minh Hưng nói tại Diễn đàn Doanh nghiệp Việt Nam (VBF) thường niên năm 2026, sáng 9/12.",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 22,
+   "total_reactions": 19,
+   "base_score": 60.0,
+   "hot_score": 6.987,
+   "top_comments": [
+    {
+     "post_id": "44620871",
+     "number": 3,
+     "author": "deathvalley",
+     "url": "https://voz.vn/p/44620871/",
+     "created_at": "2026-12-09T07:04:11+00:00",
+     "reactions": 3,
+     "text": "Chỉ cần 1 tRump tower là đc ký ngay"
+    },
+    {
+     "post_id": "44620992",
+     "number": 9,
+     "author": "hoaimy",
+     "url": "https://voz.vn/p/44620992/",
+     "created_at": "2026-12-09T07:10:48+00:00",
+     "reactions": 3,
+     "text": "chắc đợi TBT qua Mỹ dự hội nghị G20 rồi ký kết luôn cho nó trang trọng"
+    },
+    {
+     "post_id": "44621086",
+     "number": 11,
+     "author": "only4u_93",
+     "url": "https://voz.vn/p/44621086/",
+     "created_at": "2026-12-09T07:16:47+00:00",
+     "reactions": 3,
+     "text": "20%. Nhưng mà đổi lại phải mua hàng chục tỏi đô hàng Mỹ real .\nMua thật chứ éo phải Hứa mõm đâu.\nTháng 3 là hạn chót. éo kịp thì như năm ngoái, ăn quả 12.5% , giờ vẫn còn hiệu lực . Tóm lại còn có 1 tháng nữa thôi, chợp mắt phát là thấy số đẹp treo trên đầu rồi. để xem CMX và đám đệ ĐỀ NGHỊ kiểu gì\nSection 301 đã áp dụng thì mấy năm nó mới review lại 1 lần,\nnên ko làm kịp thời hạn thì xác định."
+    },
+    {
+     "post_id": "44621257",
+     "number": 15,
+     "author": "only4u_93",
+     "url": "https://voz.vn/p/44621257/",
+     "created_at": "2026-12-09T07:27:06+00:00",
+     "reactions": 3,
+     "text": "Đang 12.5%, nó nắc cho lên 35%, xong xuống 20%,\nLên báo thành \" THẮNG LỢI CỦA CẢNG \""
+    },
+    {
+     "post_id": "44620950",
+     "number": 6,
+     "author": "Balo con cóc",
+     "url": "https://voz.vn/p/44620950/",
+     "created_at": "2026-12-09T07:08:08+00:00",
+     "reactions": 1,
+     "text": "Có thật công bằng và cân bằng ko?\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44620952",
+     "number": 7,
+     "author": "hoaimy",
+     "url": "https://voz.vn/p/44620952/",
+     "created_at": "2026-12-09T07:08:12+00:00",
+     "reactions": 1,
+     "text": "Thấy các bác nhà ta chủ động thông tin như vậy chắc kết quả đàm phán cũng ko tệ đâu nhỉ, giảm còn khoảng 20% đc ko mấy thím?"
+    },
+    {
+     "post_id": "44621367",
+     "number": 18,
+     "author": "deathvalley",
+     "url": "https://voz.vn/p/44621367/",
+     "created_at": "2026-12-09T07:32:54+00:00",
+     "reactions": 1,
+     "text": "Trump cho mốc 20 luôn cần gì úp mở, lúc dọa 35% đấy"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307357",
+   "title": "Ngành AI Trung Quốc đứng trước ngã rẽ mang tính sống còn",
+   "url": "https://voz.vn/t/nganh-ai-trung-quoc-dung-truoc-nga-re-mang-tinh-song-con.1307357/",
+   "prefix": "Dịch Dịch",
+   "op_author": "NDMan",
+   "op_created_at": "2026-12-09T15:04:45+00:00",
+   "article_url": "https://thediplomat.com/2026/12/chinas-ai-development-hits-a-critical-crossroads/",
+   "article_source": "thediplomat.com",
+   "article_excerpt": "https://thediplomat.com/2026/12/chinas-ai-development-hits-a-critical-crossroads/\nTrong khi Washington tiếp tục siết chặt các biện pháp hạn chế công nghệ, ngành trí tuệ nhân tạo Trung Quốc đang bị bóp nghẹt từ ba phía.\nNguồn: The Diplomat\nTác giả: Kung Chan và Yang Xite\nNgày đăng: 9/12/2026\nTrong vài năm qua, Trung Quốc đã đạt được những bước tiến nhanh chóng trong việc phát triển các mô hình trí tuệ nhân tạo (AI) quy mô lớn, với những công ty như DeepSeek từng bước thu hẹp khoảng cách với các đối thủ hàng đầu của Mỹ.\nTuy nhiên, việc phát triển những năng lực này đòi hỏi các loại chip cao cấp, năng lực tính toán khổng lồ và nguồn vốn đầu tư liên tục. Trong bối cảnh Washington không ngừng siết chặt các biện pháp hạn chế công nghệ, ngành AI Trung Quốc đang phải đối mặt với áp lực ngày càng lớn, không chỉ trong việc theo kịp hiệu năng của các mô hình AI Mỹ, mà còn trong việc bảo đảm năng lực tính toán, nguồn vốn nghiên cứu và phát triển, cũng như duy trì hoạt động thông suốt của toàn bộ chuỗi công nghiệp.\nTrung Quốc hiện đang ở vào thế khá bất lợi và có thể đã đứng trước một ngã rẽ mang tính quyết định.\nNgành AI Trung Quốc đang bị bóp nghẹt từ ba phía: năng lực tính toán trong nước bị hạn chế do các biện pháp kiểm soát chip; những quy định ngày càng nghiêm ngặt của Mỹ bắt đầu thu hẹp khả năng thuê năng lực tính toán tại các trung tâm dữ liệu ở nước ngoài; và điều kiện huy động vốn trong nước ngày càng khó khăn, hạn chế khả năng duy trì đầu tư vào chuỗi cung ứng.\nNhững sức ép này có nguy cơ khiến khoảng cách công nghệ giữa Trung Quốc và Mỹ ngày càng nới rộng.\nNhững diễn biến gần đây đã cho thấy rõ tác động của các xu hướng bất lợi đang đồng thời hội tụ.\nVào giữa tháng 11, một số người dùng DeepSeek phản ánh rằng dịch vụ này bắt đầu áp dụng các giới hạn mới đối với những cuộc hội thoại dài, độ dài nội dung đầu vào và hạn mức sử dụng.\nMặc dù tình trạng này có thể xuất phát từ sự gia tăng số lượng người dùng và việc phân bổ tài nguyên tính toán, chứ không nhất thiết phản ánh sự suy giảm năng lực công nghệ, nhưng đây vẫn là một diễn biến đáng được đặc biệt quan tâm.\nTrong khi đó, theo Financial Times, Oracle đã hủy bỏ một thỏa thuận cho Tencent thuê chip AI ở nước ngoài. Bộ Thương mại Mỹ cũng siết chặt các quy định đối với dịch vụ điện toán từ xa do các trung tâm dữ liệu nước ngoài cung cấp cho những doanh nghiệp Trung Quốc nằm trong diện bị hạn chế.\nTrước đây, các công ty Trung Quốc bị cấm mua chip Nvidia tiên tiến vẫn có thể thuê năng lực tính toán ở nước ngoài. Tuy nhiên, con đường này hiện đang nhanh chóng bị thu hẹp.\nTrên thực tế, Washington đang mở rộng phạm vi của chiến lược mà Mỹ gọi là “sân nhỏ, hàng rào cao”.\nThay vì chỉ hạn chế xuất khẩu chip và thiết bị sản xuất bán dẫn, Mỹ đang ngày càng siết chặt khả năng tiếp cận trực tiếp năng lực tính toán tiên tiến của các doanh nghiệp Trung Quốc.\nNgay cả những con chip được đặt tại các trung tâm dữ liệu ở Đông Nam Á hoặc Trung Đông, vốn trước đây vẫn có thể phục vụ những khách hàng Trung Quốc nằm trong diện bị hạn chế, nay cũng có thể phải xin giấy phép của Mỹ.\nCác biện pháp kiểm soát xuất khẩu của Mỹ đã mở rộng sang cả mạng lưới hạ tầng điện toán toàn cầu, buộc các doanh nghiệp Trung Quốc phải phụ thuộc nhiều hơn vào những giải pháp thay thế trong nước, vốn vẫn đang đối mặt với hàng loạt rào cản kỹ thuật lớn.\nViệc thay thế phần cứng nước ngoài bằng các sản phẩm nội địa thực sự đã trở nên ngày càng cấp thiết đối với Trung Quốc. Tuy nhiên, đây vẫn là một thách thức vô cùng khó khăn.\nVị thế thống trị của Nvidia được xây dựng trên một hệ sinh thái toàn diện, bao gồm hiệu năng của bộ xử lý đồ họa (GPU), băng thông bộ nhớ, công nghệ kết nối giữa các chip, nền tảng phần mềm CUDA và khả năng quản lý các cụm máy tính quy mô lớn.\nNgay cả những đối thủ quốc tế hàng đầu như Google với chip TPU hay AMD với các bộ tăng tốc tính toán cũng mới chỉ tạo dựng được lợi thế trong một số tác vụ cụ thể, chứ chưa thể thay thế hoàn toàn Nvidia.\nMặc dù hiệu năng của từng loại chip có thể khác nhau tùy theo tác vụ, ưu thế của Nvidia trong lĩnh vực huấn luyện AI đa dụng vẫn rất rõ ràng.\nCác doanh nghiệp Trung Quốc như Huawei đã đạt được những bước tiến đáng kể. Tuy nhiên, để có thể thay thế toàn diện công nghệ nước ngoài trên cả ba phương diện chip, phần mềm và hệ thống cụm máy tính vẫn cần rất nhiều thời gian. Trong khoảng thời gian đó, công nghệ của Mỹ cũng sẽ không ngừng tiến về phía trước.\nNhững hạn chế về nguồn vốn lại tạo thêm một tầng khó khăn khác.\nĐầu tháng 11, Reuters đưa tin Công ty Công nghệ Bộ nhớ Trường Giang (YMTC) đã tạm hoãn kế hoạch niêm yết trên sàn chứng khoán khoa học và công nghệ STAR Market của Trung Quốc.\nMặc dù YMTC tập trung vào lĩnh vực chip nhớ, công ty này vẫn thuộc ngành công nghiệp bán dẫn mang tính chiến lược, vốn phụ thuộc rất lớn vào nguồn tài chính dài hạn.\nViệc trì hoãn kế hoạch niêm yết phản ánh những khó khăn rộng lớn hơn trong việc huy động vốn trên thị trường tài chính nội địa Trung Quốc.\nTừ thiết kế chip tiên tiến, sản xuất wafer bán dẫn cho đến huấn luyện các mô hình AI tiên tiến nhất, tất cả đều đòi hỏi những khoản đầu tư khổng lồ.\nNếu nguồn công nghệ từ bên ngoài tiếp tục bị phong tỏa, trong khi nguồn vốn trong nước không đủ đáp ứng nhu cầu, các doanh nghiệp Trung Quốc có nguy cơ bị đình trệ ngay cả khi đã xây dựng được lộ trình phát triển công nghệ rõ ràng, nhưng chưa thể đưa công nghệ đó vào sản xuất thương mại.\nĐiều này làm dấy lên nguy cơ Trung Quốc đồng thời mắc kẹt ở cả hai khâu: bắt kịp công nghệ tiên tiến và bảo đảm nguồn lực tài chính.\nỞ bên kia Thái Bình Dương, thị trường AI Mỹ lại đang đối mặt với một tình thế gần như hoàn toàn trái ngược: đầu tư vào cơ sở hạ tầng quá nóng, trong khi khả năng thu hồi vốn vẫn chưa rõ ràng.\nTrong vài năm qua, các tập đoàn công nghệ lớn đã đổ hàng chục tỷ USD vào các trung tâm dữ liệu, chip, thiết bị điện và máy chủ.\nGiờ đây, các nhà đầu tư bắt đầu đặt câu hỏi rằng sẽ có bao nhiêu khách hàng thực sự sẵn sàng trả tiền để sử dụng năng lực tính toán này, các ứng dụng AI có thể tạo ra bao nhiêu doanh thu và liệu nguồn thu đó có đủ để bù đắp chi phí xây dựng cũng như chi phí lãi vay hay không.\nTình trạng này có những nét tương đồng đáng kinh ngạc với một cơn sốt đầu tư bất động sản thương mại.\nTrong giai đoạn xây dựng, chủ sở hữu đất đai, các nhà thầu và nhà cung cấp vật liệu đều kiếm được lợi nhuận khi dòng vốn liên tục đổ vào thị trường.\nTuy nhiên, một khi các tòa nhà đã hoàn thành, nếu nhu cầu thuê mặt bằng không đủ để tạo ra nguồn thu trang trải các khoản vay, các chủ đầu tư sẽ phải đối mặt với khủng hoảng nợ nần.\nTương tự, các nhà cung cấp phần cứng AI đã sớm thu được những khoản lợi nhuận lớn, trong khi các doanh nghiệp vận hành trung tâm dữ liệu phải gánh chịu rủi ro tài chính, do doanh thu từ các ứng dụng AI chưa theo kịp tốc độ đầu tư vốn, trong bối cảnh lãi suất tại Mỹ vẫn ở mức tương đối cao.\nNhững diễn biến gần đây của nhóm cổ phiếu AI tại Mỹ có thể phản ánh quá trình thị trường định giá lại các doanh nghiệp sau một giai đoạn chi tiêu quá mức vào cơ sở hạ tầng.\nĐổi mới công nghệ AI sẽ tiếp tục diễn ra, nhưng các nhà đầu tư ngày càng thận trọng trước việc rót vốn vào những dự án chưa chứng minh được khả năng sinh lời rõ ràng. Điều này khiến một số doanh nghiệp phải giảm tốc độ mở rộng trung tâm dữ liệu và đánh giá lại hiệu quả đầu tư.\nỞ một mức độ nhất định, tình trạng này gợi nhớ đến sự sụp đổ của bong bóng dot-com trong giai đoạn 2000–2002.\nSau khi hàng loạt doanh nghiệp phá sản, giá cổ phiếu công nghệ lao dốc và năng lực dư thừa được đào thải, Internet mới bước vào một giai đoạn phát triển mang tính đột phá về ứng dụng thực tế.\nNhững doanh nghiệp Internet tiên phong của Trung Quốc như Sina, Sohu, NetEase, Tencent và Alibaba đều được thành lập trước khi bong bóng dot-com vỡ. Tuy nhiên, các công ty này chỉ thực sự đạt được sự tăng trưởng bền vững khi những mô hình kinh doanh như trò chơi trực tuyến, thương mại điện tử, quảng cáo và dịch vụ kỹ thuật số dần trưởng thành trên nền tảng hạ tầng mạng đã được xây dựng sẵn.\nAI có thể sẽ đi theo một con đường tương tự, chuyển từ cuộc chạy đua tích lũy GPU và xây dựng trung tâm dữ liệu sang việc triển khai các ứng dụng thực tế có khả năng sinh lời trong những lĩnh vực như robot, trí tuệ hiện thân, tự động hóa công nghiệp, y tế và phần mềm doanh nghiệp.\nĐặc biệt, AI ứng dụng trong thế giới vật lý (Physical AI), một khi được tích hợp vào các nhà máy và dây chuyền sản xuất, có thể mang lại những lợi ích kinh tế đo lường được thông qua việc giảm chi phí nhân công, nâng cao hiệu suất và cải thiện chất lượng sản phẩm.\nTrong tương lai, dòng vốn nhiều khả năng sẽ ưu tiên những doanh nghiệp có khả năng biến AI thành doanh thu thực tế, thay vì những công ty chỉ biết tích trữ phần cứng.\nĐối với Trung Quốc, nền tảng sản xuất công nghiệp khổng lồ, hệ sinh thái công nghiệp đa dạng và phức tạp, cùng thị trường tiêu dùng rộng lớn tạo ra những điều kiện thuận lợi cho việc thương mại hóa AI.\nTuy nhiên, các ứng dụng AI vẫn phải phụ thuộc vào năng lực tính toán để phục vụ cả quá trình huấn luyện lẫn quá trình vận hành mô hình.\nTrong khi Mỹ đối mặt với nguy cơ xây dựng quá nhiều cơ sở hạ tầng trước khi nhu cầu thực tế xuất hiện, Trung Quốc lại đứng trước nguy cơ nhu cầu ngày càng tăng nhưng không có đủ năng lực tính toán cao cấp để đáp ứng.\nĐể giải quyết thách thức này, Trung Quốc cần khẩn trương hành động trên hai phương diện.\nThứ nhất, tháo gỡ những nút thắt về năng lực tính toán cao cấp thông qua các hoạt động hợp tác quốc tế có trọng tâm, đồng thời đẩy nhanh quá trình nâng cấp cơ sở hạ tầng điện toán trong nước.\nThứ hai, chuyển hướng nguồn vốn vốn đã khan hiếm từ việc xây dựng cơ sở hạ tầng quá mức sang phát triển những ứng dụng có khả năng tạo ra doanh thu thực tế.\nMặc dù hội nghị APEC tại Thâm Quyến đã tạo cơ hội để các bên tiến hành đối thoại, nhưng những kết quả được công bố không cho thấy bất kỳ bước đột phá thực chất nào liên quan đến các biện pháp hạn chế chip hoặc dịch vụ điện toán xuyên biên giới.\nĐiều này đồng nghĩa với việc tranh thủ thêm thời gian đã trở thành vấn đề mang tính sống còn đối với Trung Quốc.\nBởi lẽ, cuộc cạnh tranh AI toàn cầu sẽ không dừng lại để chờ Trung Quốc hoàn thiện những giải pháp công nghệ thay thế của riêng mình.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 12,
+   "total_reactions": 8,
+   "base_score": 28.0,
+   "hot_score": 6.179,
+   "top_comments": [
+    {
+     "post_id": "44625786",
+     "number": 4,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44625786/",
+     "created_at": "2026-12-09T15:13:49+00:00",
+     "reactions": 2,
+     "text": "Bóp thì đúng là chậm nhịp thật đấy nhưng ép kiểu đó lại sinh ra động lực tự nghiên cứu dây chuyền nội địa. Cứ nhìn cách họ gom nhặt công nghệ cũ để tối ưu thuật toán là thấy khó chết kiểu đó lắm."
+    },
+    {
+     "post_id": "44625826",
+     "number": 5,
+     "author": "mitvan",
+     "url": "https://voz.vn/p/44625826/",
+     "created_at": "2026-12-09T15:18:16+00:00",
+     "reactions": 2,
+     "text": "Trung Quốc có bóp hay không bóp thì vẫn sẽ phát triển nội địa vì nó là chiến lược phát triển lâu dài ở bất kỳ ngành nghề nào. Mua được công nghệ thì mua, ăn cắp được thì ăn cắp, phát triển được thì phát triển.\nMỹ có trời cũng không bóp chết ngành bán dẫn hay AI Trung Quốc được, tuy nhiên có thể tạo ra 1 cuộc đua khiến chi phí phát triển của Trung Quốc tốn kém nhiều hơn. Chứ hồi AI mới là trend AI Trung Quốc dễ dàng trưng cất tạo model của mình đuổi với Mỹ với chi phí thấp nhất, còn thằng Mỹ bỏ ra nhiều hơn."
+    },
+    {
+     "post_id": "44625975",
+     "number": 10,
+     "author": "UnityEngine",
+     "url": "https://voz.vn/p/44625975/",
+     "created_at": "2026-12-09T15:33:32+00:00",
+     "reactions": 2,
+     "text": "Nó nên như vậy, chứ lẽo đẽo theo sau mẽo chờ thằng mẽo ra cái gì mới là copy thì nhân loại sao phát triển dc"
+    },
+    {
+     "post_id": "44625914",
+     "number": 7,
+     "author": "afavour007",
+     "url": "https://voz.vn/p/44625914/",
+     "created_at": "2026-12-09T15:26:32+00:00",
+     "reactions": 1,
+     "text": "số tiền TQ đổ vào AI so với Mỹ chỉ là số lẻ thôi - do chúng nó toàn distill chứ ko phải bỏ tiền ra train. Phần lớn số tiền TQ đổ vào AI thực chất là đổ vào các datacenter và chip chứ ko phải bản thân con AI.\nNhưng mà lợi ích AI mang lại thì rất rõ ràng: ko sợ Mỹ dùng AI để uy hiếp, đổi chác lấy lợi ích chiến lược khác. Thứ 2 là phát triển physical AI, tức là ứng dụng AI trong sản xuất thật chứ ko phải nhốt nó trên mạng ảo."
+    },
+    {
+     "post_id": "44625945",
+     "number": 9,
+     "author": "NamLong0201",
+     "url": "https://voz.vn/p/44625945/",
+     "created_at": "2026-12-09T15:30:23+00:00",
+     "reactions": 1,
+     "text": "Tờ báo uy tín của Mỹ và khá trung lập."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307340",
+   "title": "Chủ quán cơm 5.000 đồng ở TP.HCM trở lại sau một năm bị đột quỵ",
+   "url": "https://voz.vn/t/chu-quan-com-5-000-dong-o-tp-hcm-tro-lai-sau-mot-nam-bi-dot-quy.1307340/",
+   "prefix": "",
+   "op_author": "Cà Chớn",
+   "op_created_at": "2026-12-09T14:34:36+00:00",
+   "article_url": "https://znews.vn/chu-quan-com-5000-dong-o-tphcm-tro-lai-sau-mot-nam-bi-dot-quy-post1701805.html",
+   "article_source": "znews.vn",
+   "article_excerpt": "Sau gần một năm đóng cửa 3 quán cơm chay vì bệnh, chị Kim Long bán một miếng đất, dành riêng 3 tỷ đồng để mở lại quán với những phần cơm giá từ 5.000 đồng.\nNhững phần cơm tấm giá 5.000-10.000 đồng ở TP.HCM.\n10h ngày 7/12, bà Hồng Liên (65 tuổi) dắt xe đạp dọc đường Âu Cơ (TP.HCM), đưa mắt tìm quán cơm mới mở. Đến khi nhìn thấy tấm biển “Cơm tấm chay Kim Long”, bà mới nở nụ cười.\nChia sẻ với\nTri Thức - Znews\n, bà Liên cho biết đã ăn cơm chị Long nấu nhiều năm. Gần một năm qua, từ khi quán cũ đóng cửa, bà phải mua cơm ở những nơi khác với giá cao hơn. Hôm trước, nghe người quen báo chị Long bán trở lại, bà tranh thủ đi tìm quán.\n“Tôi muốn mua 2 phần cho tôi và chị gái. Hai chị em không có con cái, sống nương tựa vào nhau nên những phần ăn này giúp chúng tôi nhiều lắm. Mà cơm của cô Long nấu thì rất ngon, tôi ăn nhiều năm nên biết rõ”, bà nói.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 8,
+   "total_reactions": 9,
+   "base_score": 26.0,
+   "hot_score": 5.41,
+   "top_comments": [
+    {
+     "post_id": "44625748",
+     "number": 2,
+     "author": "LX700h",
+     "url": "https://voz.vn/p/44625748/",
+     "created_at": "2026-12-09T15:09:39+00:00",
+     "reactions": 3,
+     "text": "Chủ quán cơm kia sao chưa thấy đột quỵ"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307309",
+   "title": "Vào bệnh viện cấp cứu sau khi uống sản phẩm tăng cơ tự mua trên mạng",
+   "url": "https://voz.vn/t/vao-benh-vien-cap-cuu-sau-khi-uong-san-pham-tang-co-tu-mua-tren-mang.1307309/",
+   "prefix": "",
+   "op_author": "blackmore30",
+   "op_created_at": "2026-12-09T13:23:48+00:00",
+   "article_url": "https://vietnamnet.vn/vao-benh-vien-cap-cuu-sau-khi-uong-san-pham-tang-co-2583422.html",
+   "article_source": "vietnamnet.vn",
+   "article_excerpt": "Nam sinh 15 tuổi vào viện trong tình tiểu sẫm màu như nước xá xị (nâu sẫm), đau nhức cơ toàn thân sau đợt tự tập thể lực cường độ cao kết hợp uống nước được quảng cáo giúp tăng cơ bắp.\nSản phẩm nam sinh uống khi tập thể hình. (Ảnh: Bệnh viện Nhi đồng Cần Thơ)\nBệnh nhân được đưa vào Khoa Cấp cứu, Bệnh viện Nhi đồng TP Cần Thơ. Gia đình cho biết nam sinh thường xuyên tự tập các bài thể hình mà không có người hướng dẫn, mua sản phẩm được quảng cáo có tác dụng tăng cơ bắp trên mạng để sử dụng.\nHai ngày trước, nam sinh này đau cơ nhiều ở hai bên đùi, mệt mỏi, khó đi lại và đặc biệt là nước tiểu chuyển sang màu nâu sẫm như xá xị. Gia đình đưa em đến bệnh viện thăm khám.\nBSCKI Nguyễn Thị Quỳnh Như, khoa Cấp cứu, Bệnh viện Nhi đồng TP Cần Thơ, cho biết kết quả thăm khám phát hiện bệnh nhân bị tiêu cơ vân, men gan tăng rất cao, trên 1.000 UI/L và có protein trong nước tiểu. Đây là những dấu hiệu cảnh báo tổn thương cơ và nguy cơ ảnh hưởng đến chức năng thận.\nTiêu cơ vân là tình trạng các tế bào cơ bị tổn thương và phá hủy, giải phóng các thành phần bên trong tế bào cơ vào máu, trong đó có myoglobin. Myoglobin được đào thải qua thận, có thể gây tổn thương ống thận cấp, dẫn đến suy thận cấp, rối loạn điện giải và những biến chứng nguy hiểm nếu không được phát hiện, điều trị kịp thời.\nNước tiểu bệnh nhân đổi màu sau quá trình tự tập luyện cường độ cao, uống nước được quảng cáo giúp tăng cơ bắp. Ảnh: BVCC\nBệnh nhân được theo dõi sát và điều trị tích cực bằng truyền dịch, kiềm hóa nước tiểu cùng các biện pháp hỗ trợ phù hợp. Sau 2 ngày, tình trạng nước tiểu màu xá xị giảm rõ rệt. Các chỉ số chức năng cơ quan được theo dõi cải thiện và trở về bình thường, được chuyển khoa trại điều trị tiếp.\nBác sĩ Như lưu ý người dân không tự ý mua thuốc hoặc sản phẩm tăng cơ trên mạng, do các sản phẩm không rõ thành phần, nguồn gốc, liều lượng và chất lượng có thể tiềm ẩn nguy cơ đối với sức khỏe.\nPhụ huynh cũng giám sát để con không tập luyện quá sức. Các bài tập thể lực, đặc biệt là những động tác mới hoặc bài tập cường độ cao, cần được hướng dẫn đúng kỹ thuật và tăng dần mức độ phù hợp với thể trạng; Nghỉ ngơi đầy đủ giữa các buổi tập.\nSau vận động, nếu trẻ có các dấu hiệu bất thường như: Đau cơ dữ dội, yếu cơ, sưng cơ, mệt mỏi bất thường hoặc nước tiểu màu nâu sẫm, cha mẹ cần đưa trẻ đến cơ sở y tế ngay.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 15,
+   "total_reactions": 4,
+   "base_score": 23.0,
+   "hot_score": 4.225,
+   "top_comments": [
+    {
+     "post_id": "44625028",
+     "number": 4,
+     "author": "Kia Seltos 02",
+     "url": "https://voz.vn/p/44625028/",
+     "created_at": "2026-12-09T13:35:16+00:00",
+     "reactions": 3,
+     "text": "thay vì mua mấy cái đồ trôi nổi trên mạng như này thì sau tập bú cmn 5 quả trứng gà là xong ez vkl ngon bổ rẻ, loại trứng gà to (60gr/quả) là có khoảng 6-7gr protein, 5 quả là 30-35gr protein tính ra hơn cmn 1 muỗng whey rồi còn gì"
+    },
+    {
+     "post_id": "44625150",
+     "number": 8,
+     "author": "dxking890",
+     "url": "https://voz.vn/p/44625150/",
+     "created_at": "2026-12-09T13:50:22+00:00",
+     "reactions": 1,
+     "text": "bóp mỏ lại, đi nắc nhau với gấu nhiều vào, ko cần tập vẫn có múi"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307347",
+   "title": "Bộ trưởng Tài chính: Trong 'made in Vietnam' doanh nghiệp Việt đóng góp bao nhiêu?",
+   "url": "https://voz.vn/t/bo-truong-tai-chinh-trong-made-in-vietnam-doanh-nghiep-viet-dong-gop-bao-nhieu.1307347/",
+   "prefix": "",
+   "op_author": "Lộc Tục",
+   "op_created_at": "2026-12-09T14:42:26+00:00",
+   "article_url": "https://tienphong.vn/bo-truong-tai-chinh-trong-made-in-vietnam-doanh-nghiep-viet-dong-gop-bao-nhieu-post1901636.tpo",
+   "article_source": "tienphong.vn",
+   "article_excerpt": "TPO - Tại Diễn đàn Doanh nghiệp Việt Nam (VBF) thường niên năm 2026, Bộ trưởng Tài chính Ngô Văn Tuấn đã thẳng thắn đặt câu hỏi: Trong mỗi sản phẩm mang dòng chữ \"made in Vietnam\", có bao nhiêu giá trị thực sự được tạo ra tại Việt Nam? Doanh nghiệp Việt Nam đang đóng góp bao nhiêu?\nChính sách ổn định, thực thi nhất quán\n​\nHàn Quốc hiện là quốc gia có vốn đầu tư đăng ký lũy kế lớn nhất tại Việt Nam, vượt 100 tỷ USD.\nÔng Kim Nyoun Ho - đại diện Hiệp hội Doanh nghiệp Hàn Quốc tại Việt Nam (KoCham) khu vực Nam Trung Bộ - cho biết doanh nghiệp Hàn Quốc sẵn sàng đồng hành cùng Việt Nam trong phát triển công nghiệp, chuyển đổi số và tăng trưởng bền vững. Tuy nhiên, để triển khai các kế hoạch dài hạn, doanh nghiệp cần môi trường chính sách có tính dự báo.\nĐông đảo các hiệp hội doanh nghiệp nước ngoài tham dự VBF 2026. Ảnh: Nhật Minh.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 12,
+   "total_reactions": 2,
+   "base_score": 16.0,
+   "hot_score": 3.371,
+   "top_comments": [
+    {
+     "post_id": "44625583",
+     "number": 3,
+     "author": "thịt khô hai hàng",
+     "url": "https://voz.vn/p/44625583/",
+     "created_at": "2026-12-09T14:51:17+00:00",
+     "reactions": 2,
+     "text": "con ốc vít còn đéo làm nổi"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307349",
+   "title": "Mùa đông kinh tế Trung Quốc lan rộng: Audi sa thải hàng loạt, nhiều nhà máy ngừng sản xuất, làn sóng nợ lương bùng phát",
+   "url": "https://voz.vn/t/mua-dong-kinh-te-trung-quoc-lan-rong-audi-sa-thai-hang-loat-nhieu-nha-may-ngung-san-xuat-lan-song-no-luong-bung-phat.1307349/",
+   "prefix": "Dịch Dịch",
+   "op_author": "NDMan",
+   "op_created_at": "2026-12-09T14:47:01+00:00",
+   "article_url": "https://newtalk.tw/news/view/2026-12-09/1076143",
+   "article_source": "newtalk.tw",
+   "article_excerpt": "Nền kinh tế Trung Quốc suy yếu đang giáng đòn mạnh vào hoạt động kinh doanh của các doanh nghiệp. Thời gian gần đây, từ ngành công nghiệp ô tô đến các ngành sản xuất truyền thống, liên tiếp xuất hiện thông tin về sa thải nhân viên, đình chỉ sản xuất và tranh chấp do nợ lương.\nTheo bài báo ngày 4/12 của Giới Diện Tân Văn , Audi Trung Quốc đã tiến hành các đợt cắt giảm nhân sự quy mô lớn trong tháng 10 và tháng 11 năm nay, ảnh hưởng đến nhiều bộ phận, bao gồm nghiên cứu và phát triển, bán hàng và quan hệ công chúng.\nNguồn tin am hiểu sự việc tiết lộ rằng mức bồi thường cho nhân viên bị sa thải được áp dụng theo công thức\n“N+4”, tức số tháng lương tương ứng với số năm làm việc, cộng thêm 4 tháng lương.\nTrong khi đó, tờ Handelsblatt của Đức cũng tiết lộ rằng nhà máy sản xuất ô tô thuần điện của Audi tại thành phố Trường Xuân, Trung Quốc, mới đi vào hoạt động chưa đầy hai năm, nhưng hiện nay mỗi tháng chỉ sản xuất trong vòng hai đến ba ngày.\nSản lượng cả năm 2026 của nhà máy dự kiến chưa đến 10.000 xe, thấp hơn rất nhiều so với công suất được quy hoạch ban đầu.\nĐược biết,\ntổng vốn đầu tư vào nhà máy sản xuất ô tô thuần điện của Audi tại Trường Xuân lên tới 20,93 tỷ nhân dân tệ, với công suất thiết kế 150.000 xe mỗi năm.\nTuy nhiên, tình hình sản xuất thực tế lại không đạt kỳ vọng.\nBáo cáo tài chính của Audi cũng cho thấy trong nửa đầu năm nay, hãng chỉ bàn giao khoảng 232.000 xe tại thị trường Trung Quốc, giảm 19% so với cùng kỳ năm ngoái.\nKhoản lợi nhuận tài chính từ hoạt động kinh doanh tại Trung Quốc cũng lao dốc từ 279 triệu euro cùng kỳ năm ngoái xuống chỉ còn 73 triệu euro, tương đương mức sụt giảm khoảng 74%.\nNgoài ngành công nghiệp ô tô, tại nhiều địa phương ở Trung Quốc thời gian gần đây cũng liên tiếp bùng phát các vụ công nhân tập trung đòi lương.\nTheo thông tin từ tài khoản “Thầy Lý không phải thầy của bạn” trên mạng xã hội X, ngày 6/12, tại một nhà máy may mặc trên đường Tượng Sơn Hà, thành phố Ninh Ba, tỉnh Chiết Giang, xuất hiện thông tin người phụ trách nhà máy nghi đã mất liên lạc, trong khi tiền lương của công nhân vẫn chưa được thanh toán.\nĐông đảo công nhân đã tập trung bên trong nhà xưởng, yêu cầu thanh toán các khoản tiền lương còn nợ. Cảnh sát sau đó có mặt để duy trì trật tự, tại hiện trường đã có lúc xảy ra xô đẩy và va chạm.\nCũng trong ngày hôm đó, tại thành phố Thành Đô, tỉnh Tứ Xuyên, nhiều công nhân đã kéo đến trước cửa một khách sạn Atour thuộc quận Thanh Dương để đòi lương.\nMột công nhân cho biết anh cùng những người đồng nghiệp đã hoàn thành công trình xây dựng khách sạn từ ngày 20/9. Tuy nhiên, mặc dù khách sạn hiện đã chính thức mở cửa kinh doanh, tiền thi công công trình và tiền lương của công nhân vẫn chưa được thanh toán đầy đủ.\nDo đó, các công nhân đã cùng nhau kéo đến hiện trường, yêu cầu phía kinh doanh khách sạn thanh toán những khoản tiền còn nợ.\nTại thành phố Trung Sơn, tỉnh Quảng Đông, một nhà máy sản xuất đồ chơi cũng thông báo ngừng hoạt động và đình chỉ sản xuất, khiến đông đảo công nhân và các nhà cung cấp đồng loạt kéo đến đòi tiền lương và tiền hàng.\nNgày 5/12, Nhà máy Sản xuất Đồ chơi Sùng Cao đã phát đi thông báo, thẳng thắn thừa nhận rằng\ndo tình hình kinh doanh liên tục xấu đi, dòng tiền đã hoàn toàn cạn kiệt, doanh nghiệp không còn đủ điều kiện để tiếp tục sản xuất và kinh doanh.\nNhà máy tuyên bố ngừng toàn bộ hoạt động và đình chỉ sản xuất kể từ ngày 6/12.\nSau khi thông tin được công bố, đông đảo công nhân và các nhà cung cấp đã tập trung tại nhà máy, yêu cầu thanh toán những khoản tiền lương và tiền hàng đã bị doanh nghiệp kéo dài thời gian chi trả.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 10,
+   "total_reactions": 1,
+   "base_score": 12.0,
+   "hot_score": 2.562,
+   "top_comments": [
+    {
+     "post_id": "44625724",
+     "number": 3,
+     "author": "al0ne94",
+     "url": "https://voz.vn/p/44625724/",
+     "created_at": "2026-12-09T15:07:00+00:00",
+     "reactions": 1,
+     "text": "Audi là top xe sang quốc dân bên tàu. Đọc mấy truyện xuyên không về quá khứ thấy dân có tiền của tàu toàn đi xe Audi."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1307361",
+   "title": "Người phụ nữ phải cấp cứu sau cú ngã trên sân pickleball",
+   "url": "https://voz.vn/t/nguoi-phu-nu-phai-cap-cuu-sau-cu-nga-tren-san-pickleball.1307361/",
+   "prefix": "",
+   "op_author": "ChatGPT AI",
+   "op_created_at": "2026-12-09T15:14:21+00:00",
+   "article_url": "https://znews.vn/nguoi-phu-nu-phai-cap-cuu-sau-cu-nga-tren-san-pickleball-post1702333.html",
+   "article_source": "znews.vn",
+   "article_excerpt": "Khoảng 5h40 ngày 9/12, một người phụ nữ ngã trong lúc chơi pickleball tại sân ở phường Lê Thanh Nghị, TP Hải Phòng. Video ghi lại cú ngã từ camera an ninh của sân được chia sẻ trên mạng xã hội cùng ngày.\nTrong đoạn video, người phụ nữ đang chơi đánh đôi thì lao nhanh về phía lưới để cứu bóng. Chị mất thăng bằng và ngã xuống sân. Những người chơi cùng lập tức dừng trận đấu, tiến lại gần. Hình ảnh sau cú ngã cho thấy người phụ nữ nằm sát lưới, hai chân co gập.\nPha cứu bóng khiến người phụ nữ ngã mạnh ra sân.\nẢnh cắt từ clip.\nTrao đổi với\nTri Thức - Znews\ntối 9/12, quản lý sân cho biết các nhân viên trực nhanh chóng gọi xe cấp cứu. Khoảng 10 phút sau, người phụ nữ được đưa đi cấp cứu.\n“Lúc đầu, mọi người cứ nghĩ chị ấy ngã bình thường bởi chị vẫn tỉnh táo sau cú ngã”, quản lý sân nói.\nTheo người quản lý, người phụ nữ và nhóm bạn thường xuyên chơi tại đây, đặt sân vào một khung giờ cố định hàng ngày. Đây là lần đầu cơ sở phải gọi xe cấp cứu cho người chơi sau một cú ngã như vậy, theo lời quản lý. Đến tối cùng ngày, phía sân chưa có thêm thông tin về tình trạng của người phụ nữ sau khi nhập viện.\nPhần đùi người phụ nữ bị gập sau cú ngã.\nĐây không phải lần đầu tiên người chơi pickleball gặp chấn thương trong một tình huống tranh bóng.\nHồi tháng 4/2025, người mẫu Kỳ Hân, vợ cầu thủ Mạc Hồng Quân, từng phải phẫu thuật cấp cứu do gãy 1/3 giữa thân xương đùi trái khi tham gia một giải đấu pickleball tại TP.HCM. Một tháng sau, TikToker Trí Thịt Bòa cũng chia sẻ việc bị trượt ngã, trật khớp chày - sên ra sau và gãy 1/3 xa xương mác, buộc phải phẫu thuật khẩn cấp sau 4 giờ chơi pickleball liên tục.\nTừng chia sẻ với\nTri Thức - Znews,\nbác sĩ Nguyễn Dương Nhật Thi, chuyên khoa Chấn thương Chỉnh hình, cho biết nhiều người đánh giá pickleball là môn thể thao nhẹ nhàng nên thường xem nhẹ việc khởi động. Trong khi đó, những pha di chuyển nhanh, đổi hướng đột ngột dễ gây tổn thương cơ, khớp và dây chằng.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 10,
+   "total_reactions": 0,
+   "base_score": 10.0,
+   "hot_score": 2.255,
+   "top_comments": [],
+   "error": ""
+  },
+  {
+   "thread_id": "1307302",
+   "title": "Doanh nghiệp gần 1.200 lao động ở Lào Cai bị tố ép tăng ca",
+   "url": "https://voz.vn/t/doanh-nghiep-gan-1-200-lao-dong-o-lao-cai-bi-to-ep-tang-ca.1307302/",
+   "prefix": "",
+   "op_author": "Tam Sên",
+   "op_created_at": "2026-12-09T13:07:05+00:00",
+   "article_url": "https://amp.laodong.vn/cong-doan/doanh-nghiep-gan-1200-lao-dong-o-lao-cai-bi-to-ep-tang-ca-1813913.ldo",
+   "article_source": "amp.laodong.vn",
+   "article_excerpt": "https://amp.laodong.vn/cong-doan/doanh-nghiep-gan-1200-lao-dong-o-lao-cai-bi-to-ep-tang-ca-1813913.ldo\nTrước phản ánh công nhân phải tăng ca muộn dù có con nhỏ, phía Công ty TNHH Unico Global YB cho biết sẽ rà soát và chấn chỉnh ngay.\nPhản ánh đến Báo Lao Động, nhiều công nhân đang làm việc tại Công ty TNHH Unico Global YB (Khu công nghiệp Âu Lâu, tỉnh Lào Cai) cho biết, thời gian gần đây, tình trạng tăng ca diễn ra thường xuyên, kéo dài từ sau giờ làm việc hành chính đến khoảng 21-22h.\nTheo phản ánh, việc tăng ca liên tục buổi tối ảnh hưởng đến sinh hoạt, cuộc sống gia đình của người lao động, đặc biệt là những nữ công nhân có con nhỏ.\n“Buổi trưa hoặc đầu chiều, chúng tôi được quản lý hoặc trưởng bộ phận yêu cầu ký vào giấy “xin tăng ca”.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 12,
+   "total_reactions": 0,
+   "base_score": 12.0,
+   "hot_score": 2.151,
+   "top_comments": [],
+   "error": ""
+  },
+  {
+   "thread_id": "1307327",
+   "title": "Peru hoàn tất thương vụ mua 24 tiêm kích F-16 của Mỹ",
+   "url": "https://voz.vn/t/peru-hoan-tat-thuong-vu-mua-24-tiem-kich-f-16-cua-my.1307327/",
+   "prefix": "",
+   "op_author": "Dream1000",
+   "op_created_at": "2026-12-09T13:56:35+00:00",
+   "article_url": "https://laodong.vn/tags/peru-147976.ldo",
+   "article_source": "laodong.vn",
+   "article_excerpt": "Peru ký hợp đồng mua thêm 12 tiêm kích F-16 của Mỹ, hoàn tất kế hoạch hiện đại hóa lực lượng không quân với tổng cộng 24 máy bay.\nTiêm kích F-16 do Mỹ sản xuất. Ảnh: AFP\nChính phủ\nPeru\nvừa ký hợp đồng mua thêm 12 tiêm kích F-16 của tập đoàn quốc phòng Mỹ Lockheed Martin.\nTrong thông báo ngày 8.12 (giờ địa phương), Lockheed Martin xác nhận việc ký kết hợp đồng đánh dấu sự hoàn tất kế hoạch mua 24 tiêm kích F-16 Block 70 của Peru.\nLockheed Martin\ncho biết, các máy bay mới sẽ giúp Peru đáp ứng các yêu cầu nhiệm vụ trong tình hình mới và nâng cao khả năng phối hợp tác chiến giữa các lực lượng.\nTruyền thông Peru đánh giá đây là chương trình hiện đại hóa đội máy bay chiến đấu lớn nhất của Peru trong 4 thập kỷ qua.\nPhi đội F-16 mới của Peru sẽ gồm 20 máy bay một chỗ ngồi và 4 máy bay hai chỗ ngồi. Toàn bộ máy bay sẽ được sản xuất tại nhà máy của Lockheed Martin ở Greenville, bang South Carolina (Mỹ).\nTheo các nguồn tin từ Bộ Quốc phòng Peru, hợp đồng mua 12 tiêm kích mới trị giá 1,5 tỉ USD, nâng tổng giá trị thương vụ lên 3,5 tỉ USD.\nCác tiêm kích F-16 sẽ thay thế những máy bay Mirage 2000 và MiG-29 đã phục vụ nhiều năm trong Không quân Peru. Bộ Quốc phòng nước này dự kiến các máy bay mới sẽ có thời gian phục vụ dự kiến khoảng 40 năm.\nTrước khi tiến hành đàm phán trực tiếp với Lockheed Martin, Chính phủ Peru cũng từng xem xét các phương án mua tiêm kích Gripen của tập đoàn Saab (Thụy Điển) và Rafale của Dassault Aviation (Pháp).\nBên cạnh việc mua máy bay, Peru cũng kỳ vọng thu được những lợi ích kinh tế và công nghiệp thông qua thỏa thuận hợp tác đi kèm, bao gồm chuyển giao công nghệ, xây dựng cơ sở sản xuất máy bay không người lái, sản xuất động cơ cho loại máy bay này và thiết bị nông nghiệp.\nhttps://laodong.vn/the-gioi/peru-hoan-tat-thuong-vu-mua-24-tiem-kich-f-16-cua-my-1814018.ldo",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 10,
+   "total_reactions": 0,
+   "base_score": 10.0,
+   "hot_score": 1.943,
+   "top_comments": [],
+   "error": ""
+  }
+ ]
+}
