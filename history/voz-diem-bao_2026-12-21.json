@@ -1,0 +1,2498 @@
+{
+ "source": "https://voz.vn/f/diem-bao.33/",
+ "scraped_at": "2026-12-21T16:51:40.601962+07:00",
+ "weights": {
+  "W_REPLY": 1.0,
+  "W_UNG": 2.0,
+  "GRAVITY": 0.8,
+  "AGE_OFFSET_H": 6.0
+ },
+ "threads": [
+  {
+   "thread_id": "1311848",
+   "title": "Nhà sáng lập TSMC tuyên bố toàn cầu hóa ngành chip đã chết! Mỹ cấm bán máy quang khắc cho Trung Quốc, đến máy hỏng cũng không cho sửa",
+   "url": "https://voz.vn/t/nha-sang-lap-tsmc-tuyen-bo-toan-cau-hoa-nganh-chip-da-chet-my-cam-ban-may-quang-khac-cho-trung-quoc-den-may-hong-cung-khong-cho-sua.1311848/",
+   "prefix": "Dịch Dịch",
+   "op_author": "NDMan",
+   "op_created_at": "2026-12-21T06:20:48+00:00",
+   "article_url": "https://news.mydrivers.com/1/1174/1174020.htm",
+   "article_source": "news.mydrivers.com",
+   "article_excerpt": "Mới đây, trong cuộc phỏng vấn với chương trình podcast IdeaCast của Tạp chí Kinh doanh Harvard (Harvard Business Review), ông Trương Trung Mưu (Morris Chang), nhà sáng lập Tập đoàn Sản xuất chất bán dẫn Đài Loan (TSMC), đã thẳng thắn tuyên bố rằng\n“Toàn cầu hóa đã chết”.\nKhi ông đưa ra nhận định này cách đây 4 năm, một số nhà kinh tế học vẫn lên tiếng phản bác. Đến nay, quan điểm ấy đã nhận được sự đồng thuận rộng rãi trong ngành bán dẫn.\nTuy nhiên, cần phân biệt rõ hai vấn đề. Bản thân ông Trương Trung Mưu đề cập đến việc dịch chuyển năng lực sản xuất ra nước ngoài và sự thoái trào của mô hình phân công sản xuất trên phạm vi toàn cầu. Trong khi đó, việc siết chặt kiểm soát máy quang khắc và thúc đẩy nội địa hóa thiết bị là những diễn biến thực tế của ngành bắt nguồn từ xu hướng này.\nMỹ từng bước siết chặt nguồn cung thiết bị sản xuất chip cho Trung Quốc​\nTrong lĩnh vực bán dẫn, quá trình chia tách chuỗi cung ứng toàn cầu đang tác động trực tiếp đến một trong những khâu khó làm chủ nhất về công nghệ, đó là thiết bị sản xuất chip.\nKể từ năm 2019, các giấy phép xuất khẩu máy quang khắc cực tím bước sóng cực ngắn (EUV) tiên tiến nhất sang Trung Quốc đã không còn được phê duyệt. Điều này khiến các nhà máy sản xuất wafer của Trung Quốc không thể tiếp cận thiết bị cốt lõi để phát triển những quy trình chế tạo chip tiên tiến.\nCác biện pháp hạn chế sau đó liên tục được mở rộng.\nNăm 2023\n, những dòng máy quang khắc cực tím sâu (DUV) sử dụng công nghệ nhúng tiên tiến nhất bị đưa vào diện phải xin giấy phép xuất khẩu.\nNăm 2024\n, ngay cả dịch vụ sửa chữa và bảo dưỡng những thiết bị đang được sử dụng tại Trung Quốc cũng bị hạn chế.\nNăm 2025\n, phạm vi kiểm soát tiếp tục được mở rộng sang các thiết bị đo lường và kiểm tra trong quá trình sản xuất chip.\nTheo thống kê của một số tổ chức trong ngành, tính đến hết quý I/2026, các nhà máy sản xuất wafer tại Trung Quốc đã nhập khẩu tổng cộng khoảng 343 máy quang khắc DUV nhúng.\nTrong số đó, khoảng 270 máy thuộc dòng NXT:1980i đời cũ, có thể hỗ trợ sản xuất chip theo tiến trình 7 nm.\nĐáng chú ý, các điều khoản kiểm soát mà phía Mỹ đang đề xuất còn nhắm tới cả hoạt động sửa chữa, hiệu chuẩn, chẩn đoán sự cố và cập nhật phần mềm cho những thiết bị đã được lắp đặt tại Trung Quốc.\nMáy quang khắc vẫn là điểm yếu lớn nhất của ngành bán dẫn Trung Quốc​\nTiến độ thay thế thiết bị nhập khẩu bằng sản phẩm nội địa của Trung Quốc có sự chênh lệch rất lớn giữa các công đoạn sản xuất.\nỞ những khâu như khắc vật liệu, lắng đọng màng mỏng, đánh bóng hóa cơ học (CMP) và làm sạch wafer, thiết bị nội địa đã được đưa vào sử dụng hàng loạt trên các dây chuyền sản xuất chip theo những tiến trình đã hoàn thiện và phổ biến.\nSản phẩm của các doanh nghiệp như Bắc Phương Hoa Sáng (NAURA), Trung Vi (AMEC), Thác Kinh (Piotech) và Thịnh Mỹ (ACM Research) đã được vận hành trên các dây chuyền sản xuất thực tế trong nhiều năm.\nTuy nhiên, quang khắc vẫn là điểm yếu lớn nhất, với tỷ lệ nội địa hóa chỉ khoảng 18%.\nCác mẫu máy quang khắc có khả năng sản xuất hàng loạt mà Công ty Thiết bị Vi điện tử Thượng Hải (SMEE) công khai giới thiệu đến nay vẫn chủ yếu là dòng máy quang khắc khô sử dụng laser KrF.\nĐối với máy quang khắc nhúng sử dụng laser ArF, Trung Quốc vẫn chưa có mẫu máy nào được sản xuất hàng loạt. Riêng lĩnh vực máy quang khắc EUV thì vẫn hoàn toàn bỏ trống.\nXét trên toàn bộ nhóm thiết bị phục vụ công đoạn chế tạo chip trên tấm wafer, tỷ lệ nội địa hóa của Trung Quốc đang tăng dần qua từng năm.\nNăm\nTỷ lệ nội địa hóa​\n2024\n16%​\n2025\n21%​\n2026 (dự kiến)\n26%​\nDù vậy, trong các công đoạn quang khắc, phủ và hiện hình chất cản quang, cũng như kiểm tra chất lượng, Trung Quốc vẫn còn khoảng cách rất lớn so với trình độ công nghệ tiên tiến trên thế giới.\nTừ có thể thay thế hàng nhập khẩu đến buộc phải tự chủ​\nTrong 9 tháng đầu năm 2026, tổng kim ngạch nhập khẩu thiết bị sản xuất bán dẫn của Trung Quốc giảm 5,8% so với cùng kỳ năm trước.\nTrong đó, nhập khẩu thiết bị quang khắc sụt giảm mạnh do nguồn cung bị hạn chế. Tình trạng này buộc các doanh nghiệp Trung Quốc phải đẩy nhanh quá trình kiểm nghiệm, đánh giá và đưa thiết bị nội địa vào dây chuyền sản xuất.\nTrong ngắn hạn, Trung Quốc vẫn đang gặp những nút thắt lớn về thiết bị cao cấp, vật liệu và phần mềm tự động hóa thiết kế điện tử (EDA). Việc làm chủ các tiến trình sản xuất chip tiên tiến sẽ còn đòi hỏi một thời gian dài.\nCác biện pháp hạn chế từ bên ngoài ngày càng siết chặt cũng đang buộc chuỗi cung ứng trong nước phải chuyển từ trạng thái\n“có thể lựa chọn sản phẩm nội địa để thay thế hàng nhập khẩu” sang “bắt buộc phải tự chủ”.\nToàn cầu hóa thực chất vẫn tồn tại, nhưng trọng tâm đã chuyển từ tối ưu hóa chi phí sang ưu tiên bảo đảm an ninh chuỗi cung ứng.\nMáy quang khắc là rào cản mà ngành bán dẫn Trung Quốc không thể né tránh. Trước mắt, ngành chip nước này chỉ có thể củng cố chỗ đứng ở các tiến trình sản xuất phổ biến, sau đó từng bước vượt qua những trở ngại về tiến trình tiên tiến, thiết bị và vật liệu sản xuất chip.",
+   "status": "ok",
+   "pages_scanned": 8,
+   "replies": 142,
+   "total_reactions": 377,
+   "base_score": 896.0,
+   "hot_score": 147.663,
+   "top_comments": [
+    {
+     "post_id": "44746846",
+     "number": 4,
+     "author": "kieng63",
+     "url": "https://voz.vn/p/44746846/",
+     "created_at": "2026-12-21T06:26:18+00:00",
+     "reactions": 171,
+     "text": "Khoái mua đồ độc quyền giá trên mây hả cháu. Chắc còn đang ăn bám,chứ người trân trọng đồng tiền thì ko thể vậy được."
+    },
+    {
+     "post_id": "44746811",
+     "number": 2,
+     "author": "biboss321",
+     "url": "https://voz.vn/p/44746811/",
+     "created_at": "2026-12-21T06:23:57+00:00",
+     "reactions": 3,
+     "text": "Thế là xong, chính thức vỡ mõm tàu cẩu. Sắp sửa không còn chip \"made in china\" nữa rồi."
+    },
+    {
+     "post_id": "44746839",
+     "number": 3,
+     "author": "hatranbeclin",
+     "url": "https://voz.vn/p/44746839/",
+     "created_at": "2026-12-21T06:25:34+00:00",
+     "reactions": 3,
+     "text": "Mẽo nó đấm cẩu nghiệt ngã thật. Bóp nguồn cung dầu thô giá rẻ từ Iran và Venezulla, đánh thẳng vào huyết mạch nguyên liệu sản xuất, giờ đến máy sản xuất nó cũng bóp luôn. Cẩu đợt này đúng nghĩa đái ra máu."
+    },
+    {
+     "post_id": "44746864",
+     "number": 6,
+     "author": "biboss321",
+     "url": "https://voz.vn/p/44746864/",
+     "created_at": "2026-12-21T06:27:25+00:00",
+     "reactions": 3,
+     "text": "Ngu si. Tàu cẩu không sản xuất thì có thằng khác sản xuất.\nChip với RAM mày đang xài toàn là của Hàn và Đài Loan sản xuất đấy cu cháu.\nTừ năm ngoái tới năm nay cu cháu biết mấy chục FAB, mấy trăm cái máy quang khắc mới đang được lắp ráp khắp nơi từ Mỹ tới Nhật, Hàn Quốc, Đông Nam Á không?"
+    },
+    {
+     "post_id": "44746887",
+     "number": 7,
+     "author": "kieng63",
+     "url": "https://voz.vn/p/44746887/",
+     "created_at": "2026-12-21T06:28:22+00:00",
+     "reactions": 3,
+     "text": "Ờ... Ngó qua cái giá tụi nó bán so với tàu nó bán đi hãy chém."
+    },
+    {
+     "post_id": "44746933",
+     "number": 9,
+     "author": "biboss321",
+     "url": "https://voz.vn/p/44746933/",
+     "created_at": "2026-12-21T06:31:20+00:00",
+     "reactions": 3,
+     "text": "Thằng đần. Mày xem RAM của bố tàu cẩu của mày đang bán còn đắt hơn RAM Korea kia kìa."
+    },
+    {
+     "post_id": "44746941",
+     "number": 10,
+     "author": "OLP",
+     "url": "https://voz.vn/p/44746941/",
+     "created_at": "2026-12-21T06:31:42+00:00",
+     "reactions": 3,
+     "text": "Nhưng mà ý anh kia là con chip là cốt lõi mà không có phải đi mua lại hoặc bị hạn chế thì lúc đó mấy đồ thành phẩm tq tăng giá cũng đúng mà. Một món đó đâu phải chỉ có con chip không."
+    },
+    {
+     "post_id": "44746943",
+     "number": 11,
+     "author": "toi20",
+     "url": "https://voz.vn/p/44746943/",
+     "created_at": "2026-12-21T06:31:57+00:00",
+     "reactions": 3,
+     "text": "Cố mà vùng vẫy, Tàu nó lên top 1 chỉ còn vấn đề thời gian (chưa tới nửa thế kỷ). Mấy thg bẩn tính giờ lòi hết đuôi. Cố vùng vẫy đi"
+    },
+    {
+     "post_id": "44746969",
+     "number": 12,
+     "author": "UnityEngine",
+     "url": "https://voz.vn/p/44746969/",
+     "created_at": "2026-12-21T06:34:13+00:00",
+     "reactions": 3,
+     "text": "Gớm, trước giờ kể cả khi chưa sốt AI như giờ ng ta cũng tranh nhau mua ssd ram các hãng HQ và ĐL chứ hàng tàu có vị quái gì. Cầm tiền triệu mà tiếc vài trăm mua ram ssd tàu thì chỉ có đồ khùng"
+    },
+    {
+     "post_id": "44746974",
+     "number": 13,
+     "author": "biboss321",
+     "url": "https://voz.vn/p/44746974/",
+     "created_at": "2026-12-21T06:34:21+00:00",
+     "reactions": 3,
+     "text": "Thì các doanh nghiệp tàu cẩu mới đang phải tháo chạy sang các nước Đông Nam Á đó anh. Mục đích của Mỹ nó đánh là vậy mà. Khiến dân tàu cẩu thất nghiệp đầy đường."
+    },
+    {
+     "post_id": "44746992",
+     "number": 14,
+     "author": "kieng63",
+     "url": "https://voz.vn/p/44746992/",
+     "created_at": "2026-12-21T06:35:23+00:00",
+     "reactions": 3,
+     "text": "Chính vì tụi tây lông chơi éo đẹp,éo bán máy, éo bão dưỡng nên giá phải cao...ngu dữ vậy mày.\nTrên thế giới này chỉ có tàu nó làm giá rẻ so với tây lông. Khổ nỗi tây lông sợ bị tụt hậu mất lợi ích nên mới chơi chiêu rào cản thương mại mà chính nó từng chê chửi đòi tự do thương mại toàn cầu không rào cản."
+    },
+    {
+     "post_id": "44747032",
+     "number": 15,
+     "author": "biboss321",
+     "url": "https://voz.vn/p/44747032/",
+     "created_at": "2026-12-21T06:38:48+00:00",
+     "reactions": 3,
+     "text": "Lại cái văn ngu của đám dư luận viên tàu cẩu. Tàu cẩu đéo làm được hàng giá rẻ thì sẽ có nước khác làm. Chính là đám doanh nghiệp tàu cẩu đang phải tháo chạy sang VN mở nhà máy đó. Và nó vẫn là hàng rẻ của công ty tàu nhưng gắn cái mác \"made in Việt Nam\".\nChỉ có tàu cẩu nhà mày chết thôi mày ơi. Còn thế giới vẫn dùng hàng giá rẻ thoải mái."
+    },
+    {
+     "post_id": "44747236",
+     "number": 17,
+     "author": "trongthuc",
+     "url": "https://voz.vn/p/44747236/",
+     "created_at": "2026-12-21T06:50:57+00:00",
+     "reactions": 3,
+     "text": "Chó chê mèo lắm lông,\nTầu khựa nó cũng khác gì bọn Tây lông đâu. Thứ gì nó độc quyền thì nó cũng tìm cách cấm đoán/hạn chế đối thủ, tăng giá sản phẩm để kiếm lời. Mấy con phone Tầu là ví dụ điển hình nhất. Chơi chó, thay đổi luật chơi khiến hàng loạt sản phẩm nước ngoài ko cạnh tranh nổi ở thị trường đại lục.\nCấm đoán hạn chế Nhật lùn tiếp cận đất hiếm,\nTạo danh sách list các mặt hàng công nghiệp lưỡng dụng, hạn chế 1 số nước mua bán (máy xúc đào hầm...). Trong ngành oto điện cũng thế, Tầu cũng giống như phương Tây đẻ ra hàng loạt quy định hạn chế/cấm các nước tiếp cận."
+    },
+    {
+     "post_id": "44747245",
+     "number": 18,
+     "author": "NightStaker",
+     "url": "https://voz.vn/p/44747245/",
+     "created_at": "2026-12-21T06:52:00+00:00",
+     "reactions": 3,
+     "text": "DUV tháo ra còn lắp lại kô nổi thì lấy đâu ra EUV.\nMà cũng kô cần 15 năm nữa. 5 năm nữa thôi các nhà máy sản xuất chip mọc lên như nấm ở các nước khác đã thay thế mẹ nó tàu khựa rồi."
+    },
+    {
+     "post_id": "44747279",
+     "number": 19,
+     "author": "khaccanh",
+     "url": "https://voz.vn/p/44747279/",
+     "created_at": "2026-12-21T06:53:50+00:00",
+     "reactions": 3,
+     "text": "giá điẹn Philippines cao gấp 3 lần VN kìa, mày xem chủ nó là ai.\nmày nhìn giá Huawei chưa mà kêu rẻ"
+    },
+    {
+     "post_id": "44747294",
+     "number": 20,
+     "author": "al0ne94",
+     "url": "https://voz.vn/p/44747294/",
+     "created_at": "2026-12-21T06:54:23+00:00",
+     "reactions": 3,
+     "text": "Mấy ông chủ tàu vả mõm dư luận viên cẩu không trượt phát nào.\nDư luận viên cẩu vừa bô lô bô loa chỉ có tàu sản xuất hàng giá rẻ chưa được 5 giây thì mấy sếp tàu đã vả cho lệch mõm rồi tếch ngay sang xứ khác mở nhà máy kiếm tiền."
+    },
+    {
+     "post_id": "44747320",
+     "number": 21,
+     "author": "trongthuc",
+     "url": "https://voz.vn/p/44747320/",
+     "created_at": "2026-12-21T06:55:44+00:00",
+     "reactions": 3,
+     "text": "chuẩn chỉnh phải là \"Toàn cầu hoá ngành chip đã loại bỏ Trung quốc\""
+    },
+    {
+     "post_id": "44747415",
+     "number": 24,
+     "author": "NightStaker",
+     "url": "https://voz.vn/p/44747415/",
+     "created_at": "2026-12-21T07:01:36+00:00",
+     "reactions": 3,
+     "text": "Chuẩn 100%. Vẫn toàn cầu hóa, vẫn hàng giá rẻ. Chỉ là kô có tàu cẩu.\nToàn cầu hóa mới thì trung tâm sản xuất sẽ là Đông Nam Â, Ấn Độ,."
+    },
+    {
+     "post_id": "44747514",
+     "number": 26,
+     "author": "StoneCold166",
+     "url": "https://voz.vn/p/44747514/",
+     "created_at": "2026-12-21T07:07:09+00:00",
+     "reactions": 3,
+     "text": "Chơi đẹp con c*c gì ở đây vậy ?\nMáy của nó, bản quyền công nghệ của nó, thứ nhất nó muốn bán cho ai là việc của nó. Thứ hai, đó là có thằng ngu nào bán công nghệ của mình cho cái bọn chơi bẩn, trộm cắp, đạo nhái công nghệ, được chính phủ trợ giá không ?\nMáy và công nghệ đó Mỹ, Hà Lan vẫn bán cho đủ loại khách hàng trên thế giới, trong đó có cả đối thủ của các hãng chip Mỹ, chỉ riêng Tàu cẩu là k được mua. Chúng mày phải tự hỏi bản thân đã chơi trò bẩn thế nào để tư bản phương tây nó tẩy chay chứ"
+    },
+    {
+     "post_id": "44747520",
+     "number": 28,
+     "author": "biboss321",
+     "url": "https://voz.vn/p/44747520/",
+     "created_at": "2026-12-21T07:07:23+00:00",
+     "reactions": 3,
+     "text": "Tàu cẩu là thằng culi tính phản chủ nên bị đấm là đúng rồi còn gì nữa."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311689",
+   "title": "Hộ kinh doanh nghỉ bán từ 15 ngày không thông báo có thể bị phạt tới 10 triệu đồng",
+   "url": "https://voz.vn/t/ho-kinh-doanh-nghi-ban-tu-15-ngay-khong-thong-bao-co-the-bi-phat-toi-10-trieu-dong.1311689/",
+   "prefix": "",
+   "op_author": "Cơ Phượng Châu",
+   "op_created_at": "2026-12-20T15:53:41+00:00",
+   "article_url": "https://laodong.vn/kinh-doanh/ho-kinh-doanh-nghi-ban-tu-15-ngay-khong-thong-bao-co-the-bi-phat-toi-10-trieu-dong-1819918.ldo",
+   "article_source": "laodong.vn",
+   "article_excerpt": "https://laodong.vn/kinh-doanh/ho-ki...-co-the-bi-phat-toi-10-trieu-dong-1819918.ldo\nHộ kinh doanh dự định tạm nghỉ bán dịp cuối năm cần lưu ý thời gian làm thủ tục đăng ký để tránh nguy cơ bị xử phạt hàng triệu đồng.\nHộ kinh doanh tạm ngừng hoạt động từ 15 ngày trở lên phải thực hiện thủ tục đăng ký theo quy định. Ảnh: Hải Nguyễn.\nCuối năm, vì kinh doanh không hiệu quả, có việc gia đình hoặc muốn sửa sang cửa hàng, một số hộ kinh doanh có thể lựa chọn tạm nghỉ bán một thời gian trước khi hoạt động trở lại.\nTuy nhiên, nếu thời gian tạm ngừng kinh doanh kéo dài từ 15 ngày trở lên, chủ hộ cần thực hiện thủ tục đăng ký theo quy định.\nNghỉ bán bao lâu phải thông báo?\nTheo khoản 1 Điều 103 Nghị định 168/2025/NĐ-CP về đăng ký doanh nghiệp, trường hợp hộ kinh doanh tạm ngừng kinh doanh từ 15 ngày trở lên phải gửi hồ sơ đăng ký đến cơ quan đăng ký kinh doanh cấp xã chậm nhất 3 ngày làm việc trước ngày tạm ngừng kinh doanh.\nNhư vậy, với trường hợp tạm ngừng kinh doanh dưới 15 ngày, hộ kinh doanh chưa thuộc diện phải thực hiện thủ tục đăng ký tạm ngừng theo quy định này.\nVí dụ, một hộ kinh doanh dự định tạm nghỉ bán từ ngày 25.12.2026 đến hết ngày 8.1.2027 để sửa chữa cửa hàng. Tổng thời gian tạm ngừng kinh doanh là 15 ngày, do đó, chủ hộ phải thực hiện thủ tục đăng ký dù thời gian nghỉ bán nằm ở hai năm khác nhau.\nHồ sơ đăng ký gồm giấy đề nghị đăng ký tạm ngừng kinh doanh, tiếp tục kinh doanh trước thời hạn đã đăng ký.\nTrong thời hạn 1 ngày làm việc kể từ khi nhận được hồ sơ hợp lệ, cơ quan đăng ký kinh doanh cấp xã cấp giấy xác nhận cho hộ kinh doanh.\nTình trạng pháp lý của hộ kinh doanh cũng được cập nhật sang trạng thái tạm ngừng kinh doanh trên cơ sở dữ liệu về đăng ký hộ kinh doanh.\nNghỉ bán không thông báo có thể bị phạt tới 10 triệu đồng\nTheo điểm c khoản 1 Điều 63 Nghị định 122/2021/NĐ-CP quy định về xử phạt vi phạm hành chính trong lĩnh vực kế hoạch và đầu tư, hành vi tạm ngừng kinh doanh nhưng không gửi thông báo bằng văn bản cho cơ quan đăng ký kinh doanh theo quy định có thể bị phạt tiền từ 5-10 triệu đồng.",
+   "status": "ok",
+   "pages_scanned": 19,
+   "replies": 374,
+   "total_reactions": 551,
+   "base_score": 1476.0,
+   "hot_score": 116.109,
+   "top_comments": [
+    {
+     "post_id": "44740178",
+     "number": 2,
+     "author": "thuoclajet",
+     "url": "https://voz.vn/p/44740178/",
+     "created_at": "2026-12-20T15:54:51+00:00",
+     "reactions": 3,
+     "text": "CMM"
+    },
+    {
+     "post_id": "44740185",
+     "number": 3,
+     "author": "saotroi",
+     "url": "https://voz.vn/p/44740185/",
+     "created_at": "2026-12-20T15:55:25+00:00",
+     "reactions": 3,
+     "text": "Vậy hộ kinh doanh là kinh doanh tự do hay hình thức gì."
+    },
+    {
+     "post_id": "44740210",
+     "number": 4,
+     "author": "Art.Never",
+     "url": "https://voz.vn/p/44740210/",
+     "created_at": "2026-12-20T15:57:30+00:00",
+     "reactions": 3,
+     "text": "CLGT? Nói vậy nếu lập HKD trong 15 ngày ko phát sinh hóa đơn thì ăn phạt à?"
+    },
+    {
+     "post_id": "44740224",
+     "number": 5,
+     "author": "Chiên Xù",
+     "url": "https://voz.vn/p/44740224/",
+     "created_at": "2026-12-20T15:59:44+00:00",
+     "reactions": 3,
+     "text": "Đù vậy ko khai báo mà đóng cửa đi du lịch về có khi sạt nghiệp đóng cửa thật luôn"
+    },
+    {
+     "post_id": "44740237",
+     "number": 6,
+     "author": "comebackzz",
+     "url": "https://voz.vn/p/44740237/",
+     "created_at": "2026-12-20T16:01:53+00:00",
+     "reactions": 3,
+     "text": "Sướng trợn mắt"
+    },
+    {
+     "post_id": "44740243",
+     "number": 7,
+     "author": "kira1214",
+     "url": "https://voz.vn/p/44740243/",
+     "created_at": "2026-12-20T16:02:42+00:00",
+     "reactions": 3,
+     "text": "Thấy nhức nhức cái đầu, các bác cho em hỏi, em cũng đăng kí hộ kinh doanh mà không có hoá đơn có sao không nhỉ, làm cái tài khoản ngân hàng mà chưa chuyển vào đồng nào."
+    },
+    {
+     "post_id": "44740258",
+     "number": 8,
+     "author": "Nhaemcotivi",
+     "url": "https://voz.vn/p/44740258/",
+     "created_at": "2026-12-20T16:04:57+00:00",
+     "reactions": 3,
+     "text": "Vâng, vẫn như thường lệ, xuất sắc"
+    },
+    {
+     "post_id": "44740265",
+     "number": 9,
+     "author": "randymarsh",
+     "url": "https://voz.vn/p/44740265/",
+     "created_at": "2026-12-20T16:06:19+00:00",
+     "reactions": 3,
+     "text": "Kỷ nguyên t rex ta đi ko gì cản nổi"
+    },
+    {
+     "post_id": "44740270",
+     "number": 10,
+     "author": "Raybanglass",
+     "url": "https://voz.vn/p/44740270/",
+     "created_at": "2026-12-20T16:06:45+00:00",
+     "reactions": 3,
+     "text": "But why phạt"
+    },
+    {
+     "post_id": "44740273",
+     "number": 11,
+     "author": "dennisjack",
+     "url": "https://voz.vn/p/44740273/",
+     "created_at": "2026-12-20T16:07:11+00:00",
+     "reactions": 3,
+     "text": "Lại tính bóp cổ rồi thả ra nữa à"
+    },
+    {
+     "post_id": "44740277",
+     "number": 12,
+     "author": "Hoàng Tử Diana",
+     "url": "https://voz.vn/p/44740277/",
+     "created_at": "2026-12-20T16:07:21+00:00",
+     "reactions": 3,
+     "text": "Tố cáo hàng quán nghỉ kinh doanh lâu ngày thì Tố lên đâu hở Cán Bộ.\nCó được thưởng ko."
+    },
+    {
+     "post_id": "44740290",
+     "number": 14,
+     "author": "Monte Cristo",
+     "url": "https://voz.vn/p/44740290/",
+     "created_at": "2026-12-20T16:09:20+00:00",
+     "reactions": 3,
+     "text": "bữa t nói thời 3x làm ăn coi vậy chứ vẫn dễ hơn, vẫn kiếm được đồng ra đồng vào, bà con kiều bào về ko bị hốt, tiền có mất giá nhưng ko đến nổi lãi suất cực đoan, lên mạng vẫn có thể xàm lol chủ chính phửi được mà nhiều thằng gạch tao lắm."
+    },
+    {
+     "post_id": "44740291",
+     "number": 15,
+     "author": "betong_ximang",
+     "url": "https://voz.vn/p/44740291/",
+     "created_at": "2026-12-20T16:09:36+00:00",
+     "reactions": 3,
+     "text": "này thì 10tr doang nghiệp này\n))\nđăng ký đi kìa bà con"
+    },
+    {
+     "post_id": "44740293",
+     "number": 16,
+     "author": "Hoàng Tử Diana",
+     "url": "https://voz.vn/p/44740293/",
+     "created_at": "2026-12-20T16:10:00+00:00",
+     "reactions": 3,
+     "text": "Lách bằng cách cứ 14 ngày đóng cửa thì mở 1 ngày bán rồi lại đóng cửa 14 ngày...cứ như thế"
+    },
+    {
+     "post_id": "44740297",
+     "number": 17,
+     "author": "deluxtimes",
+     "url": "https://voz.vn/p/44740297/",
+     "created_at": "2026-12-20T16:11:05+00:00",
+     "reactions": 3,
+     "text": "Đang lùa aff đăng kí mst. Qua năm biết tay"
+    },
+    {
+     "post_id": "44740313",
+     "number": 18,
+     "author": "kronk",
+     "url": "https://voz.vn/p/44740313/",
+     "created_at": "2026-12-20T16:13:20+00:00",
+     "reactions": 3,
+     "text": "Rồi lỡ tôi bán ế tới nỗi 15 ngày k có đơn hàng mới thì sao?"
+    },
+    {
+     "post_id": "44740315",
+     "number": 19,
+     "author": "174cm",
+     "url": "https://voz.vn/p/44740315/",
+     "created_at": "2026-12-20T16:13:24+00:00",
+     "reactions": 3,
+     "text": "Chỉ biết cười éo biết nên nói gì nữa"
+    },
+    {
+     "post_id": "44740319",
+     "number": 20,
+     "author": "itsumade",
+     "url": "https://voz.vn/p/44740319/",
+     "created_at": "2026-12-20T16:13:43+00:00",
+     "reactions": 3,
+     "text": "ai tứ cố vô thân, nằm thẳng mở cửa tiệm buôn bán vặt kiếm cơm qua ngày ... đùng 1 cái bệnh vô nằm viện 2 tuần về ăn thêm cái bill phạt nữa\nphạt ng ta cũng phải có trường hợp nào đc miễn hay k chứ"
+    },
+    {
+     "post_id": "44740323",
+     "number": 21,
+     "author": "Thanh Niên Thô Kệch",
+     "url": "https://voz.vn/p/44740323/",
+     "created_at": "2026-12-20T16:14:34+00:00",
+     "reactions": 3,
+     "text": "Tưỡn thú chuyên môn bắt bớ, cho ăn dặm vs phạt thì ko có j ngạc nhiên"
+    },
+    {
+     "post_id": "44740330",
+     "number": 24,
+     "author": "Công lý cho gao đỏ",
+     "url": "https://voz.vn/p/44740330/",
+     "created_at": "2026-12-20T16:16:03+00:00",
+     "reactions": 3,
+     "text": "anh so sánh như kiểu so sánh cứt a và cứt b ai bớt thối hơn ấy, trong khi đều là cứt cả"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311890",
+   "title": "Tăng trưởng 11% là mệnh lệnh hành động",
+   "url": "https://voz.vn/t/tang-truong-11-la-menh-lenh-hanh-dong.1311890/",
+   "prefix": "",
+   "op_author": "marsu",
+   "op_created_at": "2026-12-21T07:53:20+00:00",
+   "article_url": "https://daibieunhandan.vn/chu-tich-quoc-hoi-tran-thanh-man-lam-viec-voi-ban-thuong-vu-tinh-uy-lam-dong-tang-truong-11-song-hanh-voi-tien-bo-xa-hoi-la-menh-lenh-hanh-dong-10448510.html",
+   "article_source": "daibieunhandan.vn",
+   "article_excerpt": "Tăng trưởng 11% song hành với tiến bộ xã hội là mệnh lệnh hành động​\nLàm việc với Ban Thường vụ Tỉnh ủy Lâm Đồng, Chủ tịch Quốc hội Trần Thanh Mẫn nhất trí với mục tiêu tăng trưởng 11% song hành với tiến bộ xã hội của tỉnh. Cho rằng, đây là mệnh lệnh hành động, không phải khẩu hiệu, Chủ tịch Quốc hội tin tưởng, Lâm Đồng thực hiện thắng lợi các mục tiêu, nhiệm vụ năm 2027 với chất lượng, hiệu quả cao hơn năm 2026.\nNhư Báo Đại biểu Nhân dân đã đưa tin, chiều nay, 20/12, Chủ tịch Quốc hội Trần Thanh Mẫn đã làm việc với Ban Thường vụ Tỉnh ủy Lâm Đồng về kết quả vận hành mô hình chính quyền địa phương hai cấp, việc triển khai các Nghị quyết của Trung ương Đảng, Quốc hội, việc thực hiện mục tiêu tăng trưởng năm 2026 và kế hoạch phát triển kinh tế - xã hội năm 2027.\n4 trụ cột phát triển nổi trội\nPhát biểu tại cuộc làm việc, Chủ tịch Quốc hội Trần Thanh Mẫn đánh giá cao những nỗ lực của Đảng bộ, chính quyền và Nhân dân tỉnh Lâm Đồng trong năm 2026, nhất là trong kiện toàn tổ chức bộ máy, công tác tổ chức cán bộ, cải cách hành chính và phát triển kinh tế - xã hội.\nChủ tịch Quốc hội Trần Thanh Mẫn phát biểu tại cuộc làm việc\nTrong bối cảnh tình hình thế giới, trong nước còn nhiều khó khăn, Lâm Đồng đạt mức tăng trưởng GRDP 9,39%, cao nhất từ trước đến nay; thu ngân sách khoảng 35.600 tỷ đồng. Tỉnh đã tích cực tháo gỡ khó khăn, vướng mắc cho các dự án tồn đọng, khơi thông nguồn lực đầu tư. Nguồn lực \"đóng băng\" bắt đầu được đánh thức. Tỉnh đã tháo gỡ 323/365 dự án, gần 220 nghìn tỷ; thu hút 91 dự án mới, hơn 188 nghìn tỷ đồng.\nCông tác an sinh xã hội được quan tâm, tỷ lệ hộ nghèo giảm còn 1,91%, tỷ lệ bao phủ bảo hiểm y tế đạt 95,5%; quốc phòng, an ninh được bảo đảm.\nCông tác xây dựng Đảng, hệ thống chính trị, chính quyền, Mặt trận, đoàn thể được quan tâm. Toàn tỉnh hiện có khoảng 130.000 đảng viên.\nChủ tịch Quốc hội Trần Thanh Mẫn phát biểu tại cuộc làm việc\nLâm Đồng đã định hình được những trụ cột phát triển, sớm xây dựng quy hoạch, hiện nay đang trình Chính phủ, chờ phê duyệt, công bố.\n\"Cái lớn nhất là hơn một năm rưỡi qua, chúng ta đã kiện toàn, sắp xếp bộ máy từ tỉnh đến xã, phường; quan tâm xây dựng bộ máy, công tác tổ chức, cán bộ, bồi dưỡng cán bộ, cải cách hành chính. Có thể nói, các đồng chí đã rất cố gắng trong lãnh đạo, chỉ đạo, đạt được con số tăng trưởng trên là nỗ lực rất lớn\", Chủ tịch Quốc hội ghi nhận.\nTheo Chủ tịch Quốc hội, sau hợp nhất, Lâm Đồng hội tụ những lợi thế lớn với ba vùng sinh thái cao nguyên, trung du và duyên hải; sở hữu trọn vẹn chuỗi giá trị từ sản xuất trên cao nguyên, khai thác năng lượng đến xuất khẩu qua cảng biển.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 78,
+   "total_reactions": 81,
+   "base_score": 240.0,
+   "hot_score": 45.501,
+   "top_comments": [
+    {
+     "post_id": "44748317",
+     "number": 2,
+     "author": "Deadmanwonderland",
+     "url": "https://voz.vn/p/44748317/",
+     "created_at": "2026-12-21T07:54:47+00:00",
+     "reactions": 3,
+     "text": "Đã vẽ thì vẽ số to to luôn tí, rén rén từ 10 lên 11% chi cho hôi lông"
+    },
+    {
+     "post_id": "44748338",
+     "number": 6,
+     "author": "Thầy Phán",
+     "url": "https://voz.vn/p/44748338/",
+     "created_at": "2026-12-21T07:56:17+00:00",
+     "reactions": 3,
+     "text": "giờ quay ngược thời gian đc không"
+    },
+    {
+     "post_id": "44748392",
+     "number": 11,
+     "author": "Hoa Ly",
+     "url": "https://voz.vn/p/44748392/",
+     "created_at": "2026-12-21T08:00:15+00:00",
+     "reactions": 3,
+     "text": "sao lại nhìn, tôi thích nghe các bác phát biểu hơn, bác Mẫn phát biểu phải nói là quá mê luôn, nghe mà đã cái tai"
+    },
+    {
+     "post_id": "44748406",
+     "number": 13,
+     "author": "minhladan9x",
+     "url": "https://voz.vn/p/44748406/",
+     "created_at": "2026-12-21T08:01:10+00:00",
+     "reactions": 3,
+     "text": "Tên anh là chính là cái tên tôi kỳ vọng nhất, vậy mà ngã ngựa. Chán đời."
+    },
+    {
+     "post_id": "44748418",
+     "number": 14,
+     "author": "dungnhieuloi2",
+     "url": "https://voz.vn/p/44748418/",
+     "created_at": "2026-12-21T08:02:23+00:00",
+     "reactions": 3,
+     "text": "Hồi mới tập chạy, buổi đầu tôi ép bản thân phải chạy 5km trong 40 phút cho bằng người ta. Thế là trẹo mẹ chân , nghỉ liền 3 tuần mới đỡ"
+    },
+    {
+     "post_id": "44748420",
+     "number": 15,
+     "author": "Thợ sửa tủ lạnh",
+     "url": "https://voz.vn/p/44748420/",
+     "created_at": "2026-12-21T08:02:28+00:00",
+     "reactions": 3,
+     "text": "ai bảo đòi phải là người bắc và có ní nuận"
+    },
+    {
+     "post_id": "44748445",
+     "number": 18,
+     "author": "Phuong Truong Thieu Lam",
+     "url": "https://voz.vn/p/44748445/",
+     "created_at": "2026-12-21T08:04:08+00:00",
+     "reactions": 3,
+     "text": "sv tham quyền cố vị, mở cửa đón giặc ngoại xâm"
+    },
+    {
+     "post_id": "44748472",
+     "number": 19,
+     "author": "Thanh Niên Thô Kệch",
+     "url": "https://voz.vn/p/44748472/",
+     "created_at": "2026-12-21T08:06:10+00:00",
+     "reactions": 3,
+     "text": "Mr White nuôi ong tay áo. Nuôi cáo trong nhà. Giờ ongve trợn mắt suốt ngày"
+    },
+    {
+     "post_id": "44748542",
+     "number": 24,
+     "author": "PvPhamHoangGia",
+     "url": "https://voz.vn/p/44748542/",
+     "created_at": "2026-12-21T08:11:54+00:00",
+     "reactions": 3,
+     "text": "Quản lý nhà nước bằng mệnh lệnh và chế tài hà khắc. Doanh nghiệp nhỏ và tiểu thương thì đập cho khỏi thở, nhưng doanh ngiệp FDI và doanh nghiệp hàng hoá nước ngoài đi vào được thả cửa. Kiều bào thì cho khỏi về nước. Áp đặt hình phạt hà khắc chả những éo mang lại quá nhiều lợi ích mà chỉ mang lại nhiều hệ luỵ. Dân thì hoang mang sợ hãi, người có tâm có tài ko dám nói. Đúng là kỷ nguyên vươn mình."
+    },
+    {
+     "post_id": "44748551",
+     "number": 25,
+     "author": "nguoivetuphudu",
+     "url": "https://voz.vn/p/44748551/",
+     "created_at": "2026-12-21T08:12:27+00:00",
+     "reactions": 3,
+     "text": "2021 tiên đế nghỉ hưu chuyển giao quyền lực dần, buông rèm nhiếp chính là công đức viên mãn rồi\nCố ngồi thêm 3 năm nữa, lao lực quá sức rồi băng hà sớm\nChỉ huy sứ cẩm y vệ nhân lúc triều đình rối ren chiếm quyền đoạt vị, thanh trừng thái tử lẫn tể tương\nGiang sơn xã tắc thế là diệt vong. Than ôi"
+    },
+    {
+     "post_id": "44748659",
+     "number": 36,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44748659/",
+     "created_at": "2026-12-21T08:20:39+00:00",
+     "reactions": 3,
+     "text": "Nói chứ cái người soạn giấy lại chính là chánh VP anh 3 Hưng, còn phó là chị Lanh Thị phương Thâm bmw\nBác Chó có vị thế hôm nay không thiếu công của 2 vị đó\nNên chồng chị lái bmw đâm chết 1 nữ sinh chứ có đâm chết 10 đứa cũng cứ là trắng án thôi"
+    },
+    {
+     "post_id": "44748691",
+     "number": 39,
+     "author": "John117",
+     "url": "https://voz.vn/p/44748691/",
+     "created_at": "2026-12-21T08:23:39+00:00",
+     "reactions": 3,
+     "text": "Ước gì tôi tỉnh dậy và tất cả chỉ là 1 giấc mơ"
+    },
+    {
+     "post_id": "44748715",
+     "number": 41,
+     "author": "luvFany",
+     "url": "https://voz.vn/p/44748715/",
+     "created_at": "2026-12-21T08:26:05+00:00",
+     "reactions": 3,
+     "text": "dàn cú bạn leo lên cao, ai cũng có vết chàm, chủ yếu thằng nào chơi điếm hơn thôi. đòi liêm thì éo có cơ hội mà vào đấu rank"
+    },
+    {
+     "post_id": "44748813",
+     "number": 50,
+     "author": "BigGuy4U",
+     "url": "https://voz.vn/p/44748813/",
+     "created_at": "2026-12-21T08:33:07+00:00",
+     "reactions": 3,
+     "text": "Thượng Hoàng Trần Nghệ Tông và các đại thần Đỗ Tử Bình, Trần Khát Chân, Trần Nguyên Đán tại Hội thề Đồng Cổ năm Quý Dậu 1393, 1 năm trước khi Thượng hoàng băng hà . Ảnh đã được phục chế và lên màu"
+    },
+    {
+     "post_id": "44748833",
+     "number": 51,
+     "author": "ForgotMyPass",
+     "url": "https://voz.vn/p/44748833/",
+     "created_at": "2026-12-21T08:34:24+00:00",
+     "reactions": 3,
+     "text": "Ngày trước từng đề cử 1 người tóc bán bạc khác lên ngồi thay nhưng phe yếu quá không buff lên được, nên đành phải ngồi tiếp thôi chứ lúc đấy mà thành công thì ngồi màn trướng mà chỉ tay trăm dặm rồi. Chủ nhân của câu này này:\n\"\nCơ đồ ta xây dựng 75 năm nay sụp đổ hay không cũng do chúng ta thôi, chẳng phải do kẻ thù đâu. Chẳng ai xâm lược mình, chẳng ai mang máy bay, đại bác đến xâm lược, lật đổ chúng ta đâu. Ta không làm tốt thì tự ta lật đổ ta thôi\n\""
+    },
+    {
+     "post_id": "44748991",
+     "number": 65,
+     "author": "monokuro",
+     "url": "https://voz.vn/p/44748991/",
+     "created_at": "2026-12-21T08:44:43+00:00",
+     "reactions": 3,
+     "text": "Hậu quả với xã hội lâu dài nó còn khủng bố hơn đại nhảy vọt nhiều, VN đang tăng trưởng bằng con số trên giấy, người ta đua xe nhanh thì nâng cấp động cơ, khung xe, tay lái, kèm theo đó là an toàn cũng đi lên theo, còn ta thì vẫn cái xe đó, nhưng tháo hết phanh ra, thay lái xe bằng thằng ngẫn rồi đua...hậu quả nó sẽ kéo dài từ thế này sang thế hệ khác"
+    },
+    {
+     "post_id": "44749015",
+     "number": 67,
+     "author": "huydark94",
+     "url": "https://voz.vn/p/44749015/",
+     "created_at": "2026-12-21T08:46:25+00:00",
+     "reactions": 3,
+     "text": "ko có não thì ngồi im ra KPI cho người có chuyên môn làm còn đỡ. đây lại còn nâng đỡ toàn bọn trung thành nhưng éo có chuyên môn, đụng đâu phá đó, xã hội rối ren. Mặc chém gi.ít tùm lum, vơ vét"
+    },
+    {
+     "post_id": "44749183",
+     "number": 71,
+     "author": "Obi-Wan Kenobi",
+     "url": "https://voz.vn/p/44749183/",
+     "created_at": "2026-12-21T08:57:34+00:00",
+     "reactions": 3,
+     "text": "CHẤN ĐỘNG: Ngay khi chú phỉnh ra mệnh lệnh, nền kinh tế ngay lập tức tăng trưởng 11%"
+    },
+    {
+     "post_id": "44748329",
+     "number": 4,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44748329/",
+     "created_at": "2026-12-21T07:55:25+00:00",
+     "reactions": 2,
+     "text": "Năm 2026 đặt mục tiêu 10% còn chưa đạt sang năm 2027 lên hẳn \"mệnh lệnh\" 11%, đúng là trong cuộc họp thì hô xung phong khí thế nhưng ra thực địa thì điện thiếu, cao tốc chưa thông."
+    },
+    {
+     "post_id": "44748526",
+     "number": 23,
+     "author": "claude.ai",
+     "url": "https://voz.vn/p/44748526/",
+     "created_at": "2026-12-21T08:10:41+00:00",
+     "reactions": 2,
+     "text": "Tư Mã X quá thâm sâu"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311810",
+   "title": "Steam sắp thu thuế ở Việt Nam, liệu có bị gỡ chặn?",
+   "url": "https://voz.vn/t/steam-sap-thu-thue-o-viet-nam-lieu-co-bi-go-chan.1311810/",
+   "prefix": "",
+   "op_author": "Wade Barrett",
+   "op_created_at": "2026-12-21T04:34:47+00:00",
+   "article_url": "https://doisongphapluat.nguoiduatin.vn/steam-sap-thu-thue-o-viet-nam-lieu-co-bi-go-chan-a684804.html",
+   "article_source": "doisongphapluat.nguoiduatin.vn",
+   "article_excerpt": "Bảng thuế trên trang dành cho nhà phát triển của Steam đã có tên Việt Nam, với mức thuế giá trị gia tăng nằm sẵn trong giá bán và có hiệu lực từ đầu năm sau.\nValve vừa thêm Việt Nam vào danh sách các nước mà Steam sẽ thu thuế giá trị gia tăng (GTGT). Trên trang tài liệu dành cho nhà phát triển, Valve ghi mức thuế là 10%, tính gộp vào giá bán và có hiệu lực từ ngày 4/1/2027.\nTrước đó, Việt Nam không có tên trong danh sách các nước Steam đang thu thuế. Từ ngày trên, Valve sẽ tách phần thuế ra khỏi giá game và nộp cho cơ quan thuế, như cách đang làm ở nhiều nước khác. Cùng đợt cập nhật còn có Campuchia (10%, cũng từ 4/1/2027), Albania (21%) và Tajikistan (13%), hai nước này áp dụng từ 1/1/2027.\nBảng thuế của Steam đã có dòng dành cho Việt Nam: 10%, đã gồm trong giá, hiệu lực từ 4/1/2027.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 76,
+   "total_reactions": 47,
+   "base_score": 170.0,
+   "hot_score": 24.444,
+   "top_comments": [
+    {
+     "post_id": "44745674",
+     "number": 2,
+     "author": "Rubik Brain",
+     "url": "https://voz.vn/p/44745674/",
+     "created_at": "2026-12-21T04:42:01+00:00",
+     "reactions": 3,
+     "text": "máy đồng thuế bọ nó tăng giá bán game cho ng dùng vn lên 10% là xong, cũng chẳng mất xu nào. quan trọng là còn đòi kiểm duyệt kho game của nó ko?\nsteam nó chẳng rảnh nhân sự đâu mà kiểm duyệt theo tiêu chí của cú bạn"
+    },
+    {
+     "post_id": "44745765",
+     "number": 3,
+     "author": "cuminalo",
+     "url": "https://voz.vn/p/44745765/",
+     "created_at": "2026-12-21T04:50:39+00:00",
+     "reactions": 3,
+     "text": "Chắc sẽ làm vậy cho khỏe, chứ phần steam nó có tiền tươi tội gì không húp?"
+    },
+    {
+     "post_id": "44745874",
+     "number": 7,
+     "author": "newmoonzz",
+     "url": "https://voz.vn/p/44745874/",
+     "created_at": "2026-12-21T05:00:07+00:00",
+     "reactions": 3,
+     "text": "Kiểm duyệt game by game theo đề xuất của cú bạn với cái kho gần 160k tựa game thì Ops la cho nó khỏe, rách việc.\nNgoại tệ thì ít, sức mua thì kém, đòi hỏi cl.\nĐợi đội dev xứ lừa làm game bắn bỏ mẹ mấy thằng mỹ ngụy rồi ta ban phát văn hóa ra khắp thế giới sau."
+    },
+    {
+     "post_id": "44745903",
+     "number": 8,
+     "author": "TheCat90",
+     "url": "https://voz.vn/p/44745903/",
+     "created_at": "2026-12-21T05:02:27+00:00",
+     "reactions": 3,
+     "text": "giờ tôi sau 30 rồi cũng chả mê game nữa, sau 30 đàn ông là mê tiền mê xe mê địa vị xh, áp lực cơm áo nó tới thì game chả cứu nổi đâu, đừng lấy mấy vài ng cá biệt Faker rồi danh thủ này kia ra... chỉ số hiếm, hoặc nhà tài trợ support, giờ anh có giỏi mà ko có nhà tài trợ thì giàu kiểu gì."
+    },
+    {
+     "post_id": "44745919",
+     "number": 9,
+     "author": "Rubik Brain",
+     "url": "https://voz.vn/p/44745919/",
+     "created_at": "2026-12-21T05:04:29+00:00",
+     "reactions": 3,
+     "text": "tầm nhìn của anh thấp bỏ mẹ"
+    },
+    {
+     "post_id": "44746009",
+     "number": 15,
+     "author": "agree11",
+     "url": "https://voz.vn/p/44746009/",
+     "created_at": "2026-12-21T05:15:06+00:00",
+     "reactions": 3,
+     "text": "Chơi thì hẵng mua fence, đừng như t\nNhìn 1 núi tiền xót vl"
+    },
+    {
+     "post_id": "44746014",
+     "number": 16,
+     "author": "Vinh69",
+     "url": "https://voz.vn/p/44746014/",
+     "created_at": "2026-12-21T05:15:23+00:00",
+     "reactions": 3,
+     "text": "nếu theo tầm nhìn của mấy bác ở trên thì phải ops gần hết game trên steam lun ấy chứ, lúc đấy thì k khác gì tàu, bản steam nội địa éo ai xài, dân nó toàn vpn ra xài bản global"
+    },
+    {
+     "post_id": "44746022",
+     "number": 18,
+     "author": "WTF.MEN",
+     "url": "https://voz.vn/p/44746022/",
+     "created_at": "2026-12-21T05:16:54+00:00",
+     "reactions": 3,
+     "text": "Này là bị Steam chơi rồi"
+    },
+    {
+     "post_id": "44746775",
+     "number": 31,
+     "author": "perrytheplatypus7215",
+     "url": "https://voz.vn/p/44746775/",
+     "created_at": "2026-12-21T06:21:44+00:00",
+     "reactions": 3,
+     "text": "Vụ kiểm duyệt thằng steam nó đẩy cho đội thuần phong mỹ tục xứ vệ. Cú bạn cấp phép con game nào xong thì báo cho gà béo để lên sàn. Phía valve ko cắt ghép cái nào hết, lên sàn đc thì lên, ko thì thôi. Valve ko mất đồng nào, cú bạn có thêm xèng, còn gamer các anh thì ở nc ngoài bọn nó chơi nát hết ra rồi các anh vẫn phải chờ mòn đít để đc chơi game."
+    },
+    {
+     "post_id": "44747100",
+     "number": 33,
+     "author": "hyamal1",
+     "url": "https://voz.vn/p/44747100/",
+     "created_at": "2026-12-21T06:43:34+00:00",
+     "reactions": 3,
+     "text": "nghiện dis nghiện dat thôi, cũng may là nghiện steam chứ k nghiện cờ bạc rượu chè là được rồi."
+    },
+    {
+     "post_id": "44748016",
+     "number": 47,
+     "author": "StoneCold166",
+     "url": "https://voz.vn/p/44748016/",
+     "created_at": "2026-12-21T07:35:53+00:00",
+     "reactions": 3,
+     "text": "Anh lại xem thường độ ngu của bú cạn rồi."
+    },
+    {
+     "post_id": "44747110",
+     "number": 34,
+     "author": "Xephinhkieumy20",
+     "url": "https://voz.vn/p/44747110/",
+     "created_at": "2026-12-21T06:43:57+00:00",
+     "reactions": 2,
+     "text": "cũng muốn dc đóng thuế xây dựng nc nhà lắm, nhưng lỡ sang ủng hộ a Zen có tiền vệ quốc mất rồi"
+    },
+    {
+     "post_id": "44745955",
+     "number": 11,
+     "author": "Chiên Xù",
+     "url": "https://voz.vn/p/44745955/",
+     "created_at": "2026-12-21T05:08:18+00:00",
+     "reactions": 1,
+     "text": "Thu thuế rồi vẫn cấm là ngon luôn"
+    },
+    {
+     "post_id": "44745971",
+     "number": 12,
+     "author": "TheCat90",
+     "url": "https://voz.vn/p/44745971/",
+     "created_at": "2026-12-21T05:10:59+00:00",
+     "reactions": 1,
+     "text": "thấp hay ko tôi ko biết\nnhưng có tiền có tài sản trước rồi nghĩ game gủng là oke rồi\n... từ từ xh nó vã thì nhịn đói nuốt game cũng ko no nổi đâu fen"
+    },
+    {
+     "post_id": "44746106",
+     "number": 23,
+     "author": "NamekchạyExciter",
+     "url": "https://voz.vn/p/44746106/",
+     "created_at": "2026-12-21T05:26:38+00:00",
+     "reactions": 1,
+     "text": "Tụi công ty Valve này còn hiền đấy, cỡ thằng Ford mà làm kiểu này nó về khóc với bố thì ăn đấm chứ giỡn."
+    },
+    {
+     "post_id": "44746119",
+     "number": 24,
+     "author": "Foreveru",
+     "url": "https://voz.vn/p/44746119/",
+     "created_at": "2026-12-21T05:27:40+00:00",
+     "reactions": 1,
+     "text": "Cái ăn lo chưa xong nghĩ gì tới game\nGửi từ OnePlus PKG110 bằng\nVOZVNApp"
+    },
+    {
+     "post_id": "44746403",
+     "number": 27,
+     "author": "mi_tom_hai_trung",
+     "url": "https://voz.vn/p/44746403/",
+     "created_at": "2026-12-21T05:52:11+00:00",
+     "reactions": 1,
+     "text": "Đúng, thuế là phần dễ nhất vì Valve tự cộng vào giá rồi nộp hộ, không cần ai duyệt từng game. Cái khó là khâu khai báo với duyệt nội dung trước phát hành, kho cả trăm nghìn game mà duyệt tay từng con thì mở khoá trên giấy chứ người chơi vẫn đứng ngoài :v"
+    },
+    {
+     "post_id": "44747546",
+     "number": 38,
+     "author": "perrytheplatypus7215",
+     "url": "https://voz.vn/p/44747546/",
+     "created_at": "2026-12-21T07:09:10+00:00",
+     "reactions": 1,
+     "text": "Cần gì phải client riêng, giờ bảo thằng valve treo cái này riêng với acc vina. Game nào cấp phép thì báo nó để nó mở.\nChứ anh nghĩ valve nó ko block đc từng game cho mỗi thị trường à. Mấy game sony sau con helldiver 2 store vn có mua đc kẹc đâu."
+    },
+    {
+     "post_id": "44747634",
+     "number": 42,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44747634/",
+     "created_at": "2026-12-21T07:14:39+00:00",
+     "reactions": 1,
+     "text": "Cứ thấy giảm sâu là tay nhanh hơn não bấm mua cho bằng được, đến lúc nhìn lại thư viện game thì toàn để mốc"
+    },
+    {
+     "post_id": "44747711",
+     "number": 45,
+     "author": "alonewolf_lycan",
+     "url": "https://voz.vn/p/44747711/",
+     "created_at": "2026-12-21T07:19:39+00:00",
+     "reactions": 1,
+     "text": "Giờ lười nên toàn cắm TBH"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311829",
+   "title": "Tạo điều kiện để người dân yên tâm hiến đất",
+   "url": "https://voz.vn/t/tao-dieu-kien-de-nguoi-dan-yen-tam-hien-dat.1311829/",
+   "prefix": "",
+   "op_author": "Trai bao",
+   "op_created_at": "2026-12-21T05:32:26+00:00",
+   "article_url": "https://huengaynay.vn/chinh-tri-xa-hoi/tao-dieu-kien-de-nguoi-dan-yen-tam-hien-dat-173116.html",
+   "article_source": "huengaynay.vn",
+   "article_excerpt": "HNN - Hưởng ứng phong trào “Hiến đất mở đường” do Ủy ban MTTQ Việt Nam thành phố Huế phát động, hàng trăm hộ dân từ đô thị đến miền núi đã tự nguyện lùi hàng rào, tháo dỡ công trình, góp hàng chục nghìn mét vuông đất làm đường giao thông và công trình dân sinh. Từ thực tiễn này, nhiều kiến nghị về kinh phí hỗ trợ tháo dỡ và thủ tục cấp đổi giấy chứng nhận quyền sử dụng đất được đặt ra, đòi hỏi cần sớm có giải pháp tháo gỡ.\nLãnh đạo xã Long Quảng khảo sát các tuyến đường mới thi công.\nNghĩa cử đẹp\nChỉ tính riêng hơn một tháng cao điểm (từ ngày 18/8 đến 25/9/2026), phong trào “Hiến đất mở đường” đã lan tỏa rộng khắp tại 25 xã, phường trên địa bàn thành phố Huế với 312 hộ dân tự nguyện hiến 56.489m² đất để mở rộng giao thông, chỉnh trang đô thị và xây dựng nông thôn mới.\nỞ khu vực miền núi, xã Long Quảng là điểm sáng tiêu biểu khi có 27 hộ gia đình tự nguyện hiến gần 17.000m² đất để mở rộng đường giao thông, nâng cấp Trường Mầm non Thượng Quảng và khắc phục sạt lở tuyến Tỉnh lộ 14B. Riêng tại thôn A Rơng, nhiều hộ sẵn sàng cắt một phần lớn đất ở, đất sản xuất như gia đình ông Phạm Văn Ngứt hiến hơn 6.180m², bà Vương Thị Cam hiến gần 3.770m²… Toàn bộ mặt bằng đã được bà con bàn giao sớm cho đơn vị thi công, tạo diện mạo khang trang cho vùng cao.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 45,
+   "total_reactions": 47,
+   "base_score": 139.0,
+   "hot_score": 21.417,
+   "top_comments": [
+    {
+     "post_id": "44746193",
+     "number": 2,
+     "author": "Ksatriya",
+     "url": "https://voz.vn/p/44746193/",
+     "created_at": "2026-12-21T05:34:10+00:00",
+     "reactions": 3,
+     "text": "Kêu gọi hiến đất 0 đồng\nCách dễ nhất để không làm mà vẫn có ăn"
+    },
+    {
+     "post_id": "44746203",
+     "number": 3,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44746203/",
+     "created_at": "2026-12-21T05:34:49+00:00",
+     "reactions": 3,
+     "text": "Combo trọn gói cho người hảo tâm: Tặng miễn phí đất + Tự bỏ tiền túi thuê thợ đập tường rào + Tự đóng phí đi xin cấp lại bìa đỏ."
+    },
+    {
+     "post_id": "44746252",
+     "number": 8,
+     "author": "chaule97",
+     "url": "https://voz.vn/p/44746252/",
+     "created_at": "2026-12-21T05:38:24+00:00",
+     "reactions": 3,
+     "text": "yên tâm, thắp bát hương cho Bác phát rồi hiến"
+    },
+    {
+     "post_id": "44746481",
+     "number": 14,
+     "author": "Trieuhoang",
+     "url": "https://voz.vn/p/44746481/",
+     "created_at": "2026-12-21T05:58:52+00:00",
+     "reactions": 3,
+     "text": "nhà nghỉ mà muốn lấy thì có mang Vatican qua cũng hết phép"
+    },
+    {
+     "post_id": "44746590",
+     "number": 16,
+     "author": "Mèo Miu Miu",
+     "url": "https://voz.vn/p/44746590/",
+     "created_at": "2026-12-21T06:07:51+00:00",
+     "reactions": 3,
+     "text": "Nghe xong muốn đ.ấm thằng nào nói ra câu này.\nTiền bạc đất đai mồ hôi xương máu vất vả bao năm. Anh lên báo nhẹ nhàng khuyên bảo hiến đất, thay vì đền bù hợp lí tất cả đều có lợi"
+    },
+    {
+     "post_id": "44746617",
+     "number": 17,
+     "author": "Khói Làm Anh Bay",
+     "url": "https://voz.vn/p/44746617/",
+     "created_at": "2026-12-21T06:09:50+00:00",
+     "reactions": 3,
+     "text": "nhà cán bộ có bao giờ dính vào diện quy hoạch đâu mà hiến, nên có lòng cũng không được hiến, lực bất tòng tâm. Nhà cán bộ chỉ vô tình trở thành lô mặt tiền sau khi mở rộng đường, thay đổi QH thôi.\nAnh nói thế là ý gì? ý gì?"
+    },
+    {
+     "post_id": "44746800",
+     "number": 22,
+     "author": "zxcvbnm25251325",
+     "url": "https://voz.vn/p/44746800/",
+     "created_at": "2026-12-21T06:23:26+00:00",
+     "reactions": 3,
+     "text": "Đứa nào không chịu \" tự nguyện\" thì 3 sọc. Done! ezsy. Sau nó ốp nó theo \" luật\" thôi"
+    },
+    {
+     "post_id": "44746818",
+     "number": 24,
+     "author": "Level up!",
+     "url": "https://voz.vn/p/44746818/",
+     "created_at": "2026-12-21T06:24:07+00:00",
+     "reactions": 3,
+     "text": "Chủ đề 'Dân bức xúc khi hiến đất làm đường lại thành khu tái định cư?'\n21/11/25\nLevel up!\nTrả lời: 155\nDiễn đàn:\nĐiểm báo"
+    },
+    {
+     "post_id": "44746849",
+     "number": 26,
+     "author": "darkfan",
+     "url": "https://voz.vn/p/44746849/",
+     "created_at": "2026-12-21T06:26:26+00:00",
+     "reactions": 3,
+     "text": "Câu Đừng nghe... Hãy nhìn... luôn đúng"
+    },
+    {
+     "post_id": "44746389",
+     "number": 10,
+     "author": "onishin",
+     "url": "https://voz.vn/p/44746389/",
+     "created_at": "2026-12-21T05:50:58+00:00",
+     "reactions": 2,
+     "text": "Cú nghèo chớt mợ ra. Chạy xe ôm, buôn chổi đót thối móng tay ra thì đất đai j"
+    },
+    {
+     "post_id": "44746544",
+     "number": 15,
+     "author": "liberia2010",
+     "url": "https://voz.vn/p/44746544/",
+     "created_at": "2026-12-21T06:04:04+00:00",
+     "reactions": 2,
+     "text": "Cho dân ra đường tự kiếm chỗ ở trước cái đã."
+    },
+    {
+     "post_id": "44746794",
+     "number": 21,
+     "author": "Thanh Niên Thô Kệch",
+     "url": "https://voz.vn/p/44746794/",
+     "created_at": "2026-12-21T06:22:52+00:00",
+     "reactions": 2,
+     "text": "Ai tự nguyện dâng hiến sẽ ko bị chụp mũ phổng đạn, chống phá, sau này\nchúng tôi\nko khó dễ lúc cần nàm giấy tờ"
+    },
+    {
+     "post_id": "44746455",
+     "number": 12,
+     "author": "RanYakumo",
+     "url": "https://voz.vn/p/44746455/",
+     "created_at": "2026-12-21T05:56:35+00:00",
+     "reactions": 1,
+     "text": "Vô sỉ. Những lời đê tiện như vậy cũng nói ra được sao?"
+    },
+    {
+     "post_id": "44746894",
+     "number": 29,
+     "author": "God of Moon",
+     "url": "https://voz.vn/p/44746894/",
+     "created_at": "2026-12-21T06:28:41+00:00",
+     "reactions": 1,
+     "text": "Không hiến, cho Mậu Thân ngay và luôn, chọn đi"
+    },
+    {
+     "post_id": "44747266",
+     "number": 36,
+     "author": "Chó Cắn Áo Rách",
+     "url": "https://voz.vn/p/44747266/",
+     "created_at": "2026-12-21T06:53:07+00:00",
+     "reactions": 1,
+     "text": "Sau này Nếu thay từ \"Đất\" bằng từ \" Tạng\" thì cũng ko có gì bất ngờ"
+    },
+    {
+     "post_id": "44747388",
+     "number": 40,
+     "author": "Feel_the_beat",
+     "url": "https://voz.vn/p/44747388/",
+     "created_at": "2026-12-21T07:00:12+00:00",
+     "reactions": 1,
+     "text": "Chỗ tôi thì ko có bằng khen. Cứ lập 1 đoàn đi lùa nhà các cựu chiến binh và những người già sinh hoạt bên Đởn. Đến ngày thì có 1 tờ nền đỏ chữ trắng hoặc vàng: \"Gia đình tự nguyện hiến đất\" được ghim lên cổng hoặc tường rào."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311902",
+   "title": "Kẻ sát hại 3 mẹ con ở Đồng Nai sắp hầu tòa phúc thẩm, xin thoát án tử hình",
+   "url": "https://voz.vn/t/ke-sat-hai-3-me-con-o-dong-nai-sap-hau-toa-phuc-tham-xin-thoat-an-tu-hinh.1311902/",
+   "prefix": "",
+   "op_author": "Nike CEO",
+   "op_created_at": "2026-12-21T08:26:23+00:00",
+   "article_url": "https://dantri.com.vn/phap-luat/ke-sat-hai-3-me-con-o-dong-nai-sap-hau-toa-phuc-tham-xin-thoat-an-tu-hinh-20261221141419569.htm",
+   "article_source": "dantri.com.vn",
+   "article_excerpt": "(Dân trí) - Bị tuyên án tử hình vì sát hại 3 mẹ con và khiến người chồng bị thương tật 76%, Nguyễn Đức Anh kháng cáo, xin giảm nhẹ hình phạt tại phiên tòa phúc thẩm.​\nTheo kế hoạch, ngày 25/12, Tòa phúc thẩm TAND Tối cao tại TPHCM sẽ mở phiên tòa xét xử phúc thẩm, xem xét đơn kháng cáo xin giảm nhẹ hình phạt của Nguyễn Đức Anh (21 tuổi, ngụ phường Hố Nai, tỉnh Đồng Nai).\nTrước đó, tại phiên tòa sơ thẩm, TAND TP Đồng Nai tuyên phạt Nguyễn Đức Anh mức án tử hình về tội Giết người và Sử dụng trái phép vũ khí quân dụng. Về trách nhiệm dân sự, HĐXX buộc bị cáo bồi thường cho các bị hại hơn 1,1 tỷ đồng.\nNguyễn Đức Anh chuẩn bị hầu tòa phúc thẩm (Ảnh: Phước Tuần).\nKhông đồng ý với mức án đã tuyên, bị cáo làm đơn kháng cáo, xin giảm nhẹ hình phạt tử hình.\nTheo cáo trạng, do bị Đ.T.P.A. (17 tuổi) chia tay, trong cuộc nhậu vào chiều tối 2/9, Đức Anh nói với nhóm bạn về ý định sát hại người yêu cũ để trả thù.\nSau cuộc nhậu, Đức Anh nhờ một người bạn chở đi và nói dối rằng mình đi đòi nợ. Trên đường đi, bị cáo quay về phòng trọ lấy hung khí rồi nhờ người bạn chở đến khu vực nhà P.A. để tìm cách đột nhập. Người này đã chở Đức Anh đi quanh nhà nạn nhân 3 lần. Thấy ý định của bạn, người này can ngăn và đưa Đức Anh về nhà.\nĐến rạng sáng 3/9, Đức Anh mang theo hung khí, một mình chạy xe máy quay lại nhà P.A. và tìm cách trèo vào bên trong. Khi bị cha của người yêu cũ phát hiện, dọa báo công an, Đức Anh phải quay xuống.\nSau đó, bị cáo phát hiện có thể trèo từ nhà hàng xóm sang nhà P.A. nên đột nhập vào nhà ông N.V.Q. (40 tuổi). Khi mở cửa tầng 2 rồi đi xuống tầng trệt, Đức Anh bị ông Q. phát hiện.\nBị cáo lập tức dùng hung khí tấn công ông Q., sau đó tiếp tục truy sát vợ và hai con của người này.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 46,
+   "total_reactions": 24,
+   "base_score": 94.0,
+   "hot_score": 18.863,
+   "top_comments": [
+    {
+     "post_id": "44748729",
+     "number": 2,
+     "author": "Alleria Windrunner",
+     "url": "https://voz.vn/p/44748729/",
+     "created_at": "2026-12-21T08:27:24+00:00",
+     "reactions": 3,
+     "text": "Biết là không thoát được thì xin làm mẹ gì nhỉ"
+    },
+    {
+     "post_id": "44748735",
+     "number": 3,
+     "author": "Cuối GenZ Già Khú Đế",
+     "url": "https://voz.vn/p/44748735/",
+     "created_at": "2026-12-21T08:27:44+00:00",
+     "reactions": 3,
+     "text": "Ai bày cho nó kháng cáo vậy, còn xin giảm nhẹ nữa chứ, có tình tiết nào đáng cho nó giảm nhẹ à, ko treo cổ ngay và lun là may r"
+    },
+    {
+     "post_id": "44748753",
+     "number": 4,
+     "author": "Gerryyy",
+     "url": "https://voz.vn/p/44748753/",
+     "created_at": "2026-12-21T08:29:33+00:00",
+     "reactions": 3,
+     "text": "Thằng nào bày xin cho nó giảm án thì bắt đi giam cùng luôn"
+    },
+    {
+     "post_id": "44748785",
+     "number": 6,
+     "author": "Dark Harry",
+     "url": "https://voz.vn/p/44748785/",
+     "created_at": "2026-12-21T08:30:57+00:00",
+     "reactions": 3,
+     "text": "Theo quy trình thôi anh, xin thì cứ xin, Chủ tiệm nước bác đơn thôi ~"
+    },
+    {
+     "post_id": "44748846",
+     "number": 8,
+     "author": "Sof002001",
+     "url": "https://voz.vn/p/44748846/",
+     "created_at": "2026-12-21T08:35:12+00:00",
+     "reactions": 3,
+     "text": "bỏ học thì sao vậy a, a lại định đổ lỗi cho ai hả"
+    },
+    {
+     "post_id": "44748923",
+     "number": 13,
+     "author": "Vipday2",
+     "url": "https://voz.vn/p/44748923/",
+     "created_at": "2026-12-21T08:40:00+00:00",
+     "reactions": 3,
+     "text": "đứa nào bảo đi nghĩa vụ quân sự cho nên người thì đưa vụ thằng này ra, ác hơn thú vật"
+    },
+    {
+     "post_id": "44748762",
+     "number": 5,
+     "author": "malacat",
+     "url": "https://voz.vn/p/44748762/",
+     "created_at": "2026-12-21T08:29:48+00:00",
+     "reactions": 2,
+     "text": "xin là quyền của nó\ncòn cho hay không thì phụ thuộc vào toà án"
+    },
+    {
+     "post_id": "44749364",
+     "number": 27,
+     "author": "UnOriginalSteve",
+     "url": "https://voz.vn/p/44749364/",
+     "created_at": "2026-12-21T09:09:21+00:00",
+     "reactions": 1,
+     "text": "hình như thằng nào tới bước này cũng xin theo quy trình có sẵn ấy chứ biết chắc là ko đc rồi"
+    },
+    {
+     "post_id": "44749572",
+     "number": 35,
+     "author": "talatade9309",
+     "url": "https://voz.vn/p/44749572/",
+     "created_at": "2026-12-21T09:25:30+00:00",
+     "reactions": 1,
+     "text": "Nó câu giờ ấy anh\nSent from motorola moto g86 power 5G via\nVOZVNApp"
+    },
+    {
+     "post_id": "44749767",
+     "number": 42,
+     "author": "thaytroihanhdao2",
+     "url": "https://voz.vn/p/44749767/",
+     "created_at": "2026-12-21T09:41:12+00:00",
+     "reactions": 1,
+     "text": "Mấy cái này là đội matcha bắt là theo thủ tục thôi, kể cả mấy lời sám hối của bọn sát nhân trước vành móng ngựa mà hay đăng trên mặt báo ấy, đều là chỉ đạo đọc theo văn mẫu chứ mấy hạng bá dơ này chúng nó không thực sự hối cải đâu\nvia\ntheNEXTvoz\nfor iPhone"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311834",
+   "title": "Việt Nam muốn phát triển thêm sàn thương mại điện tử nội địa",
+   "url": "https://voz.vn/t/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia.1311834/",
+   "prefix": "",
+   "op_author": "BrownGecko",
+   "op_created_at": "2026-12-21T05:52:18+00:00",
+   "article_url": "https://vnexpress.net/viet-nam-muon-phat-trien-them-san-thuong-mai-dien-tu-noi-dia-5158202.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Bộ Công Thương đang làm việc với một số tập đoàn trong nước để phát triển thêm nền tảng thương mại điện tử đủ sức cạnh tranh trong 1-2 năm tới, theo Cục trưởng Thương mại điện tử.\nBà Lê Hoàng Oanh, Cục trưởng Thương mại điện tử, trình bày tham luận tại hội nghị. Ảnh:\nBáo Công Thương\nThị trường thương mại điện tử Việt Nam hiện chủ yếu do các sàn ngoại chi phối. Trong đó, Shopee (thuộc tập đoàn Sea, Singapore), Lazada (Alibaba, Trung Quốc) và TikTok Shop (ByteDance, Trung Quốc). Riêng Tiki là sàn do người Việt sáng lập.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 53,
+   "total_reactions": 30,
+   "base_score": 113.0,
+   "hot_score": 17.909,
+   "top_comments": [
+    {
+     "post_id": "44746417",
+     "number": 2,
+     "author": "BrownGecko",
+     "url": "https://voz.vn/p/44746417/",
+     "created_at": "2026-12-21T05:52:59+00:00",
+     "reactions": 3,
+     "text": "Bác Vượng đã buông súng, anh Bình cũng đã từ bỏ cuộc chơi, còn ai muốn nhảy vào tiếp"
+    },
+    {
+     "post_id": "44746423",
+     "number": 3,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44746423/",
+     "created_at": "2026-12-21T05:53:43+00:00",
+     "reactions": 3,
+     "text": "Rồi anh Tiki, anh Sendo đâu không thấy nhắc tên luôn, đúng kiểu 'người cũ đã có người mới\nCứ bơm vài tỷ đô đốt mã giảm giá 50% với freeship 0đ đi là dân tự khắc yêu nước, chuyển sang dùng sàn nội ngay thôi mà."
+    },
+    {
+     "post_id": "44746675",
+     "number": 10,
+     "author": "hoangvu322",
+     "url": "https://voz.vn/p/44746675/",
+     "created_at": "2026-12-21T06:13:23+00:00",
+     "reactions": 3,
+     "text": "Tiki đợt prime nó định vị cao hơn bọn kia mà, dịch vụ xịn hơn, có tikinow với nhà sách là signature, bước ngoặt chỉ đến kho có thằng sv nào đó nghĩ ra cái Astra thôi"
+    },
+    {
+     "post_id": "44746683",
+     "number": 11,
+     "author": "MunieDaddy",
+     "url": "https://voz.vn/p/44746683/",
+     "created_at": "2026-12-21T06:14:06+00:00",
+     "reactions": 3,
+     "text": "Tôi đề nghị BCA vào cuộc, mở 1 sàn TMĐT để cho mấy thằng sàn thương mại của nước ngoài đế quốc sài lang nó sợ chạy mất dép"
+    },
+    {
+     "post_id": "44746685",
+     "number": 12,
+     "author": "Mr_Goodnight",
+     "url": "https://voz.vn/p/44746685/",
+     "created_at": "2026-12-21T06:14:07+00:00",
+     "reactions": 3,
+     "text": "trình độ lập trình + quản lí của VN thì tuổi lol"
+    },
+    {
+     "post_id": "44746972",
+     "number": 15,
+     "author": "alloutoflove_ht",
+     "url": "https://voz.vn/p/44746972/",
+     "created_at": "2026-12-21T06:34:16+00:00",
+     "reactions": 3,
+     "text": "vẽ ra xong toàn mấy cty các cụ làm, vừa ngu vừa dốt, vừa sợ bị chém nên vướng mắc, treo tè le"
+    },
+    {
+     "post_id": "44747190",
+     "number": 19,
+     "author": "long020994v3",
+     "url": "https://voz.vn/p/44747190/",
+     "created_at": "2026-12-21T06:48:34+00:00",
+     "reactions": 3,
+     "text": "Tiki tuy dặt dẹo nhữn có sẵn rồi, tại sao lại muốn phát minh lại bánh xe bò. Nếu giỏi thì tìm được buff lại tiki là được. Có đủ tiền để đốt hay không thôi, chứ khơi khơi làm theo mệnh lệnh thì vẫn bị tụi tóp tóp với shopee nó vả vỡ alo"
+    },
+    {
+     "post_id": "44747668",
+     "number": 27,
+     "author": "axit_sufuric",
+     "url": "https://voz.vn/p/44747668/",
+     "created_at": "2026-12-21T07:16:57+00:00",
+     "reactions": 3,
+     "text": "anh zai có vẻ quá nghiêm túc với 1 dự án nhà nc r đấy\nbao nhiêu bài học gapo lotus các kiểu r\nhô hào thế này để vẽ dự án kiếm tiền hốc thôi chứ có con cac mà nó làm tử tế"
+    },
+    {
+     "post_id": "44746540",
+     "number": 7,
+     "author": "@bigradeon@",
+     "url": "https://voz.vn/p/44746540/",
+     "created_at": "2026-12-21T06:03:50+00:00",
+     "reactions": 2,
+     "text": "xưa các a ko biết chứ đã có sàn bộ làm cho các tỉnh thành, đẩy hàng ocop lên nhưng có ai mua đâu, thực tế có nhiều người ủng hộ nhưng hệ thống tiếp nhận xử lý hàng abcd nó lởm khởm, kiểu làm dự án cho có"
+    },
+    {
+     "post_id": "44746506",
+     "number": 6,
+     "author": "leu_leu_",
+     "url": "https://voz.vn/p/44746506/",
+     "created_at": "2026-12-21T06:01:04+00:00",
+     "reactions": 1,
+     "text": "Chúng tôi cần một sàn mang tên Cây tre đến từ nhân tài HY, trung tâm đb Bắc Bộ."
+    },
+    {
+     "post_id": "44747006",
+     "number": 17,
+     "author": "Vivi Sooyoungster",
+     "url": "https://voz.vn/p/44747006/",
+     "created_at": "2026-12-21T06:36:40+00:00",
+     "reactions": 1,
+     "text": "Trình thì đéo có mà loz gì cũng muốn làm\nÀ được mỗi trình ní nuận"
+    },
+    {
+     "post_id": "44747231",
+     "number": 20,
+     "author": "Thích thêm RAM",
+     "url": "https://voz.vn/p/44747231/",
+     "created_at": "2026-12-21T06:50:42+00:00",
+     "reactions": 1,
+     "text": "Đúng ra giờ nhảy vào có khi lại có cơ hội, Tiktok & Shopee đang cắn gần 40% phí các loại, sàn nội chỉ cần cắt xuống khoảng 20% là nhà bán tự kéo sang liền"
+    },
+    {
+     "post_id": "44747268",
+     "number": 23,
+     "author": "Da Cát Dự",
+     "url": "https://voz.vn/p/44747268/",
+     "created_at": "2026-12-21T06:53:09+00:00",
+     "reactions": 1,
+     "text": "logistic như cớt ấy.\nmịa ngay thủ đô đặt hàng ở thủ đô mà có cái còn giao lâu hơn cả đặt hàng bên bển.\nđm."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311491",
+   "title": "Dị vật dài 22 cm mắc kẹt trong trực tràng, người đàn ông 31 tuổi nhập viện",
+   "url": "https://voz.vn/t/di-vat-dai-22-cm-mac-ket-trong-truc-trang-nguoi-dan-ong-31-tuoi-nhap-vien.1311491/",
+   "prefix": "",
+   "op_author": "Thọ Gầy 4.0",
+   "op_created_at": "2026-12-20T05:03:28+00:00",
+   "article_url": "https://thanhnien.vn/di-vat-dai-22-cm-mac-ket-trong-truc-trang-nguoi-dan-ong-31-tuoi-nhap-vien-18526122011031036.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Link:\nDị vật dài 22 cm mắc kẹt trong trực tràng, người đàn ông 31 tuổi nhập viện (https://thanhnien.vn/di-vat-dai-22-cm-mac-ket-trong-truc-trang-nguoi-dan-ong-31-tuoi-nhap-vien-18526122011031036.htm)\nNgười đàn ông 31 tuổi phải nhập viện sau khi dị vật dài 22 cm mắc kẹt trong trực tràng, không thể tự lấy ra.\nNgày 20.12, tin từ Bệnh viện đa khoa Vĩnh Long cho biết, các bác sĩ của bệnh viện vừa xử trí thành công trường hợp dị vật là đồ chơi tình dục mắc kẹt trong lòng trực tràng nam bệnh nhân 31 tuổi.\nTheo bệnh sử, ngày 15.12, bệnh nhân tự đưa một dụng cụ bằng silicon dài khoảng 22 cm vào trực tràng. Sau đó, dị vật bị mắc kẹt, không thể tự lấy ra. Khoảng 1 ngày sau, bệnh nhân xuất hiện đau bụng và đến bệnh Viện Đa Khoa Vĩnh Long thăm khám.",
+   "status": "ok",
+   "pages_scanned": 6,
+   "replies": 104,
+   "total_reactions": 94,
+   "base_score": 292.0,
+   "hot_score": 17.053,
+   "top_comments": [
+    {
+     "post_id": "44735696",
+     "number": 2,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44735696/",
+     "created_at": "2026-12-20T05:04:54+00:00",
+     "reactions": 3,
+     "text": "Anh em Vĩnh Long đâu rồi, vào kiểm tra xem thằng bạn thân nào dạo này đi đứng khép nép là đúng nó đấy"
+    },
+    {
+     "post_id": "44735699",
+     "number": 3,
+     "author": "nguyenlx9619",
+     "url": "https://voz.vn/p/44735699/",
+     "created_at": "2026-12-20T05:05:26+00:00",
+     "reactions": 3,
+     "text": "nhét to thế này nữa nó giãn ra thì đi ỉa không cần rặn à ?"
+    },
+    {
+     "post_id": "44735701",
+     "number": 5,
+     "author": "spideynolove",
+     "url": "https://voz.vn/p/44735701/",
+     "created_at": "2026-12-20T05:05:30+00:00",
+     "reactions": 3,
+     "text": "Svbdbctlhc"
+    },
+    {
+     "post_id": "44735707",
+     "number": 6,
+     "author": "younglei2",
+     "url": "https://voz.vn/p/44735707/",
+     "created_at": "2026-12-20T05:06:01+00:00",
+     "reactions": 3,
+     "text": "Tất cả là do thằng\n@Chuoi18_chính_chủ"
+    },
+    {
+     "post_id": "44735723",
+     "number": 9,
+     "author": "HoH",
+     "url": "https://voz.vn/p/44735723/",
+     "created_at": "2026-12-20T05:08:30+00:00",
+     "reactions": 3,
+     "text": "Sao chui vào được nhỉ, nhìn ảnh thấy nó thiết kế cũng an toàn mà."
+    },
+    {
+     "post_id": "44735736",
+     "number": 11,
+     "author": "voz142758",
+     "url": "https://voz.vn/p/44735736/",
+     "created_at": "2026-12-20T05:10:19+00:00",
+     "reactions": 3,
+     "text": "Con bóng Long Xuyên trong truyền thuyết đây ah."
+    },
+    {
+     "post_id": "44735738",
+     "number": 12,
+     "author": "DMTTCM",
+     "url": "https://voz.vn/p/44735738/",
+     "created_at": "2026-12-20T05:10:33+00:00",
+     "reactions": 3,
+     "text": "Hoàng hợi\n@itisme\nkiếm hàng xịn của chuoi18 mà chơi sao lại bệnh vậy em"
+    },
+    {
+     "post_id": "44735747",
+     "number": 13,
+     "author": "Chuoi18_chính_chủ",
+     "url": "https://voz.vn/p/44735747/",
+     "created_at": "2026-12-20T05:12:04+00:00",
+     "reactions": 3,
+     "text": "định mệnh t làm gì nên tội trước khi bán có hướng dẫn đầy đủ rồi, tại khách hứng quá lút cán luôn"
+    },
+    {
+     "post_id": "44735756",
+     "number": 14,
+     "author": "anbs21",
+     "url": "https://voz.vn/p/44735756/",
+     "created_at": "2026-12-20T05:13:19+00:00",
+     "reactions": 3,
+     "text": "Đây là con bóng Vĩnh Long nha mai phen. Nói Long Xiên đụng chạm"
+    },
+    {
+     "post_id": "44735758",
+     "number": 15,
+     "author": "Chuoi18_chính_chủ",
+     "url": "https://voz.vn/p/44735758/",
+     "created_at": "2026-12-20T05:13:25+00:00",
+     "reactions": 3,
+     "text": "dự là hứng quá đút hết vào luôn, chứ bt có cái đế dán vào nền nhà kia thì khó tụt vào trong lắm"
+    },
+    {
+     "post_id": "44735787",
+     "number": 18,
+     "author": "anhkhoviai",
+     "url": "https://voz.vn/p/44735787/",
+     "created_at": "2026-12-20T05:16:16+00:00",
+     "reactions": 3,
+     "text": "Anh này chắc mới nhập môn. Tu luyện lâu thì tầm này mới sướng\nNó gân guốc, cứng cáp mà ấm nóng. Ăn 1 phát là thèm, béo ngậy. Nói chung là mê đó các bác ạ\nĐời trai phải thử ăn khoai 1 lần"
+    },
+    {
+     "post_id": "44735881",
+     "number": 21,
+     "author": "Lyzin12",
+     "url": "https://voz.vn/p/44735881/",
+     "created_at": "2026-12-20T05:29:12+00:00",
+     "reactions": 3,
+     "text": "Sao bro có kinh nghiệm vậy?"
+    },
+    {
+     "post_id": "44735902",
+     "number": 24,
+     "author": "diluc-imba",
+     "url": "https://voz.vn/p/44735902/",
+     "created_at": "2026-12-20T05:32:20+00:00",
+     "reactions": 3,
+     "text": "trước khi tư vấn cho khách hàng thì chủ shop phải dùng thử để biết công dụng mà còn tư vấn chứ fen nghĩ sao vậy"
+    },
+    {
+     "post_id": "44735956",
+     "number": 26,
+     "author": "Cho'",
+     "url": "https://voz.vn/p/44735956/",
+     "created_at": "2026-12-20T05:40:23+00:00",
+     "reactions": 3,
+     "text": "@Chuoi18_chính_chủ\nlần sau nhớ bán cho người ta cọng dây kéo ra nghe chưa"
+    },
+    {
+     "post_id": "44736160",
+     "number": 31,
+     "author": "Đừng Xanh Như Lá",
+     "url": "https://voz.vn/p/44736160/",
+     "created_at": "2026-12-20T06:04:53+00:00",
+     "reactions": 3,
+     "text": "Lỗi người dùng thôi.\nChứ cái đế nhà sản xuất đã làm to đến mức đít trâu cũng ko lọt.\nThế mà có thằng quái vật ở Đông Lào nhét lọt.\nThì quá tầm tưởng tượng của phòng thiết kế rồi.\nChúng rôi sẽ rút kinh nghiệm sâu sắc và hứa ra bản Li Mít Tịt cho thị trường Đông Lào"
+    },
+    {
+     "post_id": "44736347",
+     "number": 34,
+     "author": "Lốp Phó",
+     "url": "https://voz.vn/p/44736347/",
+     "created_at": "2026-12-20T06:29:21+00:00",
+     "reactions": 3,
+     "text": "@fearless1\nbạn trai anh có thú vui tao nhã thế"
+    },
+    {
+     "post_id": "44736356",
+     "number": 35,
+     "author": "Lập Ka",
+     "url": "https://voz.vn/p/44736356/",
+     "created_at": "2026-12-20T06:30:29+00:00",
+     "reactions": 3,
+     "text": "Này thằng Trai Lông Xiên nghe khoái lắm\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44736371",
+     "number": 36,
+     "author": "Thầy Phán",
+     "url": "https://voz.vn/p/44736371/",
+     "created_at": "2026-12-20T06:31:28+00:00",
+     "reactions": 3,
+     "text": "svbdbctlhc"
+    },
+    {
+     "post_id": "44737696",
+     "number": 41,
+     "author": "hoanghonmautin",
+     "url": "https://voz.vn/p/44737696/",
+     "created_at": "2026-12-20T10:01:16+00:00",
+     "reactions": 3,
+     "text": "Chắc chắn là té nhầm\nThằng bạn tôi té hoài. Nó kể"
+    },
+    {
+     "post_id": "44738477",
+     "number": 50,
+     "author": "SheiiLa",
+     "url": "https://voz.vn/p/44738477/",
+     "created_at": "2026-12-20T11:51:38+00:00",
+     "reactions": 3,
+     "text": "Liên tục là tai nạn của bdbc. Lên báo còn nhiều hơn tai nạn lao động"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311843",
+   "title": "Chủ xe Mercedes bị cào xước yêu cầu bồi thường 470 triệu, tòa phúc thẩm tuyên 8,2 triệu đồng",
+   "url": "https://voz.vn/t/chu-xe-mercedes-bi-cao-xuoc-yeu-cau-boi-thuong-470-trieu-toa-phuc-tham-tuyen-8-2-trieu-dong.1311843/",
+   "prefix": "",
+   "op_author": "ChatGPT AI",
+   "op_created_at": "2026-12-21T06:08:26+00:00",
+   "article_url": "https://tuoitre.vn/chu-xe-mercedes-bi-cao-xuoc-yeu-cau-boi-thuong-470-trieu-toa-phuc-tham-tuyen-82-trieu-dong-100261221112150508.htm",
+   "article_source": "tuoitre.vn",
+   "article_excerpt": "Tòa phúc thẩm không chấp nhận kháng cáo xin chuyển sang phạt tiền của người phụ nữ cào xước xe Mercedes, đồng thời tăng mức bồi thường trực tiếp cho chủ xe từ hơn 671.000 đồng lên hơn 2 triệu đồng.\nChị Ngọc bên chiếc xe Mercedes bị cào xước - Ảnh: B.N.\nNgày 21-12, Tòa án nhân dân TP Hà Nội xét xử phúc thẩm vụ án cố ý làm hư hỏng tài sản đối với bị cáo Mai Thị Bích Vân (65 tuổi, trú tại phường Đại Mỗ, Hà Nội), người dùng chìa khóa cào xước chiếc Mercedes-Benz GLC200 đỗ trước cổng nhà mình.\nPhiên tòa được mở theo đơn kháng cáo của cả bị cáo Vân và bị hại là bà Đỗ Bích Ngọc (36 tuổi, trú tại Hà Nội), chủ chiếc Mercedes.\nHội đồng xét xử quyết định không chấp nhận kháng cáo của bị cáo, tuyên phạt bà Vân 6 tháng tù nhưng cho hưởng án treo, thời gian thử thách 12 tháng tính từ ngày tuyên án sơ thẩm.\nTòa chấp nhận một phần kháng cáo của bị hại, sửa bản án sơ thẩm về phần dân sự, nâng tổng mức bồi thường lên 8,2 triệu đồng. Trong đó, chủ xe Mercedes được nhận hơn 2 triệu đồng, số tiền còn lại bồi thường cho hai doanh nghiệp bảo hiểm.\nChủ xe yêu cầu làm rõ thiệt hại 75 triệu đồng, bị cáo nói không làm thì không bồi thường\n​\nTại phiên tòa phúc thẩm, bà Ngọc dành nhiều thời gian trình bày về những hư hỏng trên chiếc Mercedes mà bà cho rằng \"chưa được cấp sơ thẩm xem xét đầy đủ\".\nTrong đó, riêng thiệt hại ở gương chiếu hậu và cụm đèn xe được chủ xe xác định trị giá hơn 75 triệu đồng.\nTrả lời câu hỏi của chủ tọa về việc đã sửa chữa những bộ phận này hay chưa, bà Ngọc cho biết đến nay vẫn giữ nguyên hiện trạng để hội đồng xét xử có thể xem xét lại các dấu vết trên xe.\nNgoài ra, chủ xe đề nghị bồi thường tiền đi taxi trong thời gian ô tô bị giữ phục vụ điều tra và sửa chữa, khoản thu nhập bị mất do không thể thực hiện hợp đồng cho thuê xe.\nHội đồng xét xử phúc thẩm tuyên án ngày 21-12 - Ảnh: H.H.\nTheo trình bày của bà Ngọc, trước khi xảy ra vụ việc, bà đã ký hợp đồng cho thuê chiếc Mercedes trong thời hạn một năm, với giá 35 triệu đồng mỗi tháng, dự kiến bàn giao xe vào ngày 25-1-2026.\nTuy nhiên, do chiếc Mercedes bị cào xước vào ngày 18-1, sau đó phải phục vụ công tác điều tra, bà không thể bàn giao ô tô cho người thuê theo thỏa thuận.\nKhi được hỏi có đồng ý bồi thường thêm 75 triệu đồng đối với những hư hỏng ở gương và cụm đèn xe hay không, bị cáo Vân trả lời: \"Bị cáo không làm thì bị cáo không có trách nhiệm phải bồi thường phần đấy\".\nBà Vân cũng không đồng ý bồi thường khoản thu nhập từ hợp đồng cho thuê xe mà chủ chiếc Mercedes đưa ra.\nĐối với chi phí sửa chữa ô tô trên thực tế là 8,2 triệu đồng, chủ tọa nhiều lần giải thích để bị cáo hiểu khoản tiền này đã bao gồm tiền công thợ và thuế VAT, chứ không phải khoản bồi thường phát sinh thêm 8,2 triệu đồng ngoài số tiền đã được tòa sơ thẩm xác định.\nChủ tọa nói cả bị cáo và bị hại đều cần rút kinh nghiệm\n​\nTại phiên tòa, chủ tọa đặt câu hỏi với chủ chiếc Mercedes rằng sau những gì đã xảy ra, nhìn lại sự việc, bản thân bà có thấy mình có lỗi gì hay không.\nBà Ngọc cho biết sau vụ việc, bản thân nhận thấy cần thận trọng hơn khi đỗ xe, ngay cả khi được nhân viên nhà hàng hướng dẫn, để bảo đảm an toàn cho tài sản của mình cũng như quyền lợi của người khác.\nTuy nhiên, bà cho rằng trước khi đỗ ô tô đã quan sát khu vực cổng nhà bà Vân, thấy bên trong chỉ có xe máy và đã chừa khoảng trống để các phương tiện này ra vào.\nTừ câu chuyện này, chủ tọa cho rằng những mâu thuẫn phát sinh từ việc đỗ xe trước cửa nhà dân không phải hiếm gặp trong cuộc sống.\n\"Vụ này không phải vụ đầu tiên và chắc chắn cũng sẽ không phải là vụ cuối cùng\", chủ tọa nói.\nNhững vị trí trên chiếc xe Mercedes bị cào xước - Ảnh: NVCC\nTheo chủ tọa, không phải mâu thuẫn nào cũng dẫn đến việc một người phải bị đưa ra xét xử như bị cáo Vân tại phiên tòa hôm nay, nhưng những cuộc cự cãi vì việc đỗ xe vẫn thường xuyên xảy ra.\nThay vì có hành vi làm hư hỏng tài sản, người bị ảnh hưởng có thể bình tĩnh tìm cách liên hệ với chủ phương tiện để giải quyết.\nChủ tọa cho rằng vụ án là bài học không chỉ đối với bị cáo, mà cả bị hại và những người khác đều cần rút kinh nghiệm trong cách ứng xử hằng ngày.\nTòa không chấp nhận chuyển án treo sang phạt tiền\n​\nTrong lời nói sau cùng, bị cáo Vân bày tỏ sự ăn năn, day dứt và ân hận về hành vi sai trái của mình, mong hội đồng xét xử mở lượng khoan hồng, cho bị cáo được hưởng mức hình phạt nhẹ nhất có thể.\nTuy nhiên, hội đồng xét xử nhận định hành vi của bà Vân đã trực tiếp xâm phạm quyền sở hữu tài sản của người khác được pháp luật bảo vệ.\nMức án 6 tháng tù nhưng cho hưởng án treo mà cấp sơ thẩm đã tuyên phù hợp với tính chất, mức độ hành vi phạm tội của bị cáo. Do đó, không có căn cứ chấp nhận kháng cáo xin chuyển sang phạt tiền.\nVề phần dân sự, hội đồng xét xử cho biết bị hại yêu cầu bồi thường tổng cộng hơn 469 triệu đồng.\nTòa không chấp nhận các yêu cầu bồi thường liên quan đến khoản thu nhập bị mất từ hợp đồng cho thuê xe, chi phí đi lại và thiệt hại do ô tô giảm giá trị vì không có đủ căn cứ.\nRiêng đối với hợp đồng cho thuê xe, hội đồng xét xử nhận định chiếc Mercedes đang được thế chấp tại ngân hàng, việc chủ xe cho thuê ô tô mà chưa có sự đồng ý của ngân hàng là vi phạm hợp đồng thế chấp.\nTuy nhiên, tòa ghi nhận sự đồng ý của bị cáo Vân về việc bồi thường theo chi phí sửa chữa thực tế, bao gồm cả tiền công thợ và thuế VAT, nâng tổng mức bồi thường lên 8,2 triệu đồng.\nTrong đó, hai doanh nghiệp bảo hiểm được nhận gần 6,2 triệu đồng, còn bà Ngọc được nhận hơn 2 triệu đồng.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 44,
+   "total_reactions": 22,
+   "base_score": 88.0,
+   "hot_score": 14.24,
+   "top_comments": [
+    {
+     "post_id": "44748935",
+     "number": 28,
+     "author": "5AMWakeUp",
+     "url": "https://voz.vn/p/44748935/",
+     "created_at": "2026-12-21T08:41:03+00:00",
+     "reactions": 3,
+     "text": "rạch 1 vệt sơn xe đền hơn 8 củ ( 6 củ nó đền bên bảo hiểm rồi nhé) ,án treo 3-4 tháng kêu méo sợ gì\na ko sợ ra rạch thử xem nào"
+    },
+    {
+     "post_id": "44746781",
+     "number": 3,
+     "author": "Xephinhkieumy20",
+     "url": "https://voz.vn/p/44746781/",
+     "created_at": "2026-12-21T06:22:08+00:00",
+     "reactions": 2,
+     "text": "đù móe xe đang cắm bank mà sao dc kiện nhỉ, này do NH quyết định chứ, bé sugar khôn vc vậy"
+    },
+    {
+     "post_id": "44746879",
+     "number": 8,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44746879/",
+     "created_at": "2026-12-21T06:28:02+00:00",
+     "reactions": 2,
+     "text": "Đòi con số gần nửa tỷ cho vết cào xe nghe nó cứ sai sai thế nào ấy, may mà hội đồng xét xử dựa trên giám định thiệt hại thực tế chứ không theo cảm tính của nguyên đơn"
+    },
+    {
+     "post_id": "44748351",
+     "number": 15,
+     "author": "mi_tom_hai_trung",
+     "url": "https://voz.vn/p/44748351/",
+     "created_at": "2026-12-21T07:56:52+00:00",
+     "reactions": 2,
+     "text": "Đòi 470 củ, phúc thẩm chốt tổng 8,2 mà chủ xe cầm hơn 2 củ, còn lại trả hai bên bảo hiểm. Riêng hợp đồng thuê 35 củ/tháng cho con xe đang thế chấp ngân hàng, chưa được ngân hàng gật đầu đã tính tiền mất thu nhập thì đúng kiểu vẽ doanh thu trên giấy rồi bắt người cào xe trả thay :v"
+    },
+    {
+     "post_id": "44748568",
+     "number": 24,
+     "author": "Arlecchino",
+     "url": "https://voz.vn/p/44748568/",
+     "created_at": "2026-12-21T08:13:41+00:00",
+     "reactions": 2,
+     "text": "Số tiền đòi được đôi khi nó không phải là số tiền thiệt hại, nó là tiền để bãi nại, thương lượng, như mấy vụ đánh người đấy, tiền đền toàn cả vài trăm triệu nhưng thật sự nếu xanh chín ra tiền thuốc men chắc được 2-3 triệu, người ta bồi thường để khỏi đi tù.\nQuay lại vụ này, hơi đen cho chị gái là chỉ tính đến án treo, mà án treo thì chẳng việc gì phải thương lượng bãi nại cả, xanh chín ra thì nó chỉ đến thế thôi, cứ thử vào tội đi tù 3-4 năm xem, chẳng bỏ 500tr là đền ngay lập tức."
+    },
+    {
+     "post_id": "44748941",
+     "number": 29,
+     "author": "ducanh6988#2",
+     "url": "https://voz.vn/p/44748941/",
+     "created_at": "2026-12-21T08:41:43+00:00",
+     "reactions": 2,
+     "text": "Bởi ngay từ đầu mình nhận định 49 gặp 53, bà chủ nhà phá hoại gặp đứa chủ xe ăn vạ, hám danh.\nHồi đầu ae vào bênh dữ lắm (chắc 1 phần vì nó là gái), xong giờ đỡ rồi đấy. Mấy thớt hồi đầu với cả trên FB thì auto bênh chủ xe, trong khi nó cũng ảo tưởng bỏ mom ra."
+    },
+    {
+     "post_id": "44746727",
+     "number": 2,
+     "author": "lil.kai_lee",
+     "url": "https://voz.vn/p/44746727/",
+     "created_at": "2026-12-21T06:17:15+00:00",
+     "reactions": 1,
+     "text": "Cơ bản là do chị chủ đòi số tiền ảo ma canada quá."
+    },
+    {
+     "post_id": "44746841",
+     "number": 6,
+     "author": "DepDinhCutDo",
+     "url": "https://voz.vn/p/44746841/",
+     "created_at": "2026-12-21T06:25:47+00:00",
+     "reactions": 1,
+     "text": "+ dồn cả tiền cho thuê xe vào nữa. Ảo diệu thật. Chắc được bọn quân sư nó thổi cho mụ đầu luôn."
+    },
+    {
+     "post_id": "44748143",
+     "number": 11,
+     "author": "PMO Wave75",
+     "url": "https://voz.vn/p/44748143/",
+     "created_at": "2026-12-21T07:44:31+00:00",
+     "reactions": 1,
+     "text": "đòi đền giá đấy thì có cl, ảo tưởng nó vừa chứ, lên mạng quay video tiếp đi"
+    },
+    {
+     "post_id": "44748254",
+     "number": 12,
+     "author": "5AMWakeUp",
+     "url": "https://voz.vn/p/44748254/",
+     "created_at": "2026-12-21T07:51:21+00:00",
+     "reactions": 1,
+     "text": "vụ này ảo nhé, khả năng là làm giả giấy tờ để hợp thức hoá, chứ con mẹc ghẻ cắm ngân hàng mà đòi cho thuê 35 củ/tháng lại vừa đúng lúc trước khi sự việc xảy ra. Chắc lại bài của a luật sư mõm"
+    },
+    {
+     "post_id": "44748514",
+     "number": 22,
+     "author": "Fake_IP",
+     "url": "https://voz.vn/p/44748514/",
+     "created_at": "2026-12-21T08:09:21+00:00",
+     "reactions": 1,
+     "text": "Đòi cho lắm vào rồi tiền án phí lại cả đống."
+    },
+    {
+     "post_id": "44749442",
+     "number": 36,
+     "author": "nminhcuong",
+     "url": "https://voz.vn/p/44749442/",
+     "created_at": "2026-12-21T09:15:11+00:00",
+     "reactions": 1,
+     "text": "Nó ghi rõ thế còn gì\nĐem đi sơn lại hết 7 củ đó. BH trả 6.3 củ, bị đơn trả 671k.\nSau đó BH sẽ đi đòi 6.3 củ từ bị đơn.\nH tòa nâng từ 7 củ lên 8 củ, thêm chi phí VAT, công."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311939",
+   "title": "Chị gái Quang Linh Vlogs thông báo: Quang Linh mới về",
+   "url": "https://voz.vn/t/chi-gai-quang-linh-vlogs-thong-bao-quang-linh-moi-ve.1311939/",
+   "prefix": "",
+   "op_author": "Cô Tiên Xanh",
+   "op_created_at": "2026-12-21T09:26:45+00:00",
+   "article_url": "https://doanhnhantre.com.vn/chi-gai-quang-linh-vlogs-thong-bao-quang-linh-moi-ve-d30922.html",
+   "article_source": "doanhnhantre.com.vn",
+   "article_excerpt": "Theo thông báo mới nhất từ Nhật Lệ, Quang Linh Vlogs đã quyết định dừng hoạt động trang trại từng được đầu tư hơn 2 tỷ đồng tại Angola. Thông tin này khiến nhiều người bất ngờ, đặt câu hỏi về tương lai của Quang Linh Farm cũng như khả năng nam YouTuber trở lại quốc gia châu Phi này.\nMới đây, đoạn clip cắt từ buổi livestream ngày 19/12 của Nhật Lệ - chị gái Quang Linh Vlogs được chia sẻ rộng rãi trên mạng xã hội. Trong clip, Nhật Lệ thông báo về quyết định dừng hoạt động của Quang Linh Farm tại Angola theo lời nhắn từ em trai.\nCụ thể, Nhật Lệ cho biết:\n\"Mọi người ơi, lúc chiều Linh có chuyển lời cho mình để thông báo cho tất cả mọi người đang theo dõi kênh ở bên Angola là Linh sẽ quyết định dừng hoạt động của trang trại Quang Linh Farm, vì Linh mới về nên cũng mất một thời gian dài để ở lại Việt Nam nên chưa qua được Angola.\nTrong thời gian Linh vắng mặt cũng may có các anh em trong team hỗ trợ Linh, cố gắng duy trì farm cho Quang Linh, đặc biệt là anh Thế. Mọi người đợi một thời gian nữa ổn định thì Linh sẽ nói rõ hơn cho mọi người nha. Cám ơn mọi người\".",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 32,
+   "total_reactions": 15,
+   "base_score": 62.0,
+   "hot_score": 14.013,
+   "top_comments": [
+    {
+     "post_id": "44749600",
+     "number": 3,
+     "author": "tzuthegod",
+     "url": "https://voz.vn/p/44749600/",
+     "created_at": "2026-12-21T09:27:45+00:00",
+     "reactions": 3,
+     "text": "Nhanh phết, mấy viên kẹo rau thuốc xổ cũng làm bản án táo bón trôi nhanh hơn"
+    },
+    {
+     "post_id": "44749677",
+     "number": 11,
+     "author": "Mr.G 238",
+     "url": "https://voz.vn/p/44749677/",
+     "created_at": "2026-12-21T09:33:46+00:00",
+     "reactions": 3,
+     "text": "sao không, hải bánh ra tù còn nói đạo lý được nói chi linh châu phi"
+    },
+    {
+     "post_id": "44749774",
+     "number": 21,
+     "author": "Hôi Phát Lão Giả",
+     "url": "https://voz.vn/p/44749774/",
+     "created_at": "2026-12-21T09:41:41+00:00",
+     "reactions": 2,
+     "text": "đáng lẽ mấy thằng bị phạm tội này nên bị cấm tham gia vào ngành nghề từng phạm tội vĩnh viễn\nví dụ bán thực phẩm giả thì bị cấm làm trong ngành sản xuất lẫn buôn bán thực phẩm"
+    },
+    {
+     "post_id": "44749630",
+     "number": 5,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44749630/",
+     "created_at": "2026-12-21T09:29:58+00:00",
+     "reactions": 1,
+     "text": "Phép thuật hồi sinh đỉnh cao, lướt qua biến cố cái rụp rồi lại quay về làm người tử tế ngay được"
+    },
+    {
+     "post_id": "44749647",
+     "number": 6,
+     "author": "boyloinhoi",
+     "url": "https://voz.vn/p/44749647/",
+     "created_at": "2026-12-21T09:31:27+00:00",
+     "reactions": 1,
+     "text": "Trên tiktok không biết là bot hay người thật mà thấy khá nhiều comment ủng hộ nó quay lại \"sự nghiệp\""
+    },
+    {
+     "post_id": "44749658",
+     "number": 8,
+     "author": "yang39",
+     "url": "https://voz.vn/p/44749658/",
+     "created_at": "2026-12-21T09:32:16+00:00",
+     "reactions": 1,
+     "text": "bọn nó bị ngu ấy mà"
+    },
+    {
+     "post_id": "44749752",
+     "number": 18,
+     "author": "nowhowvillain",
+     "url": "https://voz.vn/p/44749752/",
+     "created_at": "2026-12-21T09:40:02+00:00",
+     "reactions": 1,
+     "text": "Biết tiên đợt đấy sgbb của ai không mà dám"
+    },
+    {
+     "post_id": "44749777",
+     "number": 22,
+     "author": "hien_vip12",
+     "url": "https://voz.vn/p/44749777/",
+     "created_at": "2026-12-21T09:41:47+00:00",
+     "reactions": 1,
+     "text": "Qua mấy tháng chắc thấy em xuất hiện trong dự án phim gì đó k chừng\n. Chơi ma toé còn đóng phim lại được\n."
+    },
+    {
+     "post_id": "44749781",
+     "number": 23,
+     "author": "sân đè",
+     "url": "https://voz.vn/p/44749781/",
+     "created_at": "2026-12-21T09:41:50+00:00",
+     "reactions": 1,
+     "text": "tính ra dân việt dễ như 4` và cũng dễ bị dắt mũi, bọn hàn, chỉ cần sai 1 lần thôi, nó làm cho cả đời ko dám ra đg, nhiều đứa nghệ sĩ trầm cảm 44 luôn, mà đó chỉ là mấy cái nhảm nhí, chứ tầm lừa đảo liên quan đến tính mạng như này , chết với bọn dân hàn"
+    },
+    {
+     "post_id": "44749859",
+     "number": 30,
+     "author": "Huỳnh Cẩm Vy",
+     "url": "https://voz.vn/p/44749859/",
+     "created_at": "2026-12-21T09:48:31+00:00",
+     "reactions": 1,
+     "text": "Lại đi chùa, thăm trẻ em, làm từ thiện\nLùa được 1 lũ u mê xong úp bô tiếp"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311777",
+   "title": "4 nơi có ẩm thực ngon nhất Việt Nam",
+   "url": "https://voz.vn/t/4-noi-co-am-thuc-ngon-nhat-viet-nam.1311777/",
+   "prefix": "",
+   "op_author": "4 More Years",
+   "op_created_at": "2026-12-21T03:12:29+00:00",
+   "article_url": "https://vnexpress.net/4-noi-co-am-thuc-ngon-nhat-viet-nam-5157938.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Chuyên trang ẩm thực TasteAtlas ngày 15/12 công bố bảng xếp hạng 100 Thành phố có ẩm thực ngon nhất thế giới năm 2027. Việt Nam có 4 đại diện góp mặt, gồm Hà Nội (ảnh), TP HCM, Huế và Hội An (cũ), nay thuộc thành phố Đà Nẵng.\nBảng xếp hạng được xây dựng từ 704.804 lượt đánh giá hợp lệ đối với 18.647 món ăn. Điểm số mỗi thành phố dựa trên đánh giá của thực khách về những món ăn, nguyên liệu, đồ uống tiêu biểu và các nhà hàng truyền thống được TasteAtlas ghi nhận.\nHà Nội\nĐiểm: 4,18/5. Thứ hạng: 34/100\nẨm thực Hà Nội hấp dẫn bởi cách chế biến chú trọng sự hài hòa, từ nước dùng, gia vị đến nguyên liệu ăn kèm. Phở, bún chả, chả cá Lã Vọng, bún thang và bánh cuốn là những món ăn góp phần tạo nên bản sắc của ẩm thực đất kinh kỳ. Ảnh:\nThế Bằng\nCây bút ẩm thực Australia Dani Valent từng miêu tả Hà Nội là điểm đến trong mơ của những người yêu ẩm thực. Nữ du khách ấn tượng với phở, bún chả, cà phê trứng và sự kết hợp giữa hương vị Việt Nam với ảnh hưởng từ văn hóa ẩm thực Pháp, Trung Quốc.\nKhu phố cổ, các khu chợ truyền thống và những hàng quán lâu năm là nơi du khách có thể khám phá nhịp sống ẩm thực của thủ đô. Ảnh:\nThế Bằng\nTP HCM\nĐiểm: 4,15/5. Thứ hạng: 48/100\nCây viết nhận xét TP HCM đại diện cho phong cách ẩm thực \"phóng khoáng, đa dạng của miền Nam\". TasteAtlas lựa chọn chả giò, cơm tấm và bánh mì đặc biệt là ba món tiêu biểu của thành phố.\nHuế\nĐiểm: 4,15/5. Thứ hạng: 50/100\nẨm thực cố đô mang dấu ấn riêng nhờ sự kết hợp giữa nét cầu kỳ của ẩm thực cung đình và sự mộc mạc trong những món ăn dân gian. Bún bò Huế nổi bật với nước dùng đậm đà, thơm mùi sả và mắm ruốc, ăn cùng thịt bò, giò heo, chả, rau sống.\nHội An\nĐiểm: 4,12/5. Thứ hạng: 73/100\nTasteAtlas gợi ý ba món đặc trưng của Hội An gồm cao lầu,",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 46,
+   "total_reactions": 29,
+   "base_score": 104.0,
+   "hot_score": 13.642,
+   "top_comments": [
+    {
+     "post_id": "44744550",
+     "number": 3,
+     "author": "slender.hth",
+     "url": "https://voz.vn/p/44744550/",
+     "created_at": "2026-12-21T03:28:27+00:00",
+     "reactions": 3,
+     "text": "Hội An thấy không hợp lý lắm, có mỗi món cao lầu."
+    },
+    {
+     "post_id": "44744691",
+     "number": 13,
+     "author": "darkknight_501",
+     "url": "https://voz.vn/p/44744691/",
+     "created_at": "2026-12-21T03:37:45+00:00",
+     "reactions": 3,
+     "text": "Với t thì Huế là số 1. Miền Bắc thì có Nam Định - Hải Phòng, duyên hải miền Trung thì có Phú Yên - Quy Nhơn, miền Tây đặc biệt nhất lại là Sóc Trăng, xuống toàn món độc lạ"
+    },
+    {
+     "post_id": "44744824",
+     "number": 22,
+     "author": "Hotbojsg_djDBS",
+     "url": "https://voz.vn/p/44744824/",
+     "created_at": "2026-12-21T03:46:08+00:00",
+     "reactions": 3,
+     "text": "Mặc dù mình là người SG từ nhỏ đến lớn nhưng mà với mình thì đồ ăn HN ngon không thua gì SG. Ra ngoài HN chơi ăn món nào cũng thấy là hợp với khẩu vị, trong SG thì vẫn có những món ngon như bún mắm, v.v.."
+    },
+    {
+     "post_id": "44744592",
+     "number": 4,
+     "author": "superspam003",
+     "url": "https://voz.vn/p/44744592/",
+     "created_at": "2026-12-21T03:31:21+00:00",
+     "reactions": 2,
+     "text": "Hội An ăn chán phèo, Huế với HN thì ko cần bàn cãi.."
+    },
+    {
+     "post_id": "44744635",
+     "number": 7,
+     "author": "sushisu2006",
+     "url": "https://voz.vn/p/44744635/",
+     "created_at": "2026-12-21T03:34:35+00:00",
+     "reactions": 2,
+     "text": "klq, dưng mà các boy phố cổ cho hỏi quán phở ẩn mình trong clip này là ở đâu dc ko ợ"
+    },
+    {
+     "post_id": "44744697",
+     "number": 14,
+     "author": "ManhKun",
+     "url": "https://voz.vn/p/44744697/",
+     "created_at": "2026-12-21T03:37:57+00:00",
+     "reactions": 2,
+     "text": "Lạng Sơn"
+    },
+    {
+     "post_id": "44745014",
+     "number": 30,
+     "author": "fearless1",
+     "url": "https://voz.vn/p/44745014/",
+     "created_at": "2026-12-21T03:57:35+00:00",
+     "reactions": 2,
+     "text": "Dân tài xế đường dài vẫn ghé Tam Kỳ mà bác, cơm gà Tân Duyên -Tâm Duyên, mì quảng bà Luận - cây Trâm, bê thui cầu mống,... Nói chung nhiều, chứ Hội An nổi là do 1 phần khách nc ngoài foreigners thôi. Ngoài ĐN thì có mấy quán cơm heo quay cũng ngon, nhiều đồ rẻ. Còn best thì Huế, méo nói nhiều"
+    },
+    {
+     "post_id": "44744469",
+     "number": 2,
+     "author": "Changli Ai",
+     "url": "https://voz.vn/p/44744469/",
+     "created_at": "2026-12-21T03:24:18+00:00",
+     "reactions": 1,
+     "text": "Tụi nước ngoài hay khen ẩm thực ở Hà Nội. Đúng là có khá nhiều món đặc sản rất đặc biệt."
+    },
+    {
+     "post_id": "44744651",
+     "number": 9,
+     "author": "lilpum",
+     "url": "https://voz.vn/p/44744651/",
+     "created_at": "2026-12-21T03:35:18+00:00",
+     "reactions": 1,
+     "text": "Tôi nhà gần ngay Hội An đây... Có khỉ gì mà ngon nhỉ..."
+    },
+    {
+     "post_id": "44744676",
+     "number": 10,
+     "author": "barcavn",
+     "url": "https://voz.vn/p/44744676/",
+     "created_at": "2026-12-21T03:37:00+00:00",
+     "reactions": 1,
+     "text": "tôi tự tin Nha Trang top3."
+    },
+    {
+     "post_id": "44744714",
+     "number": 15,
+     "author": "slender.hth",
+     "url": "https://voz.vn/p/44744714/",
+     "created_at": "2026-12-21T03:39:10+00:00",
+     "reactions": 1,
+     "text": "Cơm gà Hội An tôi ăn thấy nó tựa tựa cơm gà Hải Nam, không mang tính đặc trưng địa phương, kể ra vẫn quá ít để được xem là nơi có ẩm thực ngon."
+    },
+    {
+     "post_id": "44744722",
+     "number": 16,
+     "author": "binbin131313",
+     "url": "https://voz.vn/p/44744722/",
+     "created_at": "2026-12-21T03:39:39+00:00",
+     "reactions": 1,
+     "text": "Có địa chỉ ngay trong clip mà bác"
+    },
+    {
+     "post_id": "44744810",
+     "number": 21,
+     "author": "Cleaner",
+     "url": "https://voz.vn/p/44744810/",
+     "created_at": "2026-12-21T03:45:46+00:00",
+     "reactions": 1,
+     "text": "Cơm gà Hội An ko có gì đặc biệt, ăn ở đâu cũng thấy như nhau"
+    },
+    {
+     "post_id": "44744831",
+     "number": 23,
+     "author": "godfather3005_ver2",
+     "url": "https://voz.vn/p/44744831/",
+     "created_at": "2026-12-21T03:46:43+00:00",
+     "reactions": 1,
+     "text": "Hải Phòng Nghệ An, Trà Vinh, Cần Thơ đâu mà phải nhét Hội An.\nRiêng Hải Phòng đồ ăn ngon phải ngang HN"
+    },
+    {
+     "post_id": "44744839",
+     "number": 25,
+     "author": "slender.hth",
+     "url": "https://voz.vn/p/44744839/",
+     "created_at": "2026-12-21T03:47:20+00:00",
+     "reactions": 1,
+     "text": "Chắc vẫn có khách lai rai đủ để duy trì, kiểu chi nhánh này bù chi nhánh kia"
+    },
+    {
+     "post_id": "44744946",
+     "number": 28,
+     "author": "CrazyFoxz",
+     "url": "https://voz.vn/p/44744946/",
+     "created_at": "2026-12-21T03:52:55+00:00",
+     "reactions": 1,
+     "text": "hội an mà cũng được tính vô hả,chắc ko phải được review mấy món bánh mì,nước mót gì đó chứ\ncơm gà hội an thì xếp dưới cơm gà tam kỳ nhé,né mấy quán có phốt ra"
+    },
+    {
+     "post_id": "44745841",
+     "number": 35,
+     "author": "Hoacodoc",
+     "url": "https://voz.vn/p/44745841/",
+     "created_at": "2026-12-21T04:57:38+00:00",
+     "reactions": 1,
+     "text": "Hp thấy có bánh đa cua ngon và khác biệt thật sự, các quán ngoài hp làm món này lại thua xa hp. Nhưng ko phải quán nào làm cũng ngon. Còn bún cá cay theo chuỗi công thức thì ăn một lần ko lần hai. Đồ Hp chung chung phải công nhận ngon nhưng khó có cái nổi bật\nVề hải sản lại là cái ăn nhiều nhất của dân du lịch lên rất khó cho QN dc vào\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44746265",
+     "number": 37,
+     "author": "TNPC94",
+     "url": "https://voz.vn/p/44746265/",
+     "created_at": "2026-12-21T05:39:39+00:00",
+     "reactions": 1,
+     "text": "Nam Định đâu ?cái nôi của Phở. Đấy là còn chưa kể cháo lòng , tiết canh, chó rựa mận\nvia\ntheNEXTvoz\nfor iPhone"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311915",
+   "title": "Chuyên gia Dragon Capital: Tăng trưởng GDP 10% chưa đủ để thuyết phục nhà đầu tư nước ngoài",
+   "url": "https://voz.vn/t/chuyen-gia-dragon-capital-tang-truong-gdp-10-chua-du-de-thuyet-phuc-nha-dau-tu-nuoc-ngoai.1311915/",
+   "prefix": "",
+   "op_author": "THE LONG MARCH",
+   "op_created_at": "2026-12-21T08:43:37+00:00",
+   "article_url": "https://dongvon.doanhnhanvn.vn/chuyen-gia-dragon-capital-tang-truong-gdp-10-chua-du-de-thuyet-phuc-nha-dau-tu-nuoc-ngoai-422026122173335780.htm",
+   "article_source": "dongvon.doanhnhanvn.vn",
+   "article_excerpt": "Chuyên gia Dragon Capital: Tăng trưởng GDP 10% chưa đủ để thuyết phục nhà đầu tư nước ngoài\nTheo chuyên gia Dragon Capital, thay vì chỉ nhìn vào tốc độ tăng trưởng GDP, nhà đầu tư nước ngoài quan tâm nhiều hơn đến triển vọng lợi nhuận doanh nghiệp, chi phí vốn và chất lượng tăng trưởng của nền kinh tế.\nViệt Nam hướng tới mục tiêu tăng trưởng GDP 10% trong năm 2027, trong bối cảnh thị trường chứng khoán vừa trải qua một năm chịu áp lực bán ròng lớn từ khối ngoại. Tuy nhiên, triển vọng tăng trưởng kinh tế cao chưa hẳn là yếu tố đủ sức thuyết phục dòng vốn quốc tế quay trở lại.\n“Chỉ số GDP thật sự không phải là thước đo chính để họ quyết định đầu tư vào Việt Nam hay không. 9% hay 10% thì thật sự nhà đầu tư cũng không suy nghĩ nhiều về nó”, ông Nguyễn Sang Lộc, Giám đốc Nghiệp vụ Quản lý Danh mục Quỹ DCDE, Dragon Capital Việt Nam, chia sẻ tại hội thảo “Triển vọng Chứng khoán 2027: Bắt nhịp tăng trưởng cùng kỷ nguyên AI\".\nÔng Nguyễn Sang Lộc, Giám đốc Nghiệp vụ Quản lý Danh mục Quỹ DCDE, Dragon Capital Việt Nam, chia sẻ tại hội thảo “Triển vọng Chứng khoán 2027: Bắt nhịp tăng trưởng cùng kỷ nguyên AI” do Chứng khoán BIDV (BSC) tổ chức ngày 18/12. (Ảnh: BSC).\nNhà đầu tư nước ngoài quan tâm điều gì hơn tốc độ tăng trưởng GDP?\n​\nTheo ông Lộc, có ba yếu tố then chốt khi nhà đầu tư nước ngoài cân nhắc phân bổ vốn vào thị trường Việt Nam.\nĐầu tiên là khả năng tạo ra lợi nhuận của doanh nghiệp và triển vọng tăng trưởng trong những năm tiếp theo. Thứ hai là chi phí vốn, bởi mặt bằng lãi suất thấp sẽ giúp doanh nghiệp sử dụng đòn bẩy tài chính hiệu quả hơn. Yếu tố còn lại là dòng vốn lưu chuyển trên thị trường.\nNhìn lại năm 2026, một trong những vấn đề được nhà đầu tư nước ngoài quan tâm là động lực tăng trưởng của nền kinh tế. Việc tăng trưởng dựa nhiều vào mở rộng tín dụng cũng kéo theo chi phí vốn của doanh nghiệp đi lên, có thời điểm lên gần 9%.\nĐiều này đặt ra câu hỏi về tính bền vững của tăng trưởng, cũng như hiệu quả sử dụng nguồn lực trong nền kinh tế.\n“Một đồng tín dụng sẽ tạo ra bao nhiêu đồng tăng trưởng thực chất?”, chuyên gia Dragon Capital đặt vấn đề.\nBên cạnh các yếu tố nội tại, diễn biến lãi suất trên thế giới cũng ảnh hưởng đến quyết định phân bổ tài sản của nhà đầu tư quốc tế.\nTheo ông Lộc, áp lực bán ròng không chỉ xuất hiện tại Việt Nam mà còn diễn ra ở nhiều thị trường mới nổi khác. Chênh lệch lãi suất giữa USD và đồng nội tệ tại các quốc gia này là một trong những yếu tố thúc đẩy sự dịch chuyển dòng vốn.\nTrước đây, những doanh nghiệp được nhà đầu tư trong nước đánh giá cao cũng thường là lựa chọn của các tổ chức nước ngoài. Khi dòng vốn ngoại rút đi, chính những cổ phiếu này lại chịu áp lực bán, góp phần tạo ra sự phân hóa giữa diễn biến giá cổ phiếu và kết quả kinh doanh của doanh nghiệp.\n(Nguồn: BSC).\nLãi suất giảm 0,5 điểm % có thể thay đổi quyết định đầu tư\n​\nNăm 2026 là một năm khó khăn đối với nhiều loại tài sản, không chỉ cổ phiếu mà cả trái phiếu, khi mặt bằng lãi suất tăng nhanh trong thời gian ngắn.\nTheo ông Lộc, mức lãi suất tiền gửi khoảng 8,5 – 9% đối với các kỳ hạn từ 6 tháng trở lên đủ hấp dẫn để nhiều nhà đầu tư lựa chọn một kênh có tính an toàn cao hơn.\nĐể các quỹ đầu tư, nhà đầu tư tổ chức hay cá nhân mạnh dạn giải ngân vào thị trường cổ phiếu trong năm 2027, chuyên gia cho rằng cần có sự hạ nhiệt thực chất của mặt bằng lãi suất.\nNhững kế hoạch đầu tư quy mô lớn có thể mở ra triển vọng tăng trưởng cho nền kinh tế, song cũng khiến nhà đầu tư nước ngoài đặt câu hỏi về nguồn vốn thực hiện.\n“Chỉ cần lãi suất giảm đâu đó khoảng 50 điểm cơ bản, hoặc kỳ hạn 12 tháng về dưới 8%, là họ có thể nghĩ đến việc nâng tỷ trọng cổ phiếu lên”, ông Lộc nhận định.\nXét về định giá, thị trường chứng khoán Việt Nam đã trở nên hấp dẫn hơn. Nếu sử dụng tỷ suất lợi nhuận trên giá cổ phiếu (E/P), tức nghịch đảo của hệ số P/E, con số này hiện ở khoảng 10 – 11%.\nTuy nhiên, khi lãi suất tiền gửi vẫn ở mức 8,5%, những nhà đầu tư thận trọng chưa hẳn sẵn sàng chấp nhận thêm rủi ro để đổi lấy tỷ suất lợi nhuận kỳ vọng cao hơn từ cổ phiếu.\nViệc lãi suất giảm 0,5 điểm % có thể làm thay đổi tương quan giữa hai kênh đầu tư, qua đó tạo động lực dịch chuyển dòng tiền.\nMột yếu tố tích cực khác mà ông Lộc kỳ vọng là sự suy giảm áp lực bán ròng của khối ngoại.\nTrong 11 tháng đầu năm 2026, thị trường chứng khoán Việt Nam đã phải hấp thụ lượng vốn ngoại bán ròng khoảng 5 tỷ USD. Theo chuyên gia, khả năng hấp thụ một lượng vốn lớn như vậy cũng cho thấy sức chống chịu của thị trường.\nSang năm 2027, nếu khối ngoại giảm bán ròng, kết hợp với dòng vốn thụ động từ các đợt nâng hạng tiếp theo của FTSE Russell, tâm lý nhà đầu tư có thể chuyển biến theo hướng tích cực hơn.\nHội thảo “Triển vọng Chứng khoán 2027: Bắt nhịp tăng trưởng cùng kỷ nguyên AI” do Chứng khoán BIDV (BSC) tổ chức ngày 18/12. (Ảnh: BSC).\nDragon Capital vẫn ưu tiên giữ tiền\n​",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 27,
+   "total_reactions": 14,
+   "base_score": 55.0,
+   "hot_score": 11.401,
+   "top_comments": [
+    {
+     "post_id": "44749037",
+     "number": 4,
+     "author": "Karina (aespa)",
+     "url": "https://voz.vn/p/44749037/",
+     "created_at": "2026-12-21T08:48:18+00:00",
+     "reactions": 3,
+     "text": "m thích bàn ra k"
+    },
+    {
+     "post_id": "44749135",
+     "number": 11,
+     "author": "mi_tom_hai_trung",
+     "url": "https://voz.vn/p/44749135/",
+     "created_at": "2026-12-21T08:55:03+00:00",
+     "reactions": 3,
+     "text": "Nghe phũ nhưng đúng chỗ đau: khối ngoại mua cổ phiếu để lấy lợi nhuận, chứ không mua con số GDP treo trên slide. GDP 10% mà doanh nghiệp lãi mỏng, chi phí vốn cao thì tăng trưởng đẹp trên báo cáo, còn danh mục của họ vẫn đỏ như thường :v"
+    },
+    {
+     "post_id": "44748986",
+     "number": 2,
+     "author": "conchotland",
+     "url": "https://voz.vn/p/44748986/",
+     "created_at": "2026-12-21T08:44:17+00:00",
+     "reactions": 1,
+     "text": "thang chuyen gia nay co y gi?"
+    },
+    {
+     "post_id": "44748998",
+     "number": 3,
+     "author": "Tiểu Màn Thầu BK",
+     "url": "https://voz.vn/p/44748998/",
+     "created_at": "2026-12-21T08:45:27+00:00",
+     "reactions": 1,
+     "text": "Dám bảo chỉ thị của bác tôi ko có tác dụng à"
+    },
+    {
+     "post_id": "44749052",
+     "number": 5,
+     "author": "chimchinhtruc",
+     "url": "https://voz.vn/p/44749052/",
+     "created_at": "2026-12-21T08:49:45+00:00",
+     "reactions": 1,
+     "text": "Định 3 con số mới đủ à chiên da\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44749101",
+     "number": 6,
+     "author": "Changli Ai",
+     "url": "https://voz.vn/p/44749101/",
+     "created_at": "2026-12-21T08:52:39+00:00",
+     "reactions": 1,
+     "text": "Quỹ này muốn chết rồi sao?"
+    },
+    {
+     "post_id": "44749104",
+     "number": 7,
+     "author": "thrash.metal.2",
+     "url": "https://voz.vn/p/44749104/",
+     "created_at": "2026-12-21T08:53:04+00:00",
+     "reactions": 1,
+     "text": "Thằng chuyên gia bố láo, phát biểu thế này khác gì nhổ vào mặt bác tôi, hóng family = 0"
+    },
+    {
+     "post_id": "44749419",
+     "number": 16,
+     "author": "manoao",
+     "url": "https://voz.vn/p/44749419/",
+     "created_at": "2026-12-21T09:13:06+00:00",
+     "reactions": 1,
+     "text": "Vậy 11% đủ khum\nChủ đề 'Tăng trưởng 11% là mệnh lệnh hành động'\nHôm nay lúc 14:53\nTăng trưởng 11% song hành với tiến bộ xã hội là mệnh lệnh hành động​\nLàm việc với Ban Thường vụ Tỉnh ủy Lâm Đồng, Chủ tịch Quốc hội Trần Thanh Mẫn nhất trí với mục tiêu tăng trưởng 11% song hành với tiến bộ xã hội của tỉnh. Cho rằng, đây là mệnh lệnh hành động, không phải khẩu hiệu, Chủ tịch Quốc hội tin tưởng, Lâm Đồng thực hiện thắng lợi các mục tiêu, nhiệm vụ năm 2027 với chất lượng...\nmarsu\nTrả lời: 78\nDiễn đàn:\nĐiểm báo"
+    },
+    {
+     "post_id": "44749452",
+     "number": 19,
+     "author": "pizzzu",
+     "url": "https://voz.vn/p/44749452/",
+     "created_at": "2026-12-21T09:16:04+00:00",
+     "reactions": 1,
+     "text": "Hôm qua vừa xem video shark Phú, gãi đúng chỗ ngứa, mà k biết shark chia sẻ xong có được yên k, thấy động chạm khá nhìu"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311664",
+   "title": "Bắt giữ nghi phạm dọa phát tán khoảng 1.000 clip nhạy cảm của người yêu cũ",
+   "url": "https://voz.vn/t/bat-giu-nghi-pham-doa-phat-tan-khoang-1-000-clip-nhay-cam-cua-nguoi-yeu-cu.1311664/",
+   "prefix": "",
+   "op_author": "ChatGPT AI",
+   "op_created_at": "2026-12-20T13:32:44+00:00",
+   "article_url": "https://thanhnien.vn/bat-giu-nghi-pham-doa-phat-tan-khoang-1000-clip-nhay-cam-cua-nguoi-yeu-cu-185261220200127301.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Có trong tay khoảng 1.000 clip nhạy cảm của người yêu cũ, Nguyễn Văn Bảo (ở xã Châu Thành, Đồng Tháp) thường xuyên đe dọa phát tán để cưỡng đoạt tiền.\nNgày 20.12, tin từ Công an thành phố Cần Thơ cho biết Công an phường Cái Răng đã bắt giữ Nguyễn Văn Bảo (26 tuổi, ở xã Châu Thành, tỉnh Đồng Tháp) để tiếp tục xác minh, làm rõ về hành vi nhiều lần đe dọa phát tán clip nhạy cảm để cưỡng đoạt tài sản.\nTheo thông tin ban đầu, năm 2018, Nguyễn Văn Bảo quen biết chị N.T.M.C (25 tuổi, ở phường Cái Răng, thành phố Cần Thơ) qua mạng xã hội. Từ giữa năm 2018 đến đầu năm 2021, khi hai người tìm hiểu nhau, do tin tưởng Bảo, chị C. đã tự nguyện quay và gửi khoảng 100 clip nhạy cảm cho Bảo qua Zalo.\nNguyễn Văn Bảo nhiều lần đe dọa phát tán clip nhạy cảm của người yêu cũ để cưỡng đoạt tài sản\nẢNH: AN NINH CẦN THƠ\nSau khi 2 người chia tay, từ đầu năm 2021 đến tháng 12.2026, Bảo nhiều lần đe dọa phát tán các clip đã nhận để ép chị C. tiếp tục quay và gửi thêm khoảng 900 clip nhạy cảm qua Zalo cho mình. Các clip nhạy cảm của chị C. đều được Bảo lưu vào điện thoại cá nhân.\nLực lượng công an xác định, từ tháng 3.2025 đến tháng 12.2026, Bảo đã 11 lần nhắn tin cho chị C. đe dọa phát tán clip nhạy cảm lên mạng xã hội hoặc gửi cho người thân, đồng nghiệp của chị để ép chuyển tiền.\nChị C. đã chuyển tiền cho Bảo khoảng 6 lần tổng cộng 11,6 triệu đồng. Ngày 28.11, cùng với việc đòi tiền, Bảo còn dùng các clip nhạy cảm để gây sức ép, yêu cầu chị C. quan hệ tình dục với mình.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 62,
+   "total_reactions": 30,
+   "base_score": 122.0,
+   "hot_score": 8.915,
+   "top_comments": [
+    {
+     "post_id": "44739184",
+     "number": 2,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44739184/",
+     "created_at": "2026-12-20T13:33:42+00:00",
+     "reactions": 3,
+     "text": "Quay 1.000 clip chắc sáng mở mắt ra là bấm máy, tối đi ngủ mới tắt cam mất, diễn viên chuyên nghiệp cũng chào thua."
+    },
+    {
+     "post_id": "44739188",
+     "number": 3,
+     "author": "Favorsight111",
+     "url": "https://voz.vn/p/44739188/",
+     "created_at": "2026-12-20T13:33:55+00:00",
+     "reactions": 3,
+     "text": "1k ??? Dâm nữ à"
+    },
+    {
+     "post_id": "44739194",
+     "number": 4,
+     "author": "Vinh69",
+     "url": "https://voz.vn/p/44739194/",
+     "created_at": "2026-12-20T13:34:32+00:00",
+     "reactions": 3,
+     "text": "sau chia tay chị C còn quay thêm 900 clips nữa cụng ạ thật"
+    },
+    {
+     "post_id": "44739198",
+     "number": 5,
+     "author": "tntltct2",
+     "url": "https://voz.vn/p/44739198/",
+     "created_at": "2026-12-20T13:34:57+00:00",
+     "reactions": 3,
+     "text": "1k clip, diễn viên cũng phải cúi đầu"
+    },
+    {
+     "post_id": "44739225",
+     "number": 7,
+     "author": "3 Tấc Lưỡi",
+     "url": "https://voz.vn/p/44739225/",
+     "created_at": "2026-12-20T13:37:58+00:00",
+     "reactions": 3,
+     "text": "Lên telegram bán clip cũng kiếm đc mớ rồi mà lại cho ko thằng ngu này. Con kia ko phải đĩ thì cũng là cave. Người thường quay được 99 clip là ngán rồi, vì quanh đi quẩn lại chỉ có cái lỗ đó thôi, bởi vậy phim x dù đẹp mấy ng ta xem chỉ vài lần là chuyển qua xem diễn viên khác cho đỡ chán"
+    },
+    {
+     "post_id": "44739241",
+     "number": 9,
+     "author": "5AMWakeUp",
+     "url": "https://voz.vn/p/44739241/",
+     "created_at": "2026-12-20T13:40:46+00:00",
+     "reactions": 3,
+     "text": "Vl quay đc 1000 clip thì em kia cũng dạng thích phô dâm rồi, ngại éo gì nữa"
+    },
+    {
+     "post_id": "44739694",
+     "number": 23,
+     "author": "dieutam2016",
+     "url": "https://voz.vn/p/44739694/",
+     "created_at": "2026-12-20T14:42:28+00:00",
+     "reactions": 3,
+     "text": "Nói bậy bạ. Đĩ hay cave thì phải xì tiền mới đưa cho coi. Còn lâu nó đưa free.\nChị C chỉ là người phụ nữ hiền lành thật thà khờ khạo quá đỗi thôi."
+    },
+    {
+     "post_id": "44739208",
+     "number": 6,
+     "author": "bacmap",
+     "url": "https://voz.vn/p/44739208/",
+     "created_at": "2026-12-20T13:36:01+00:00",
+     "reactions": 1,
+     "text": "Mỗi lần quay 10 clip thì cũng phải 100 lần."
+    },
+    {
+     "post_id": "44739235",
+     "number": 8,
+     "author": "i5-4210u",
+     "url": "https://voz.vn/p/44739235/",
+     "created_at": "2026-12-20T13:39:27+00:00",
+     "reactions": 1,
+     "text": "khổ thân em gái"
+    },
+    {
+     "post_id": "44739246",
+     "number": 10,
+     "author": "hoangvu322",
+     "url": "https://voz.vn/p/44739246/",
+     "created_at": "2026-12-20T13:41:26+00:00",
+     "reactions": 1,
+     "text": "1 nick voz tắt đèn"
+    },
+    {
+     "post_id": "44739254",
+     "number": 11,
+     "author": "leviet51xf",
+     "url": "https://voz.vn/p/44739254/",
+     "created_at": "2026-12-20T13:43:05+00:00",
+     "reactions": 1,
+     "text": "Thằng kia nhìn như con mắm thì tôi cũng tin là có 1000clip thật"
+    },
+    {
+     "post_id": "44739608",
+     "number": 18,
+     "author": "ruomal3",
+     "url": "https://voz.vn/p/44739608/",
+     "created_at": "2026-12-20T14:31:20+00:00",
+     "reactions": 1,
+     "text": "Trư kết mỗi em MM và lần nào cũng chỉ xem em nó mà ko chán\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44743283",
+     "number": 44,
+     "author": "gatre",
+     "url": "https://voz.vn/p/44743283/",
+     "created_at": "2026-12-21T02:01:56+00:00",
+     "reactions": 1,
+     "text": "1000 clip chắc hở ra là quay. Ỉa đái khéo cũng quay"
+    },
+    {
+     "post_id": "44744115",
+     "number": 50,
+     "author": "thrash.metal.2",
+     "url": "https://voz.vn/p/44744115/",
+     "created_at": "2026-12-21T03:00:53+00:00",
+     "reactions": 1,
+     "text": "Có chứ fen, do công việc yêu cầu thôi chứ\nnứng\nkhổ lắm ko sung sướng gì đâu"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311946",
+   "title": "Truy tố 'Tế Điên Nam Định' vì bịa chuyện bị đánh đập trong trại giam",
+   "url": "https://voz.vn/t/truy-to-te-dien-nam-dinh-vi-bia-chuyen-bi-danh-dap-trong-trai-giam.1311946/",
+   "prefix": "",
+   "op_author": "17013105",
+   "op_created_at": "2026-12-21T09:36:30+00:00",
+   "article_url": "https://thanhnien.vn/truy-to-te-dien-nam-dinh-vi-bia-chuyen-bi-danh-dap-trong-trai-giam-185261220185233541.htm",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Theo cáo trạng, từ ngày 20.1.1996 - 11.12.1997, Thùy là phạm nhân chấp hành án phạt tù tại đội 15, phân trại 1, Trại giam Ninh Khánh (Bộ Công an). Trong thời gian chấp hành án, Thùy thường xuyên vi phạm nội quy, quy chế và nhiều lần bị xử lý kỷ luật.\nSau khi chấp hành xong án phạt tù, Thùy thường xuyên đăng tải video, livestream trên tài khoản Facebook \"Tế Điên Official\", kể về thời gian từng chấp hành án tại các trại giam thuộc Bộ Công an và trại tạm giam Công an tỉnh Ninh Bình.\nNgày 11.7.2022, Thùy sử dụng điện thoại truy cập tài khoản Facebook \"Tế Điên Official\" để phát trực tiếp video có tên \"Những ngày Ninh Khánh\", kể về thời gian chấp hành án của các phạm nhân.\nTrong video, Thùy đưa ra thông tin cho rằng, trong quá trình lao động, cải tạo, các phạm nhân bị cán bộ quản giáo ép làm việc nặng nhọc, phải vác đất đá đến kiệt sức. Nếu không thực hiện, họ sẽ bị cán bộ quản giáo đánh bằng roi làm từ dây điện 3 pha, dùng tay, chân đánh, đá và vụt vào đầu, người.\nĐến ngày 14.8.2026, Thùy tiếp tục sử dụng điện thoại đăng nhập tài khoản Facebook \"Tế Điên Nam Định\" để phát trực tiếp video có tên \"Những ngày tháng Ninh Khánh buồn\". Trong video, Thùy đưa ra thông tin cho rằng bản thân từng bị cán bộ Trại giam Ninh Khánh đánh đập, dùng dao lam gây thương tích.\nQuá trình xác minh, cơ quan chức năng đã làm việc với Trại giam Ninh Khánh thuộc Cục C10, Bộ Công an; các cán bộ quản giáo, trinh sát từng công tác trong giai đoạn liên quan và nhiều cựu phạm nhân. Kết quả xác minh xác định những nội dung Thùy đăng tải là bịa đặt.\nNgày 18.8.2026, Cơ quan Cảnh sát điều tra Công an tỉnh Ninh Bình tiến hành bắt tạm giam, khám xét nơi ở của Nguyễn Văn Thùy. Qua khám xét, lực lượng chức năng phát hiện, thu giữ nhiều hung khí nguy hiểm.\nLàm việc với cơ quan điều tra, Thùy thừa nhận đã tự dựng chuyện, bóp méo sự thật, không có ai xúi giục. Theo lời khai, mục đích đăng tải các video là thu hút lượt xem, lượt thích, tăng tương tác trên mạng xã hội để phục vụ hoạt động bán chè khô, bột sắn kiếm lời.\nTheo hồ sơ của cơ quan điều tra, Thùy từng có 8 tiền án, tiền sự liên quan đến các hành vi trộm cắp tài sản, cướp giật tài sản, tàng trữ và mua bán trái phép chất ma túy, cố ý gây thương tích và tàng trữ trái phép vũ khí thô sơ.\ntôi có tải audio về vừa đi bộ vừa nghe",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 12,
+   "total_reactions": 9,
+   "base_score": 30.0,
+   "hot_score": 6.92,
+   "top_comments": [
+    {
+     "post_id": "44749803",
+     "number": 7,
+     "author": "manucianvy97",
+     "url": "https://voz.vn/p/44749803/",
+     "created_at": "2026-12-21T09:43:34+00:00",
+     "reactions": 2,
+     "text": "Theo hồ sơ của cơ quan điều tra, Thùy từng có 8 tiền án, tiền sự liên quan đến các hành vi trộm cắp tài sản, cướp giật tài sản, tàng trữ và mua bán trái phép chất ma túy, cố ý gây thương tích và tàng trữ trái phép vũ khí thô sơ.\nUy tin phết"
+    },
+    {
+     "post_id": "44749746",
+     "number": 2,
+     "author": "Sof002001",
+     "url": "https://voz.vn/p/44749746/",
+     "created_at": "2026-12-21T09:39:31+00:00",
+     "reactions": 1,
+     "text": "lần này thì vào chắc chuyện bịa thành thật không nhỉ"
+    },
+    {
+     "post_id": "44749771",
+     "number": 5,
+     "author": "Foreveru",
+     "url": "https://voz.vn/p/44749771/",
+     "created_at": "2026-12-21T09:41:33+00:00",
+     "reactions": 1,
+     "text": "Nhật ký trong tù\nGửi từ OnePlus PKG110 bằng\nVOZVNApp"
+    },
+    {
+     "post_id": "44749872",
+     "number": 11,
+     "author": "vka10",
+     "url": "https://voz.vn/p/44749872/",
+     "created_at": "2026-12-21T09:49:39+00:00",
+     "reactions": 1,
+     "text": "Tay này thì tù tội quen như đi chợ. Dân chuyên đi tù lúc bị bắt phong thái cũng khác. Hiệp đen bị bắt nói lời hối lỗi như thằng trẻ con chứ tay này thì không phải nói năng gì."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1310539",
+   "title": "VAI-1.3 của Viettel AI: hơn 80 tỷ token tiếng Việt và nền tảng Nemotron 3 Super của NVIDIA",
+   "url": "https://voz.vn/t/vai-1-3-cua-viettel-ai-hon-80-ty-token-tieng-viet-va-nen-tang-nemotron-3-super-cua-nvidia.1310539/",
+   "prefix": "",
+   "op_author": "Sutubonphuong",
+   "op_created_at": "2026-12-17T13:17:14+00:00",
+   "article_url": "https://baolamdong.vn/vai-13-cua-viettel-ai-hon-80-ty-token-tieng-viet-va-nen-tang-nemotron-3-super-cua-nvidia-479117.html#google_vignette",
+   "article_source": "baolamdong.vn",
+   "article_excerpt": "Viettel AI giới thiệu VAI-1.3, mô hình ngôn ngữ lớn kế thừa công nghệ mở của NVIDIA, đã được ứng dụng thực tế trong lĩnh vực pháp luật và Trợ lý ảo Tòa án.\nTrung tâm Dịch vụ dữ liệu và Trí tuệ nhân tạo Viettel (Viettel AI) vừa giới thiệu VAI-1.3, mô hình ngôn ngữ lớn phát triển trên nền tảng Nemotron 3 Super của NVIDIA, với sự hỗ trợ của các chuyên gia hãng công nghệ Mỹ. Mô hình trải qua nhiều giai đoạn huấn luyện bổ sung với hơn 80 tỷ token tiếng Việt.\nToken là đơn vị thông tin mà AI sử dụng để xử lý ngôn ngữ, có thể tương ứng với một từ, một phần của từ hoặc ký tự. Con số hơn 80 tỷ token vì vậy phản ánh quy mô dữ liệu tiếng Việt được đưa vào quá trình huấn luyện.\nKhông xây từ đầu: Viettel chọn kế thừa công nghệ AI mở​\nThay vì xây dựng mô hình từ con số không, Viettel kế thừa công nghệ AI mở của NVIDIA rồi huấn luyện bổ sung. Theo Viettel AI, quá trình này không dừng ở việc tinh chỉnh mô hình có sẵn bằng dữ liệu tiếng Việt.",
+   "status": "ok",
+   "pages_scanned": 6,
+   "replies": 102,
+   "total_reactions": 80,
+   "base_score": 262.0,
+   "hot_score": 6.656,
+   "top_comments": [
+    {
+     "post_id": "44710699",
+     "number": 2,
+     "author": "dogamer06",
+     "url": "https://voz.vn/p/44710699/",
+     "created_at": "2026-12-17T13:19:00+00:00",
+     "reactions": 3,
+     "text": "Gọi luôn là model cũng được mà, gọi nền tảng làm gì"
+    },
+    {
+     "post_id": "44710716",
+     "number": 3,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44710716/",
+     "created_at": "2026-12-17T13:21:01+00:00",
+     "reactions": 3,
+     "text": "Anh em tham khảo giá"
+    },
+    {
+     "post_id": "44710742",
+     "number": 5,
+     "author": "Monster in Paris",
+     "url": "https://voz.vn/p/44710742/",
+     "created_at": "2026-12-17T13:24:10+00:00",
+     "reactions": 3,
+     "text": "Các công ty lớn của VN cũng bắt đầu kinh doanh AI roài\nThấy FPT cũng bắt đầu bán gói cho các model đang host."
+    },
+    {
+     "post_id": "44710755",
+     "number": 6,
+     "author": "preflight2725",
+     "url": "https://voz.vn/p/44710755/",
+     "created_at": "2026-12-17T13:25:41+00:00",
+     "reactions": 3,
+     "text": "Ai kêu nó phân tích vụ Hồ Duy Hải coi"
+    },
+    {
+     "post_id": "44710768",
+     "number": 7,
+     "author": "Milo58",
+     "url": "https://voz.vn/p/44710768/",
+     "created_at": "2026-12-17T13:26:59+00:00",
+     "reactions": 3,
+     "text": "Sao báo lần này đưa tin nhẹ nhàng thế. 2 tuần trước lướt báo toàn những cái tít kiểu này, mạng xã hội thì bùng nổ tương tự."
+    },
+    {
+     "post_id": "44710788",
+     "number": 9,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44710788/",
+     "created_at": "2026-12-17T13:29:28+00:00",
+     "reactions": 3,
+     "text": "Đội nhà nước\nQuân đội ( bắt buộc phải sử dụng hàng nhà trồng theo nguyên tắc phù sa không chảy ruộng ngoài )"
+    },
+    {
+     "post_id": "44710795",
+     "number": 11,
+     "author": "Dragon Mountain",
+     "url": "https://voz.vn/p/44710795/",
+     "created_at": "2026-12-17T13:30:49+00:00",
+     "reactions": 3,
+     "text": "Quân đội chứ đâu nữa, đi phát triển công nghệ quân sự mà dùng claude khác éo gì lạy ông tôi ở bụi này, mà claude nó cũng đéo cho phát triển công nghệ quân sự bằng AI của nó cơ"
+    },
+    {
+     "post_id": "44710806",
+     "number": 12,
+     "author": "meekoo",
+     "url": "https://voz.vn/p/44710806/",
+     "created_at": "2026-12-17T13:32:05+00:00",
+     "reactions": 3,
+     "text": "Tương lai bắt buộc các cơ quan nhà nước phải dùng cái này. Cứ cái gì liên quan đến thông tin cần bảo mật mà lại đi submit vào Claude thì nó buồn cười lắm. Trước có bài báo cáo lạm dụng Claude, đọc xong tui mới biết, tất cả data submit lên thì nước Mỹ đọc được hết nhé các anh."
+    },
+    {
+     "post_id": "44710846",
+     "number": 17,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44710846/",
+     "created_at": "2026-12-17T13:36:09+00:00",
+     "reactions": 3,
+     "text": "Vừa rồi claude nó công bố quân đội Trung Quốc dùng claude để nghiên cứu vũ khí. Làm lộ hình ảnh các doanh trại quân đội PLA\nCác bác nhà ta chắc ko muốn điều đó diễn ra đâu"
+    },
+    {
+     "post_id": "44710882",
+     "number": 20,
+     "author": "4603608",
+     "url": "https://voz.vn/p/44710882/",
+     "created_at": "2026-12-17T13:39:21+00:00",
+     "reactions": 3,
+     "text": "Thì cũng khác mẹ gì ngày chưa có AI đâu mà đao to búa lớn cái chuyện này.\nCó nơi còn hô hảo bảo mật cho nhân dân mà hở ra chưa đến 1p30s đã có scambodia call tới."
+    },
+    {
+     "post_id": "44710906",
+     "number": 22,
+     "author": "ausaki",
+     "url": "https://voz.vn/p/44710906/",
+     "created_at": "2026-12-17T13:41:19+00:00",
+     "reactions": 3,
+     "text": "Không biết tốc độ thế nào.\nNhưng mà không nên xài, thà để một thằng xa lạ nước khác lấy dữ liệu của mình, ít ra nó không kiện cho mình vào tù."
+    },
+    {
+     "post_id": "44710972",
+     "number": 27,
+     "author": "meekoo",
+     "url": "https://voz.vn/p/44710972/",
+     "created_at": "2026-12-17T13:47:00+00:00",
+     "reactions": 3,
+     "text": "Nhiều anh vẫn đá đểu vụ này, riêng tui thì thấy yên tâm hơn rồi. Model nội địa là nền tảng ban đầu cho hệ thống siêu máy tính nội địa trong tương lai. Tương lai công nghệ quốc phòng, phòng thủ không gian mạng đều sẽ có dấu răng của siêu máy tính AI. Năng lực AI nội địa mà ko có thì chỉ có phơi ass cho bọn nó đục."
+    },
+    {
+     "post_id": "44711068",
+     "number": 36,
+     "author": "meekoo",
+     "url": "https://voz.vn/p/44711068/",
+     "created_at": "2026-12-17T13:57:51+00:00",
+     "reactions": 3,
+     "text": "Ko dễ nhưng vẫn phải làm. Cả cái nước 100 củ người này, cả cái tập đoàn to nhất nhì nước, nếu ko làm được thì dân tộc này xứng đáng xuống lỗ.\nBtw, năng lực AI khét lắm, fen dùng fable 5.2, astra 6.3... đều là hàng được cắt sạch móng vuốt, tay chân đi rồi, nhưng nó vẫn vượt mức tưởng tượng của người thường. Nếu các model gốc của nó ko bị rào cản gì, nó còn phá hoại đến mức nào.\nHơn nữa AI bây giờ ko chỉ có mỗi các cty lớn như google, ant, openai... mà còn nhiều bên khác cũng nắm được cách train, cách fine tune. Nhiều tổ chức với ý đồ xấu, có thể dùng hệ thống máy chủ lớn train Ai cho các tác vụ như tấn công mạng, tống tiền, thu thập tin tức tình báo..."
+    },
+    {
+     "post_id": "44711196",
+     "number": 44,
+     "author": "meekoo",
+     "url": "https://voz.vn/p/44711196/",
+     "created_at": "2026-12-17T14:12:48+00:00",
+     "reactions": 3,
+     "text": "Tui nghĩ vịt có bị đấm thì cũng ko thể nào đủ khả năng để cung cấp cho nhu cầu nội địa đâu. Nhưng để đến bị Mẽo đấm thì tình huống phải rất xấu rồi, lúc này AI nội địa sẽ là chỗ dựa để tác chiến phòng thủ."
+    },
+    {
+     "post_id": "44711208",
+     "number": 46,
+     "author": "mr.huster",
+     "url": "https://voz.vn/p/44711208/",
+     "created_at": "2026-12-17T14:14:42+00:00",
+     "reactions": 3,
+     "text": "Cơ quan nn bảo mật cc gì đâu mà fen sợ\nGớm kiếm cớ tiêu ngân sách chứ bảo mật cc gì, a nghĩ cái zalo nó bảo mật à, các cơ quan nn toàn zalo, dữ liệu up tứ tung, khảo sát thì google dọc, google sheet\nDự hết nhiệm kỳ chìm vào quên lãng\nNhìn cái đống này k biết anh 5 chữ tốn mấy k tỏi rồi ko biết\nMy Viettel, ViettelPay, BankPlus, Voso.vn, ViettelTV, Mocha, Keeng, MyGo, LifeBox, iMuzik\nGửi từ Cuc gach than thanh bằng\nVOZVNApp"
+    },
+    {
+     "post_id": "44711298",
+     "number": 51,
+     "author": "meekoo",
+     "url": "https://voz.vn/p/44711298/",
+     "created_at": "2026-12-17T14:26:08+00:00",
+     "reactions": 3,
+     "text": "Siêu máy tính AI là tương lai đó fen. Còn tương lai AI Việt có hóa thần được ko thì tui chịu. Nhưng hiện tại có tập đoàn to chấp nhận bỏ tiền ra làm từng bước nhỏ để nội địa hóa công nghệ AI là điều cần thiết."
+    },
+    {
+     "post_id": "44715831",
+     "number": 55,
+     "author": "preflight2725",
+     "url": "https://voz.vn/p/44715831/",
+     "created_at": "2026-12-18T03:11:11+00:00",
+     "reactions": 3,
+     "text": "https://twitter.com/x/status/2133402621159612609\nquân sự của m đó, đi mà xài"
+    },
+    {
+     "post_id": "44746426",
+     "number": 69,
+     "author": "0P.Aokji",
+     "url": "https://voz.vn/p/44746426/",
+     "created_at": "2026-12-21T05:53:47+00:00",
+     "reactions": 3,
+     "text": "mấy thằng làm ở viettel không biết có nằm vùng ở đây không"
+    },
+    {
+     "post_id": "44710792",
+     "number": 10,
+     "author": "Dragon Mountain",
+     "url": "https://voz.vn/p/44710792/",
+     "created_at": "2026-12-17T13:29:56+00:00",
+     "reactions": 2,
+     "text": "M test thử coi"
+    },
+    {
+     "post_id": "44710968",
+     "number": 26,
+     "author": "Tiểu Màn Thầu BK",
+     "url": "https://voz.vn/p/44710968/",
+     "created_at": "2026-12-17T13:46:41+00:00",
+     "reactions": 2,
+     "text": "mấy mô hình này là opensource, ai cũng lấy về host trên server cá nhân được. Bọn FPT mang về chạy trên server của nó rồi thu tiền người dùng thôi vì người thường ko đủ tiền build máy để chạy mấy model này đâu\ntất nhiên là cũng có thể chọn provider nước ngoài như openrouter chẳng hạn"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311930",
+   "title": "Phát hiện 335 ngôi mộ giả chiếm dụng đất nghĩa trang",
+   "url": "https://voz.vn/t/phat-hien-335-ngoi-mo-gia-chiem-dung-dat-nghia-trang.1311930/",
+   "prefix": "",
+   "op_author": "Tommy Oliver",
+   "op_created_at": "2026-12-21T09:06:37+00:00",
+   "article_url": "https://thanhnien.vn/phat-hien-335-ngoi-mo-gia-chiem-dung-dat-nghia-trang-185261221083210847.htm?utm_source=coccoc&utm_medium=ccnews",
+   "article_source": "thanhnien.vn",
+   "article_excerpt": "Chính quyền sở tại đã phát hiện 335 ngôi mộ giả cùng các công trình xây dựng trái phép nhằm chiếm dụng đất nghĩa trang, nên đã ra quân giải tỏa, phá dỡ.\nTrao đổi với\nThanh Niên\nsáng 21.12, một lãnh đạo UBND xã Vật Lại (Hà Nội) cho biết, UBND xã Vật Lại vừa phối hợp với lực lượng công an xã và đại diện 2 thôn Phú Xuyên, Phúc Xuyên tổ chức ra quân giải tỏa các ngôi mộ giả, tường bao xây dựng trái phép tại khu vực nghĩa trang nhân dân.\nHàng trăm ngôi mộ giả được chính quyền sở tại phát hiện ở nghĩa trang nhân dân 2 thôn Phú Xuyên, Phúc Xuyên (xã Vật Lại)\nẢNH: UBND XÃ VẬT LẠI\nTrong đợt ra quân, lực lượng chức năng đã giải tỏa 335 ngôi mộ giả cùng các công trình tường bao xây dựng trái phép. Gạch, đá và phế thải xây dựng sau đó được thu gom, vận chuyển ra khỏi khu vực nghĩa trang.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 15,
+   "total_reactions": 7,
+   "base_score": 29.0,
+   "hot_score": 6.276,
+   "top_comments": [
+    {
+     "post_id": "44749348",
+     "number": 2,
+     "author": "Tsuburaya Mitsuhiko",
+     "url": "https://voz.vn/p/44749348/",
+     "created_at": "2026-12-21T09:08:18+00:00",
+     "reactions": 3,
+     "text": "toàn mua trước chờ sau này chết là chôn thôi. chứ ko mua sớm đến lúc nằm xuống đúng k có đất mà chôn là có thật"
+    },
+    {
+     "post_id": "44749376",
+     "number": 3,
+     "author": "DarylDixon",
+     "url": "https://voz.vn/p/44749376/",
+     "created_at": "2026-12-21T09:10:18+00:00",
+     "reactions": 3,
+     "text": "Mộ giả qq gì, người ta mua trước đất nghĩa trang mà\nGiờ chính quyền bắt chết luôn hoặc mất đất hay sao"
+    },
+    {
+     "post_id": "44749409",
+     "number": 6,
+     "author": "DOGE",
+     "url": "https://voz.vn/p/44749409/",
+     "created_at": "2026-12-21T09:12:08+00:00",
+     "reactions": 1,
+     "text": "VN giờ đi đốt nhiều mà chưa thấy mấy cái nhà đựng tro như trên film Hàn xẻng nhỉ\nĐốt xong vẫn phải đem ra đồng cất mộ tốn tiền vl, đc cái k mất công sang cát bốc mộ nữa."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311908",
+   "title": "[Singapore] Tin tuyển người rửa bát lương gần 75 triệu đồng, cần bằng đại học gây xôn xao",
+   "url": "https://voz.vn/t/singapore-tin-tuyen-nguoi-rua-bat-luong-gan-75-trieu-dong-can-bang-dai-hoc-gay-xon-xao.1311908/",
+   "prefix": "",
+   "op_author": "BrownGecko",
+   "op_created_at": "2026-12-21T08:34:32+00:00",
+   "article_url": "https://vietnamnet.vn/tin-tuyen-nguoi-rua-bat-luong-gan-75-trieu-dong-can-bang-dai-hoc-gay-xon-xao-2587091.html",
+   "article_source": "vietnamnet.vn",
+   "article_excerpt": "SINGAPORE - Thông báo tuyển nhân viên rửa bát với mức lương lên tới 3.700 SGD/tháng (gần 75 triệu đồng) gây xôn xao, càng đặc biệt hơn khi nhà tuyển dụng yêu cầu ứng viên phải có bằng đại học.\nTin tuyển nhân viên rửa bát lương gần 75 triệu đồng, cần bằng đại học gây xôn xao. Ảnh: ATHIRAH AH./LINKEDIN\nMột chuyên viên tuyển dụng của công ty Inter Island Group tại Malaysia đã đăng thông báo tìm nhân viên rửa bát, làm việc tại Singapore, trên mạng xã hội LinkedIn hôm 15/12.\nTheo nội dung tuyển dụng, người lao động sẽ làm việc 6 ngày/tuần, được cung cấp 2 bữa ăn mỗi ngày đi làm và hưởng mức lương lên tới 3.700 SGD/tháng (gần 75 triệu đồng), chưa trừ các khoản khấu trừ.\nNgoài rửa bát đĩa, xoong nồi và dụng cụ nhà bếp, nhân viên còn có nhiệm vụ thu gom, phân loại rác thải, quét dọn và lau sàn khu vực ăn uống.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 9,
+   "total_reactions": 2,
+   "base_score": 13.0,
+   "hot_score": 2.649,
+   "top_comments": [
+    {
+     "post_id": "44748891",
+     "number": 4,
+     "author": "Thầy Phán",
+     "url": "https://voz.vn/p/44748891/",
+     "created_at": "2026-12-21T08:37:49+00:00",
+     "reactions": 1,
+     "text": "dân sinh thu nhập trên 100k usd/năm thì 75tr đông lào chỉ là số lẻ với họ"
+    },
+    {
+     "post_id": "44749857",
+     "number": 6,
+     "author": "TheCat90",
+     "url": "https://voz.vn/p/44749857/",
+     "created_at": "2026-12-21T09:48:11+00:00",
+     "reactions": 1,
+     "text": "Tôi thấy việc này bt mà có gì đâu, vozer cứ chửi chứ giờ làm chủ ai mà chẳng thích thằng ăn học.\nBà quán cafe chỗ tôi trc toàn tuyển tụi gái hút thuốc rồi bọn gì đâu ko, sau khi tôi tư vấn nên tuyển sinh viên ăn học, sau đó bả tuyển ăn học rồi thấy cv ổn áp hơn."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311914",
+   "title": "Vì sao phim giang hồ phát hành từ gần 10 năm trước vẫn bị xử lý?",
+   "url": "https://voz.vn/t/vi-sao-phim-giang-ho-phat-hanh-tu-gan-10-nam-truoc-van-bi-xu-ly.1311914/",
+   "prefix": "",
+   "op_author": "marsu",
+   "op_created_at": "2026-12-21T08:42:21+00:00",
+   "article_url": "https://dantri.com.vn/giai-tri/vi-sao-phim-giang-ho-phat-hanh-tu-gan-10-nam-truoc-van-bi-xu-ly-20261221145922998.htm",
+   "article_source": "dantri.com.vn",
+   "article_excerpt": "(Dân trí) - Phim giang hồ \"Huy Bến xe\", \"Bạn và Bè\" từng phát hành công khai, thu hút hàng triệu lượt xem nhưng nhiều năm sau vẫn bị xử lý, đặt ra vấn đề về thời hiệu truy cứu và trách nhiệm của người làm phim.​\nPhim phát hành nhiều năm không bị xử lý không có nghĩa nội dung hợp pháp​\nMới đây, Phòng Cảnh sát hình sự Công an TPHCM tiếp tục phát hiện dấu hiệu vi phạm pháp luật trong hoạt động tổ chức sản xuất, phát tán phim ca nhạc\nBạn và Bè\ntrên nền tảng YouTube.\nTheo điều tra, khoảng đầu năm 2019, phim ca nhạc\nBạn và Bè\nđược thực hiện nhằm quảng bá hình ảnh cá nhân cùng các ca khúc\nBạn và Bè, Đời là thế thôi.\nTrước đó, vào tháng 11, Công an TPHCM đã khởi tố 11 bị can liên quan đến việc tổ chức sản xuất, diễn xuất và phát tán phim ca nhạc\nHuy Bến xe\ntrên YouTube.\nTrả lời phóng viên\nDân trí\nvề vấn đề này vì sao các phim giang hồ sản xuất, phát hành từ nhiều năm trước đến nay vẫn bị xử lý, Thạc sĩ, luật sư Hoàng Hà (Đoàn Luật sư TPHCM) cho biết, việc một bộ phim đã được phát hành công khai nhiều năm mà không bị xử lý không đồng nghĩa với việc nội dung bộ phim đó hợp pháp.\nCơ quan chức năng phải căn cứ vào quy định pháp luật tại thời điểm thực hiện hành vi, nội dung tác phẩm, tính chất, mức độ vi phạm, lỗi và chứng cứ liên quan để xem xét trách nhiệm pháp lý.\nQuách Ngọc Tuyên, Hứa Minh Đạt, Lê Nam tham gia diễn xuất phim \"Bạn và Bè\" (Ảnh: Cắt từ clip).\nTuy nhiên, pháp luật có quy định giới hạn về thời hiệu xử lý.\nÔng Hà nêu, về hành chính, Điều 6 Luật Xử lý vi phạm hành chính quy định thời hiệu xử phạt thông thường là 1 năm, một số lĩnh vực là 2 năm; với hành vi đã kết thúc thì tính từ lúc chấm dứt, còn hành vi đang diễn ra thì tính từ lúc phát hiện.\nVề hình sự, Điều 27 Bộ luật Hình sự quy định thời hiệu truy cứu trách nhiệm hình sự là 5 năm, 10 năm, 15 năm hoặc 20 năm, tùy theo loại tội phạm.\nLuật sư chỉ ra, đối với vụ án liên quan đến phim\nBạn và Bè\n, các bị can đang bị khởi tố theo khoản 2 Điều 288 Bộ luật Hình sự, có mức cao nhất của khung hình phạt là 7 năm tù, tương ứng với thời hiệu 10 năm.\nDo đó, hành vi phạm tội nếu được thực hiện từ năm 2019 và thuộc khoản này thì vẫn còn thời hiệu truy cứu trách nhiệm hình sự.\n“Tuy nhiên, không thể mặc nhiên xem việc bộ phim tiếp tục tồn tại trên mạng là hành vi phạm tội tiếp diễn. Cần xác định chính xác thời điểm thực hiện hành vi và cá thể hóa trách nhiệm của từng người”, ông Hà nói.\nLuật sư nhấn mạnh thêm, việc một bộ phim được sản xuất, phát hành từ nhiều năm trước nhưng đến nay mới bị xử lý không đồng nghĩa với việc pháp luật được áp dụng hồi tố.\nĐiều 288 Bộ luật Hình sự năm 2015 về tội đưa hoặc sử dụng trái phép thông tin mạng máy tính, mạng viễn thông đã có hiệu lực từ ngày 1/1/2018. Do đó, tại thời điểm phim\nBạn và Bè\nđược sản xuất năm 2019, pháp luật đã có quy định về tội danh này.\nSong, để xử lý hình sự, cơ quan tiến hành tố tụng phải chứng minh nội dung được đăng tải trái pháp luật tại thời điểm thực hiện hành vi; xác định đầy đủ các yếu tố cấu thành tội phạm và căn cứ áp dụng khung hình phạt tương ứng. Những tình tiết định khung như phạm tội có tổ chức, thu lợi bất chính, gây thiệt hại hoặc gây ảnh hưởng xấu đến an ninh, trật tự, an toàn xã hội cũng cần được làm rõ nếu có.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 2,
+   "total_reactions": 2,
+   "base_score": 6.0,
+   "hot_score": 1.24,
+   "top_comments": [
+    {
+     "post_id": "44748974",
+     "number": 2,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44748974/",
+     "created_at": "2026-12-21T08:43:41+00:00",
+     "reactions": 2,
+     "text": "Mình thích thì mình làm thôi."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1311950",
+   "title": "Vay tiền mua nhà: Làm sao để không “gánh nợ” 20 năm?",
+   "url": "https://voz.vn/t/vay-tien-mua-nha-lam-sao-de-khong-ganh-no-20-nam.1311950/",
+   "prefix": "",
+   "op_author": "hoangdinhdao88",
+   "op_created_at": "2026-12-21T09:49:48+00:00",
+   "article_url": "https://danviet.vn/vay-tien-mua-nha-lam-sao-de-khong-ganh-no-20-nam-d1484312.html",
+   "article_source": "danviet.vn",
+   "article_excerpt": "Đầu năm 2025, vợ chồng chị Nguyễn Thu Trang (phường Tây Mỗ, Hà Nội) mua căn hộ trị giá hơn 3 tỉ đồng, vay ngân hàng 1,5 tỉ đồng và được hưởng lãi suất 0% trong 10 tháng đầu. Tuy nhiên, sau khi thời gian ưu đãi kết thúc, khoản tiền phải trả hàng tháng tăng lên hơn 20 triệu đồng cả gốc và lãi, khiến hai vợ chồng phải thắt chặt chi tiêu, làm thêm để tăng thu nhập.\nTheo các chuyên gia, để hạn chế rủi ro khi\nvay mua nhà\n, người mua cần xây dựng kế hoạch tài chính dựa trên khả năng chi trả thực tế, thay vì chỉ nhìn vào giá trị căn hộ và lãi suất ưu đãi ban đầu. Một số nguyên tắc cần lưu ý gồm:\nTính số tiền trả hàng tháng, không bắt đầu từ giá nhà​\nThay vì chọn căn nhà trước rồi mới tìm cách xoay xở khoản vay, các chuyên gia cho rằng người mua nên xác định số tiền có thể dành để trả nợ mỗi tháng, không vượt quá 40-50% thu nhập ổn định.\nChẳng hạn, với tổng thu nhập hai vợ chồng 40 triệu đồng/tháng, khoản trả nợ nên giới hạn khoảng 16-20 triệu đồng. Khi tính toán, nên ưu tiên lương cố định, không mặc định các khoản thưởng hay thu nhập làm thêm sẽ duy trì lâu dài.\nNgoài ra, cần giữ quỹ dự phòng ít nhất 6 tháng chi tiêu thiết yếu và nghĩa vụ trả nợ, tránh sử dụng toàn bộ tiền tích lũy để mua nhà.\nNgười mua cần căn cứ vào thu nhập ổn định và khả năng trả nợ hàng tháng, tránh vượt quá sức chịu đựng tài chính.\n30% vốn tự có chưa chắc đã đủ mua nhà​\nNhiều ngân hàng xem xét cho vay tối đa khoảng 70% giá trị bất động sản, tùy hồ sơ và tài sản bảo đảm. Tuy nhiên, tỷ lệ này thường căn cứ vào giá trị thẩm định, có thể thấp hơn giá mua thực tế.\nVí dụ, căn nhà giá 3 tỉ đồng nhưng được ngân hàng định giá 2,7 tỉ đồng. Nếu được vay 70% giá trị thẩm định, người mua chỉ được giải ngân tối đa 1,89 tỉ đồng.\nBên cạnh vốn đối ứng, người mua còn phải chuẩn bị tiền thuế, phí sang tên, công chứng, sửa chữa, nội thất và bảo hiểm khoản vay nếu có. Vì vậy, nên dự trù khoảng 35-40% giá trị căn nhà bằng tiền mặt, đồng thời giữ lại một khoản dự phòng. Tiền vay người thân cũng cần được tính là nghĩa vụ tài chính phải hoàn trả.\nLãi suất quảng cáo không phải lãi suất bạn trả trong 20 năm​\nLãi suất ưu đãi chỉ áp dụng trong một khoảng thời gian nhất định. Sau đó, khoản vay thường chuyển sang lãi suất thả nổi, được tính theo lãi suất tham chiếu cộng biên độ đã thỏa thuận.\nGiả sử vay 2 tỉ đồng trong 20 năm, trả gốc đều hàng tháng, lãi suất ưu đãi 6%/năm trong năm đầu. Tháng đầu tiên, người vay phải trả khoảng 18,3 triệu đồng, gồm 8,33 triệu đồng tiền gốc và 10 triệu đồng tiền lãi.\nNếu sang năm thứ hai, lãi suất tăng lên 10%/năm, khoản trả ở tháng đầu giai đoạn này tăng lên khoảng 24,2 triệu đồng. Đây là ví dụ giả định, tính theo dư nợ giảm dần, chưa gồm các khoản phí.\nCác chuyên gia cho rằng, khi chọn gói vay, người mua cần hỏi rõ biên độ lãi suất, lãi suất tham chiếu và chu kỳ điều chỉnh. Một gói ưu đãi dài hơn với lãi suất ban đầu cao hơn đôi chút có thể đáng cân nhắc so với gói lãi thấp nhưng ưu đãi ngắn.\nĐặc biệt, nên thử tính khả năng trả nợ khi lãi suất tăng thêm 3-4 điểm %. Nếu thu nhập vẫn đủ trang trải khoản vay và chi tiêu thiết yếu, phương án tài chính sẽ an toàn hơn.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 3,
+   "total_reactions": 0,
+   "base_score": 3.0,
+   "hot_score": 0.712,
+   "top_comments": [],
+   "error": ""
+  },
+  {
+   "thread_id": "1311941",
+   "title": "Giới lập trình Việt xáo trộn vì AI năm 2026",
+   "url": "https://voz.vn/t/gioi-lap-trinh-viet-xao-tron-vi-ai-nam-2026.1311941/",
+   "prefix": "",
+   "op_author": "4 More Years",
+   "op_created_at": "2026-12-21T09:28:16+00:00",
+   "article_url": "https://vnexpress.net/gioi-lap-trinh-viet-xao-tron-vi-ai-nam-2026-5156280.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "AI năm 2026 đang chuyển từ việc hỗ trợ viết code nhanh hơn sang tác nhân tự động hóa quy trình, tái định hình vai trò lập trình viên tại Việt Nam.\nKhác với 2025, lĩnh vực phát triển phần mềm năm 2026 chứng kiến bước chuyển từ công cụ gợi ý mã nguồn sang tác nhân tự hành. Các mô hình AI lập trình liên tục cải tiến vượt xa dự đoán của nhiều người, với khả năng trực tiếp phân tích yêu cầu, viết code trên nhiều tệp tin, kiểm thử, sửa lỗi và tham gia vận hành hệ thống, xóa nhòa ranh giới giữa người lên ý tưởng và người thực thi.\n\"Thay đổi lớn nhất của năm 2026 là doanh nghiệp không chỉ cần người biết viết code, mà cần người hiểu bài toán, thiết kế được hệ thống, kiểm tra chất lượng, bảo mật dữ liệu và biết sử dụng AI hiệu quả\", TS Lê Duy Tân, giảng viên khoa Công nghệ Thông tin, trường Đại học Quốc tế - Đại học Quốc gia TP HCM, nhận định.\nThị trường nhân lực phân hóa\n​\nSự thay đổi nhanh chóng làm phân hóa thị trường nhân lực công nghệ. Doanh nghiệp giảm nhu cầu tuyển dụng ở các vị trí lập trình cơ bản, ưu tiên nhân sự có khả năng giải quyết bài toán phức tạp và khai thác AI để nâng cao năng suất.\nĐiều này thể hiện qua khảo sát trong tháng 11 của\nVnExpress\nvới 4.334 người làm trong lĩnh vực IT - phần mềm. Chỉ 12% cho biết công việc của họ chưa chịu ảnh hưởng từ AI. 52% đang phải học thêm kỹ năng để tránh nguy cơ mất việc, hơn 20% thậm chí phải chuyển nghề hoặc làm thêm công việc khác, trong khi 10% vẫn đang tìm kiếm công việc mới trong ngành công nghệ.\nHơn một nửa trong số 4.334 người trong lĩnh vực IT-phần mềm được khảo sát cho biết phải học thêm các kỹ năng mới để tránh bị sa thải. Nguồn:\nVnExpress\n\"Những con số trên phản ánh tâm lý bất an ngày càng rõ trong cộng đồng lập trình viên\", Nguyễn Đức Hoài, nhà đồng sáng lập kiêm CEO Bizino, nhận xét. \"AI chưa thay thế hoàn toàn người làm phần mềm, nhưng đã bắt đầu đảm nhận nhiều đầu việc vốn thường giao cho nhân sự cấp thấp, như viết mã theo đặc tả, tạo giao diện, xây dựng chức năng cơ bản và kiểm thử\".\nViệc tuyển dụng cũng thay đổi mạnh mẽ, khi các vị trí liên quan AI có xu hướng tăng so với lập trình viên \"truyền thống\".\nBáo cáo JobOKO công bố ngày 10/12 cho thấy số tin tuyển dụng IT - phần mềm giảm 18% so với năm trước. Riêng nhóm ứng viên có dưới một năm kinh nghiệm giảm 26%, trong khi tin tuyển lập trình viên AI (AI Developer) tăng vọt lên 84,7%. Bên cạnh đó, mức lương trung vị dành cho người mới vào nghề còn 8-14 triệu đồng mỗi tháng, giảm so với 10-15 triệu đồng năm trước. Tuy nhiên, có tới 44% doanh nghiệp sẵn sàng trả lương cao hơn cho ứng viên sử dụng AI tốt.\nBáo cáo xu hướng tuyển dụng 2025-2026 của nền tảng việc làm ITViec đầu năm chỉ ra, thị trường có dấu hiệu phục hồi nhưng trở nên \"kén chọn\" hơn. Có 66,1% doanh nghiệp tăng nhân sự IT năm 2025 và 69,6% dự kiến tiếp tục tăng trong 2026, còn 34,3% nói AI giúp cải thiện năng suất nên không cần tuyển thêm.\nCòn theo Báo cáo thị trường lao động 2026 của Navigos Group, khả năng hiểu và ứng dụng công nghệ trong công việc, gồm AI, là yêu cầu hàng đầu (76,8%), nhưng sự gia tăng của các ngành công nghệ cao như AI, Fintech, và Big Data đang đẩy mạnh việc tìm kiếm nhân lực có kỹ năng chuyên sâu hơn thay vì sinh viên mới ra trường.\nMinh họa lập trình viên trước \"dòng xoáy\" AI Agent. Ảnh:\nChatGPT\nDẫn khảo sát tại một trường đại học kỹ thuật ở TP HCM, ông Hoài chỉ ra trung bình cứ 10 sinh viên ngành công nghệ sắp hoặc mới tốt nghiệp, có 6 người chưa tìm được việc phù hợp. Theo ông, số liệu chưa đại diện cho sinh viên công nghệ tại TP HCM hay cả nước, nhưng phần nào phản ánh sự phân hóa trong thị trường nhân lực, khi doanh nghiệp giảm nhu cầu với một số vị trí lập trình cơ bản, đồng thời tăng tìm kiếm nhân sự có thể đảm nhận công việc phức tạp và khai thác AI để nâng năng suất.\nCũng theo chuyên gia, bên cạnh lập trình viên mới vào nghề và các lập trình viên cũ, tác động của AI còn gắn với đặc điểm ngành công nghệ trong nước, nơi gia công phần mềm (outsourcing) chiếm một phần đáng kể. Trong nhiều năm, các công ty xây dựng mô hình kinh doanh dựa trên việc cung cấp đội ngũ kỹ sư, tính phí theo giờ công hoặc số lượng nhân sự tham gia dự án.\n\"Mô hình bán giờ công gặp nghịch lý: kỹ sư làm nhanh hơn nhờ AI nghĩa là hóa đơn gửi khách nhỏ lại\", ông Hoài phân tích, thêm rằng lợi thế nhân công giá rẻ đang giảm giá trị.\nXu hướng này cũng diễn ra tương tự trên thế giới khi AI đảm nhiệm tỷ trọng lớn trong quá trình viết mã, song song với làn sóng sa thải công nghệ.\nCông cụ Layoff Radar ghi nhận 81.664 vị trí tại 58 công ty bị cắt giảm trong năm 2026 \"có liên hệ với AI\". Còn theo nền tảng theo dõi sa thải Layoffs.fyi, các đợt tái cơ cấu nhân sự công nghệ toàn cầu tiếp tục diễn ra dồn dập trong năm, khi tính đến 16/12, đã có 164.725 nhân viên công nghệ từ 402 công ty trên toàn cầu mất việc.\nThị trường tuyển dụng nhân sự trẻ cũng thu hẹp mạnh. Theo phân tích từ Zurb Radar hồi tháng 11, tỷ lệ tuyển dụng kỹ sư sơ cấp (junior) tại một số công ty AI hàng đầu giảm từ 27% xuống 9%. Riêng tại Mỹ, nghiên cứu công bố tháng 8 của Phòng thí nghiệm Kinh tế Kỹ thuật số - Đại học Stanford và hãng quản lý nguồn nhân lực ADP cho thấy việc làm của nhóm 22-25 tuổi ở các ngành chịu tác động lớn từ AI, như lập trình, giảm 19% so với nhóm cùng tuổi ở những ngành ít ảnh hưởng.\nNhững kỹ sư ở lại cũng đối mặt áp lực nặng nề. Theo báo cáo từ hãng phần mềm đa quốc gia JetBrains (CH Czech) ngày 10/11, hơn một nửa lập trình viên dùng tác nhân AI cho 60% tác vụ công việc, nhưng phần lớn lại tốn thêm thời gian đọc và rà soát mã nguồn do AI sinh ra, gặp khó khăn khi truy vết lỗi và \"cảm thấy ý thức làm chủ mã nguồn suy giảm\".\nCơ hội mới\n​\nBên cạnh sức ép, các chuyên gia đồng tình rằng AI đang mở ra cơ hội cho doanh nghiệp và lập trình viên Việt. Trước đây, nhiều doanh nghiệp vừa và nhỏ không đủ ngân sách phát triển phần mềm riêng, phải sử dụng nền tảng có sẵn. Với AI, giờ đây một nhóm ít kỹ sư có thể xây dựng sản phẩm với chi phí thấp hơn, cũng như rút ngắn thời gian phát triển phiên bản thử nghiệm.\nTheo ông Hoài, ngành lập trình đã bước vào giai đoạn chuyển đổi mạnh mẽ, khi kỹ sư không còn trực tiếp viết toàn bộ mã. Thay vào đó, họ trở thành \"người điều phối\" các hệ thống AI. Doanh nghiệp có thể khai thác các nhu cầu đặc thù trong nước, nơi mô hình AI nước ngoài chưa có sẵn hiểu biết sâu về nghiệp vụ, quy định và thói quen sử dụng.\nDù vậy, Việt Nam cũng đối mặt một số hạn chế. Phần lớn công cụ và mô hình AI phục vụ lập trình đến từ nước ngoài, nên phải cân nhắc việc dữ liệu và mã nguồn đi qua nền tảng bên ngoài. Vấn đề bảo mật, quyền sở hữu trí tuệ, khả năng kiểm soát dữ liệu trở thành yêu cầu quan trọng trong quá trình ứng dụng.\nDự báo năm tới, chuyên gia của Bizino cho rằng việc tuyển dụng tiếp tục phân hóa, với ít vị trí dành cho lập trình viên thuần túy, trong khi nhu cầu về AI, dữ liệu, phân tích nghiệp vụ và kiến trúc phần mềm tăng. Sẽ xuất hiện thêm các nhóm phát triển sản phẩm chỉ 1-3 người, sử dụng AI để phục vụ những nhu cầu chuyên biệt. Các trường đại học và trung tâm đào tạo cần điều chỉnh giáo trình để thu hẹp khoảng cách giữa kiến thức giảng dạy và yêu cầu tuyển dụng.\nVới người học, TS Tân khuyến nghị không nên chỉ tập trung vào cách sử dụng một công cụ AI. Sinh viên cần nắm chắc lập trình cơ bản, cơ sở dữ liệu, backend, API, kiểm thử, bảo mật và tư duy giải quyết vấn đề.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 1,
+   "total_reactions": 0,
+   "base_score": 1.0,
+   "hot_score": 0.227,
+   "top_comments": [],
+   "error": ""
+  }
+ ]
+}
