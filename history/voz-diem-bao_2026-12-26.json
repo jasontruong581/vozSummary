@@ -1,0 +1,2832 @@
+{
+ "source": "https://voz.vn/f/diem-bao.33/",
+ "scraped_at": "2026-12-26T16:12:41.014730+07:00",
+ "weights": {
+  "W_REPLY": 1.0,
+  "W_UNG": 2.0,
+  "GRAVITY": 0.8,
+  "AGE_OFFSET_H": 6.0
+ },
+ "threads": [
+  {
+   "thread_id": "1313618",
+   "title": "Bắt nhóm cascadeur 'Tuấn voi' liên quan phim 'Bạn và bè'",
+   "url": "https://voz.vn/t/bat-nhom-cascadeur-tuan-voi-lien-quan-phim-ban-va-be.1313618/",
+   "prefix": "",
+   "op_author": "manoao",
+   "op_created_at": "2026-12-25T15:29:23+00:00",
+   "article_url": "https://tuoitre.vn/bat-nhom-cascadeur-tuan-voi-lien-quan-phim-ban-va-be-10026122521145554.htm",
+   "article_source": "tuoitre.vn",
+   "article_excerpt": "Mở rộng điều tra vụ án liên quan phim 'Bạn và bè', Công an TP.HCM đã khởi tố nhóm cascadeur do \"Tuấn voi\" làm trưởng nhóm.\nTuấn voi (thứ hai từ trái sang) và các đồng phạm - Ảnh: Công an cung cấp\nNgày 25-12, Công an TP.HCM cho biết quá trình mở rộng điều tra việc sản xuất, đăng tải và phát tán phim ca nhạc \"Bạn và Bè\" đã khởi tố, bắt tạm giam 6 người liên quan.\nTheo kết quả điều tra, những người này được phân công vai trò, nhiệm vụ cụ thể trong quá trình sản xuất phim.\nDù nhận thức rõ phim có nhiều tình tiết bạo lực, cổ xúy lối sống giang hồ, xã hội đen và được sản xuất để đăng tải, phổ biến rộng rãi trên mạng, họ vẫn tham gia.\nTrong đó, Đặng Trung Tuấn (49 tuổi, \"Tuấn voi\") là trưởng nhóm diễn viên đóng thế, trực tiếp phân công các thành viên tham gia đóng phim và phối hợp hướng dẫn diễn xuất tại trường quay.",
+   "status": "ok",
+   "pages_scanned": 17,
+   "replies": 324,
+   "total_reactions": 467,
+   "base_score": 1258.0,
+   "hot_score": 99.816,
+   "top_comments": [
+    {
+     "post_id": "44798966",
+     "number": 2,
+     "author": "Thầy Phán",
+     "url": "https://voz.vn/p/44798966/",
+     "created_at": "2026-12-25T15:29:54+00:00",
+     "reactions": 3,
+     "text": "đi nguyên ekip rồi"
+    },
+    {
+     "post_id": "44798967",
+     "number": 3,
+     "author": "manoao",
+     "url": "https://voz.vn/p/44798967/",
+     "created_at": "2026-12-25T15:30:13+00:00",
+     "reactions": 3,
+     "text": "Có phải chú này tham gia running man ko các fen?"
+    },
+    {
+     "post_id": "44798971",
+     "number": 4,
+     "author": "TheCat90",
+     "url": "https://voz.vn/p/44798971/",
+     "created_at": "2026-12-25T15:31:00+00:00",
+     "reactions": 3,
+     "text": "thấy caseuder trong miền nam thì nhiều nhỉ, đa số học hết cấp 2 3 rồi theo nghề... nhưng kiểu rất hay ta đây vì quen vs diễn viên rồi đoàn phim lắm."
+    },
+    {
+     "post_id": "44798973",
+     "number": 5,
+     "author": "Ní nuận 3 xu",
+     "url": "https://voz.vn/p/44798973/",
+     "created_at": "2026-12-25T15:31:19+00:00",
+     "reactions": 3,
+     "text": "đù, nhóm ông này đóng thế thôi mà cũng bắt vailol thật"
+    },
+    {
+     "post_id": "44798977",
+     "number": 6,
+     "author": "condor0000",
+     "url": "https://voz.vn/p/44798977/",
+     "created_at": "2026-12-25T15:31:58+00:00",
+     "reactions": 3,
+     "text": "Có khi nào sau này có ông cụ 90 tuổi bị bắt vì quay cái clip lúc 5 tuổi ko nhỉ"
+    },
+    {
+     "post_id": "44798980",
+     "number": 7,
+     "author": "TheCat90",
+     "url": "https://voz.vn/p/44798980/",
+     "created_at": "2026-12-25T15:32:42+00:00",
+     "reactions": 3,
+     "text": "cái vấn đề là sau này ngành nghề hay gì cũng phải bằng cấp đàng hoàng thôi... và phải có giấy phép xin phép."
+    },
+    {
+     "post_id": "44798985",
+     "number": 8,
+     "author": "Honekawa Suneo",
+     "url": "https://voz.vn/p/44798985/",
+     "created_at": "2026-12-25T15:33:05+00:00",
+     "reactions": 3,
+     "text": "Kiểu này thì francis coppola cũng phải xộ khám vì seri bố già"
+    },
+    {
+     "post_id": "44798986",
+     "number": 9,
+     "author": "Ksatriya",
+     "url": "https://voz.vn/p/44798986/",
+     "created_at": "2026-12-25T15:33:07+00:00",
+     "reactions": 3,
+     "text": "Đóng thế thôi mà cũng bắt thì vl lắm rồi"
+    },
+    {
+     "post_id": "44798999",
+     "number": 11,
+     "author": "anhkhoviai",
+     "url": "https://voz.vn/p/44798999/",
+     "created_at": "2026-12-25T15:34:57+00:00",
+     "reactions": 3,
+     "text": "Bé này kháu quá\nĐúng là phí của giời"
+    },
+    {
+     "post_id": "44799005",
+     "number": 12,
+     "author": "Galatous đại đế",
+     "url": "https://voz.vn/p/44799005/",
+     "created_at": "2026-12-25T15:35:47+00:00",
+     "reactions": 3,
+     "text": "ừ, cái nghề nghiệp này hợp pháp, thuê thì mần thoy mà nhỉ?"
+    },
+    {
+     "post_id": "44799013",
+     "number": 14,
+     "author": "Galatous đại đế",
+     "url": "https://voz.vn/p/44799013/",
+     "created_at": "2026-12-25T15:36:49+00:00",
+     "reactions": 3,
+     "text": "gì vậy, có thấy ai ta đây đâu, mấy anh này là cascaduer xong chuyên vào mấy vai phản diện mà"
+    },
+    {
+     "post_id": "44799015",
+     "number": 15,
+     "author": "Esvince",
+     "url": "https://voz.vn/p/44799015/",
+     "created_at": "2026-12-25T15:36:58+00:00",
+     "reactions": 3,
+     "text": "Mé đừng hốt actionC nha\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44799020",
+     "number": 16,
+     "author": "kangulai",
+     "url": "https://voz.vn/p/44799020/",
+     "created_at": "2026-12-25T15:37:44+00:00",
+     "reactions": 3,
+     "text": "xong luôn , vừa đóng boss long diên hương"
+    },
+    {
+     "post_id": "44799023",
+     "number": 17,
+     "author": "bhp123",
+     "url": "https://voz.vn/p/44799023/",
+     "created_at": "2026-12-25T15:37:52+00:00",
+     "reactions": 3,
+     "text": "cười ẻ, hóng bắt luôn tổ hậu cần."
+    },
+    {
+     "post_id": "44799025",
+     "number": 18,
+     "author": "just.let.it.be",
+     "url": "https://voz.vn/p/44799025/",
+     "created_at": "2026-12-25T15:38:21+00:00",
+     "reactions": 3,
+     "text": "Thế giới có 1 không 2. Anh nào có điều kiện đi đi mà làm con người"
+    },
+    {
+     "post_id": "44799032",
+     "number": 19,
+     "author": "TheCat90",
+     "url": "https://voz.vn/p/44799032/",
+     "created_at": "2026-12-25T15:38:55+00:00",
+     "reactions": 3,
+     "text": "long diên hương ra rạp có xin phép mà fen, nhưng tôi đi coi thì toàn tụi style jet jet rồi boy phố thêm con ghệ múp béo đeo kính nữa..."
+    },
+    {
+     "post_id": "44799044",
+     "number": 21,
+     "author": "Jamal Musiala",
+     "url": "https://voz.vn/p/44799044/",
+     "created_at": "2026-12-25T15:40:02+00:00",
+     "reactions": 3,
+     "text": "2 năm nay phim việt lên trình được tí nhờ đám cascadeur quốc thịnh này + đám actionc làm mấy phim hành động như long diên hương, trại buôn trại giam\ngiờ đấm quả này chắc phim việt lại quay về cái máng tình cảm gia đình quá"
+    },
+    {
+     "post_id": "44799045",
+     "number": 22,
+     "author": "VitConHocBoi",
+     "url": "https://voz.vn/p/44799045/",
+     "created_at": "2026-12-25T15:40:06+00:00",
+     "reactions": 3,
+     "text": "Bảo sao 1000 năm lác đác vài tác phẩm. Cứ vài chục năm lại có ông vua phá đến sụm luôn"
+    },
+    {
+     "post_id": "44799048",
+     "number": 23,
+     "author": "vaixoai",
+     "url": "https://voz.vn/p/44799048/",
+     "created_at": "2026-12-25T15:40:18+00:00",
+     "reactions": 3,
+     "text": "Ô tuấn voi này đóng khá nhiều phim. Tuổi nghề lâu năm. Họ chỉ là cascadeur mà cũng bị bắt"
+    },
+    {
+     "post_id": "44799070",
+     "number": 28,
+     "author": "duy289",
+     "url": "https://voz.vn/p/44799070/",
+     "created_at": "2026-12-25T15:44:20+00:00",
+     "reactions": 3,
+     "text": "dm vớ vẩn vc này p bắt b đạo diễn vs bọn duyệt chứ , og tuans voi này trc xem cái truy tìm long diên hương boss cuối hay\nvia\ntheNEXTvoz\nfor iPhone"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313741",
+   "title": "Tác giả robot \"nữ cảnh sát AI\": Chỉ có một tuần để làm ngoại hình",
+   "url": "https://voz.vn/t/tac-gia-robot-nu-canh-sat-ai-chi-co-mot-tuan-de-lam-ngoai-hinh.1313741/",
+   "prefix": "",
+   "op_author": "The Tower 8",
+   "op_created_at": "2026-12-26T05:37:43+00:00",
+   "article_url": "https://dantri.com.vn/cong-nghe/tac-gia-robot-nu-canh-sat-ai-chi-co-mot-tuan-de-lam-ngoai-hinh-20261225175818715.htm?fbclid=IwdGRleAWcMZZleHRuA2FlbQIxMQBwZG9mBWZkaWQWUU3-Tl1M87w-4NzGvhqECsKCdkUAz3NydGMGYXBwX2lkCjY2Mjg1NjgzNzkAAR-lsNZweNH4rCuqpKoCFivNQknOcCoLLX7zzLknuzuHsUZF28IhBOVYYV2DcA_aem_Owp5Q-B8w6CEld-lE654BA",
+   "article_source": "dantri.com.vn",
+   "article_excerpt": "Robot AI tạo hình nữ cảnh sát tại Ninh Bình là kết quả của quá trình nghiên cứu, phát triển kéo dài khoảng 3 tháng trên nền tảng công nghệ doanh nghiệp đã làm chủ từ trước.​\nNgày 21/12, Công an tỉnh Ninh Bình ra mắt Bộ phận tiếp nhận và trả kết quả tập trung, trong đó có\nrobot AI tạo hình nữ cảnh sát\n, được giới thiệu là trợ lý thông minh hỗ trợ người dân thực hiện thủ tục hành chính.\nNgay sau khi xuất hiện, hình ảnh robot AI tạo hình nữ cảnh sát đã thu hút sự chú ý của cộng đồng mạng. Phóng viên báo\nDân trí\nđã tìm gặp TS Vũ Ngọc Thương, đại diện đơn vị phát triển, để tìm hiểu về quá trình nghiên cứu, thiết kế và chế tạo robot này.\nLãnh đạo Công an tỉnh Ninh Bình kiểm tra robot AI hình nữ chiến sĩ công an tại điểm đón tiếp phục vụ người dân (Ảnh: Công an Ninh Bình).\nChỉ có một tuần để hoàn thiện tạo hình nữ cảnh sát cho robot\n“Ngay sau khi hình ảnh robot AI tạo hình nữ cảnh sát xuất hiện trên mạng xã hội, chúng tôi nhận được nhiều ý kiến góp ý về ngoại hình. Những nhận xét này là có cơ sở”, TS Vũ Ngọc Thương, đại diện đơn vị phát triển robot, chia sẻ.\nDiện mạo của robot đã được điều chỉnh sau khi nhận được nhiều ý kiến trái chiều (Ảnh: Nhân vật cung cấp).",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 78,
+   "total_reactions": 76,
+   "base_score": 230.0,
+   "hot_score": 37.618,
+   "top_comments": [
+    {
+     "post_id": "44802506",
+     "number": 2,
+     "author": "fearless1",
+     "url": "https://voz.vn/p/44802506/",
+     "created_at": "2026-12-26T05:38:59+00:00",
+     "reactions": 3,
+     "text": "Sao giống giống câu: \"Địa bàn rộng lực lượng mỏng\" ấy nhể"
+    },
+    {
+     "post_id": "44802511",
+     "number": 4,
+     "author": "sharegamemobi",
+     "url": "https://voz.vn/p/44802511/",
+     "created_at": "2026-12-26T05:39:41+00:00",
+     "reactions": 3,
+     "text": "không phải 1 lần, cha nội này bị làm sao ấy, gắn chatbot vào ma nơ canh rồi bảo là robot"
+    },
+    {
+     "post_id": "44802513",
+     "number": 5,
+     "author": "Bạo Chúa TLrex",
+     "url": "https://voz.vn/p/44802513/",
+     "created_at": "2026-12-26T05:40:20+00:00",
+     "reactions": 3,
+     "text": "Tôi muốn góp ý cho tác giả thì liên hệ ntn hả anh em vozer ?"
+    },
+    {
+     "post_id": "44802525",
+     "number": 6,
+     "author": "Mactinos",
+     "url": "https://voz.vn/p/44802525/",
+     "created_at": "2026-12-26T05:42:17+00:00",
+     "reactions": 3,
+     "text": "Anh thích góp ý hay góp ngân sách 30tr"
+    },
+    {
+     "post_id": "44802583",
+     "number": 14,
+     "author": "LuaChayRatTo",
+     "url": "https://voz.vn/p/44802583/",
+     "created_at": "2026-12-26T05:48:19+00:00",
+     "reactions": 3,
+     "text": "Liên hệ thằng shop chuối 18 nó lôi mấy con búp bê xinh\nXắn về gắn lên có phải đẹp ko\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44802601",
+     "number": 16,
+     "author": "Anhhungz",
+     "url": "https://voz.vn/p/44802601/",
+     "created_at": "2026-12-26T05:50:38+00:00",
+     "reactions": 3,
+     "text": "Như vậy là quá giỏi r"
+    },
+    {
+     "post_id": "44802634",
+     "number": 17,
+     "author": "ruomal3",
+     "url": "https://voz.vn/p/44802634/",
+     "created_at": "2026-12-26T05:54:48+00:00",
+     "reactions": 3,
+     "text": "Chắc conan tỉnh đói dự án quá, vớ bừa con maneqin kinh dị này để giải ngân kịp\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44802720",
+     "number": 20,
+     "author": "apolong3011",
+     "url": "https://voz.vn/p/44802720/",
+     "created_at": "2026-12-26T06:04:49+00:00",
+     "reactions": 3,
+     "text": "Kiểu tri thức già lỗi thời, thẩm mỹ cổ hủ nhưng bảo thủ. Xem các sản phẩm trước cũng xấu đau đớn, công nghệ với cơ khí thì thôi khỏi nói vì nó là lạc hậu chung rồi."
+    },
+    {
+     "post_id": "44802866",
+     "number": 24,
+     "author": "moi den",
+     "url": "https://voz.vn/p/44802866/",
+     "created_at": "2026-12-26T06:21:15+00:00",
+     "reactions": 3,
+     "text": "ông VNT này trình độ yếu kém, nhận thức ảo tưởng thì không nói làm gì. Nhưng thằng nào bên trên duyệt, hội đồng nào thông qua cho phép ông này nghiên cứu và đưa ra sản phẩm như thế này (không phải 1 lần) mới xứng đáng là lũ sv"
+    },
+    {
+     "post_id": "44802925",
+     "number": 29,
+     "author": "PerseaAmericana",
+     "url": "https://voz.vn/p/44802925/",
+     "created_at": "2026-12-26T06:28:46+00:00",
+     "reactions": 3,
+     "text": "Thế này mà cũng làm tiến sĩ được"
+    },
+    {
+     "post_id": "44802944",
+     "number": 33,
+     "author": "newmoonzz",
+     "url": "https://voz.vn/p/44802944/",
+     "created_at": "2026-12-26T06:32:57+00:00",
+     "reactions": 3,
+     "text": "Tiến sĩ kỹ thuật Nga ?\nNhư vậy có thể khẳng định mấy thằng ngú tro toàn làm ra những thứ rác phẩm.\nThứ nó làm tốt nhất là sản xuất phân bón"
+    },
+    {
+     "post_id": "44803118",
+     "number": 41,
+     "author": "Conan áo vàng",
+     "url": "https://voz.vn/p/44803118/",
+     "created_at": "2026-12-26T06:57:25+00:00",
+     "reactions": 3,
+     "text": "Thằng tiến sĩ giấy này lại sân sau các cốp, bày ngâm cứu rác đớp ngân sách rồi. Thêm thói hám fame, d' biết xấu hổ còn trường mặt lên truyền thông gáy"
+    },
+    {
+     "post_id": "44803124",
+     "number": 42,
+     "author": "Bát Hoàng Đế",
+     "url": "https://voz.vn/p/44803124/",
+     "created_at": "2026-12-26T06:58:14+00:00",
+     "reactions": 3,
+     "text": "Trong nước còn quá nhiều thể loại kiểu này, cái gu thẩm mỹ rất là ba chấm từ kiến trúc kiểu trọc phú cho tới cách ăn mặc, sinh hoạt, lễ nghi copy lai tạp chẳng hề toát ra địa vị vốn có, lỗi thời lạc hậu nhưng họ nghĩ họ oai lắm nên thích khoe mẽ. Cái vấn đề này người trong cuộc ngại nói thẳng để giữ mặt mũi, còn khen đãi bôi để đám này tiếp tục làm khùng làm điên cho mấy thứ sến sẩm, thủ cựu của chúng\nCòn tiên sư thằng cốp nào duyệt luôn, tầm này ai cũng thấy nhục với xấu hổ khó xử vc"
+    },
+    {
+     "post_id": "44803979",
+     "number": 71,
+     "author": "god_bless_you",
+     "url": "https://voz.vn/p/44803979/",
+     "created_at": "2026-12-26T08:55:19+00:00",
+     "reactions": 3,
+     "text": "Ưu điểm gì? Đưa ra để nghiệm thu lấy tiền thôi. Vài bữa lại bỏ xó giống như đề án dùng xe đạp đi tuần ấy mà."
+    },
+    {
+     "post_id": "44802552",
+     "number": 10,
+     "author": "namanhgroup",
+     "url": "https://voz.vn/p/44802552/",
+     "created_at": "2026-12-26T05:45:21+00:00",
+     "reactions": 2,
+     "text": "Màn hình+ 4 bánh có điều khiển+ manocanh thành robot đeck mà suy nghĩ của mình nó phải khác chứ nhể."
+    },
+    {
+     "post_id": "44802897",
+     "number": 26,
+     "author": "Chihiro Onitsuka",
+     "url": "https://voz.vn/p/44802897/",
+     "created_at": "2026-12-26T06:25:03+00:00",
+     "reactions": 2,
+     "text": "tính vibe code con game\nnvc là người chưa làm giấy tờ vi phạm pháp luật đi cầm giấy tờ đi tới các cửa để hoàn thành giấy tờ\ncòn con ma là 2 vị này không biết có bị bắt đi tù không"
+    },
+    {
+     "post_id": "44802899",
+     "number": 27,
+     "author": "khoaaka",
+     "url": "https://voz.vn/p/44802899/",
+     "created_at": "2026-12-26T06:25:31+00:00",
+     "reactions": 2,
+     "text": "TS kỹ thuật Nga... Mẹ đúng tiến sĩ dỏm rồi, 3 con robot này cho sinh viên làm còn đc, chả biết cần đến tiến sĩ làm gì... À mà giá đến 50 củ k ta\nSent from Xiaomi Redmi Note 8 via\nVOZVNApp"
+    },
+    {
+     "post_id": "44802972",
+     "number": 35,
+     "author": "manoao",
+     "url": "https://voz.vn/p/44802972/",
+     "created_at": "2026-12-26T06:36:03+00:00",
+     "reactions": 2,
+     "text": "Thật trùng hợp là khủng long\nlà robot của siêu nhân xanh - Tommy - Power Ranger."
+    },
+    {
+     "post_id": "44803335",
+     "number": 50,
+     "author": "khoaaka",
+     "url": "https://voz.vn/p/44803335/",
+     "created_at": "2026-12-26T07:27:42+00:00",
+     "reactions": 2,
+     "text": "ng thân với kiểu này cũng khổ lắm... con cái thì học tính gia trưởng, điên điên.. anh em thì k bất hòa mới lạ"
+    },
+    {
+     "post_id": "44803379",
+     "number": 52,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44803379/",
+     "created_at": "2026-12-26T07:32:10+00:00",
+     "reactions": 2,
+     "text": "Chắc tính năng chính là cái remote bấm chuyển bài"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313770",
+   "title": "Triển khai đề án điều chỉnh tổ chức Quân đội",
+   "url": "https://voz.vn/t/trien-khai-de-an-dieu-chinh-to-chuc-quan-doi.1313770/",
+   "prefix": "",
+   "op_author": "lucifer_9",
+   "op_created_at": "2026-12-26T07:08:58+00:00",
+   "article_url": "https://www.qdnd.vn/quoc-phong-an-ninh/tin-tuc/trien-khai-de-an-dieu-chinh-to-chuc-quan-doi-1070587",
+   "article_source": "qdnd.vn",
+   "article_excerpt": "Theo Đề án, Bộ Quốc phòng tiếp tục điều chỉnh tổ chức, biên chế một số cơ quan, đơn vị theo hướng tinh gọn, phù hợp với yêu cầu, nhiệm vụ trong tình hình mới. Trong đó, có phương án sáp nhập\nCảnh sát biển Việt Nam vào Bộ đội Biên phòng\n; tổ chức lại\nTổng cục Công nghiệp quốc phòng thành Cục Công nghiệp quốc phòng\n; sáp nhập Binh đoàn 11 với Binh đoàn 12, Binh đoàn 15 với Binh đoàn 16. Khối kho, trạm, xưởng thuộc ngành hậu cần - kỹ thuật thực hiện điều chỉnh tổ chức biên chế theo Đề án KA-10, 08-KT đã được Bộ Quốc phòng phê duyệt. Một số nhà trường Quân đội cũng được sắp xếp, sáp nhập trong đợt này...\nTCCN xuống C, biên chế đang 600 xuống 200, nghe nói dân tình giờ nhốn nháo lắm",
+   "status": "ok",
+   "pages_scanned": 5,
+   "replies": 81,
+   "total_reactions": 48,
+   "base_score": 177.0,
+   "hot_score": 33.298,
+   "top_comments": [
+    {
+     "post_id": "44803314",
+     "number": 5,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44803314/",
+     "created_at": "2026-12-26T07:24:23+00:00",
+     "reactions": 3,
+     "text": "Cắt giảm từ 600 xuống 200 người thế này thì đúng là khối lượng công việc dồn lại oải phết đấy"
+    },
+    {
+     "post_id": "44803353",
+     "number": 7,
+     "author": "fearless1",
+     "url": "https://voz.vn/p/44803353/",
+     "created_at": "2026-12-26T07:29:41+00:00",
+     "reactions": 3,
+     "text": "Ưng"
+    },
+    {
+     "post_id": "44803398",
+     "number": 13,
+     "author": "lucylu",
+     "url": "https://voz.vn/p/44803398/",
+     "created_at": "2026-12-26T07:34:55+00:00",
+     "reactions": 3,
+     "text": "Giải tán thì hợp lý hơn. Đằng nào VN cũng chiến tranh toàn dân. Nên công an kiêm nhiệm bảo quản vũ khí và công tác huấn luyện là được. Không cần nghĩa vụ quân sự luôn. Hằng năm chọn ra vài dịp tập huấn toàn dân."
+    },
+    {
+     "post_id": "44803412",
+     "number": 15,
+     "author": "Tsuburaya Mitsuhiko",
+     "url": "https://voz.vn/p/44803412/",
+     "created_at": "2026-12-26T07:37:07+00:00",
+     "reactions": 3,
+     "text": "khoác đéo gì fen. bản thân bác nghĩ lên tới tướng quân trấn thủ 1 phương là cực phẩm rồi, k ngờ có ngày lên tới thượng thư. tâm chỉ muốn an phận ko tranh đấu, nhưng vào thế rồi ko quyết nên giờ thất bại ê chề thôi. trước hoa sơn luận kiếm bọn đàn em chạy truyền thông bẩn làm bác tôi ngứa mắt. còn cho giữ mạng là may lắm rồi"
+    },
+    {
+     "post_id": "44803506",
+     "number": 27,
+     "author": "fantacocola2",
+     "url": "https://voz.vn/p/44803506/",
+     "created_at": "2026-12-26T07:50:55+00:00",
+     "reactions": 3,
+     "text": "Học anh em sát cạnh cắt luôn mảng kinh tế của Quân đội mới đúng"
+    },
+    {
+     "post_id": "44803618",
+     "number": 43,
+     "author": "Tsuburaya Mitsuhiko",
+     "url": "https://voz.vn/p/44803618/",
+     "created_at": "2026-12-26T08:07:26+00:00",
+     "reactions": 3,
+     "text": "lúc đó là đang đỉnh cao vinh quang vì vừa đánh thắng 2 đế quốc+ nhận đồ viện trợ của top sever nên mộng tiểu bá vl lắm. thằng tàu mà ko quậy phía bắc có khi chiếm mẹ cam bốt+ thái dúi rồi chưa biết chừng. lúc đó là máu chiến thật. còn giờ bộ đội đánh đấm đéo gì nổi, có xung đột thì lo đu càng thôi chứ ở lại sao đối mặt với quần chúng nhân dân"
+    },
+    {
+     "post_id": "44803674",
+     "number": 49,
+     "author": "Mochi0112",
+     "url": "https://voz.vn/p/44803674/",
+     "created_at": "2026-12-26T08:13:36+00:00",
+     "reactions": 3,
+     "text": "Mẹ kể ra ông chú tôi ngon vl. Sn 80 mà xin về sớm theo 178 sau sáp nhập được 1ty9.\nXưa chuyên làm tuyển quân cho thành đội ở tỉnh lẻ với tổ chức bắn pháo hoa các sự kiện của Tp nên giờ mở đại lý bán pháo hoa của BQP tết năm vừa rồi bán hơn 7 tỷ tiền pháo hoa.\nGiờ ăn lãi ngân hàng, kinh doanh pháo hoa mà vẫn có lương hưu ngon ơ, ở lại cứ đấu đá cũng mệt."
+    },
+    {
+     "post_id": "44803347",
+     "number": 6,
+     "author": "GeorgeOrwell",
+     "url": "https://voz.vn/p/44803347/",
+     "created_at": "2026-12-26T07:28:44+00:00",
+     "reactions": 2,
+     "text": "haizz bp,csb,kn về siu bụ .... của thiên thì trả địa\n..."
+    },
+    {
+     "post_id": "44803432",
+     "number": 18,
+     "author": "Agent Orange",
+     "url": "https://voz.vn/p/44803432/",
+     "created_at": "2026-12-26T07:39:52+00:00",
+     "reactions": 2,
+     "text": "Lrex mới là Khuôn Dận. Còn sông chỉ cỡ Dận Tự thôi."
+    },
+    {
+     "post_id": "44803436",
+     "number": 19,
+     "author": "lucylu",
+     "url": "https://voz.vn/p/44803436/",
+     "created_at": "2026-12-26T07:40:23+00:00",
+     "reactions": 2,
+     "text": "Sơn tinh biết Thuỷ tinh gan thỏ đế không thể làm việc lớn nên không lo. Chứ mà trúng ông khác thì nó phang nát ghế lâu rồi."
+    },
+    {
+     "post_id": "44803476",
+     "number": 25,
+     "author": "GeorgeOrwell",
+     "url": "https://voz.vn/p/44803476/",
+     "created_at": "2026-12-26T07:46:22+00:00",
+     "reactions": 2,
+     "text": ") cam nó nhăm nhe, thằng anh thì lấn đất ... bình dữ lắm\n) hình map bố trận của thằng anh đi"
+    },
+    {
+     "post_id": "44803795",
+     "number": 59,
+     "author": "finestacreepy",
+     "url": "https://voz.vn/p/44803795/",
+     "created_at": "2026-12-26T08:29:31+00:00",
+     "reactions": 2,
+     "text": "Nếu k thể thương lượng thì cách duy nhất là đem tanks vào thẳng 3 đình bốc hết những kẻ ngáng đường đi là xong (như lão yeltsin từng làm ấy) nhưng tóm lại ngài thượng thư k có lá gan đó đâu, cũng chỉ là chuyện lợi ích nhóm mà thôi, cái gì chẳng có cách giải quyết, có phỏng?"
+    },
+    {
+     "post_id": "44803271",
+     "number": 3,
+     "author": "Nhatnang214",
+     "url": "https://voz.vn/p/44803271/",
+     "created_at": "2026-12-26T07:19:16+00:00",
+     "reactions": 1,
+     "text": "200 người mà ngồi ở văn phòng chỗ Đại Mỗ thì cũng thênh thang lắm.\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44803390",
+     "number": 11,
+     "author": "Sutubonphuong",
+     "url": "https://voz.vn/p/44803390/",
+     "created_at": "2026-12-26T07:33:47+00:00",
+     "reactions": 1,
+     "text": "Thủy Tinh giống Triệu Khương Dận, cũng dx đàn em khoác long bào lên người\nNhưng ông không có cái dũng khí của người xưa"
+    },
+    {
+     "post_id": "44803391",
+     "number": 12,
+     "author": "namanhgroup",
+     "url": "https://voz.vn/p/44803391/",
+     "created_at": "2026-12-26T07:33:49+00:00",
+     "reactions": 1,
+     "text": "Tháng 11/1963"
+    },
+    {
+     "post_id": "44803461",
+     "number": 22,
+     "author": "HuongKon",
+     "url": "https://voz.vn/p/44803461/",
+     "created_at": "2026-12-26T07:43:13+00:00",
+     "reactions": 1,
+     "text": "Khối quản lý về cấp cục, dồn nhà máy vào làm Tập đoàn/tổng công ty công nghiệp quốc phòng, CEO thằng sau chắc vẫn Trung tướng"
+    },
+    {
+     "post_id": "44803555",
+     "number": 35,
+     "author": "Toler111",
+     "url": "https://voz.vn/p/44803555/",
+     "created_at": "2026-12-26T07:58:03+00:00",
+     "reactions": 1,
+     "text": "sông nhìn mặt hèn bỏ mẹ, dám làm gì đâu"
+    },
+    {
+     "post_id": "44803617",
+     "number": 42,
+     "author": "Toler111",
+     "url": "https://voz.vn/p/44803617/",
+     "created_at": "2026-12-26T08:07:25+00:00",
+     "reactions": 1,
+     "text": "bỏ luôn cái tổng cục chính trị, bỏ luôn chế độ chính ủy/chính trị viên thì tiết kiệm dc khối tiền nuôi đám này"
+    },
+    {
+     "post_id": "44803635",
+     "number": 46,
+     "author": "lethuc43",
+     "url": "https://voz.vn/p/44803635/",
+     "created_at": "2026-12-26T08:09:31+00:00",
+     "reactions": 1,
+     "text": "Cái TC CNQP này quản lý 1 đống doanh nghiệp. Chắc sắp tới cô đặc lại chỉ cho quản lý 1 số DN chiến lược sản xuất vũ khí. Còn các DN mang tính dân sự thì đẩy ra khỏi QĐ hoặc cho bên khác quản lý."
+    },
+    {
+     "post_id": "44803779",
+     "number": 57,
+     "author": "Demacia2214",
+     "url": "https://voz.vn/p/44803779/",
+     "created_at": "2026-12-26T08:27:47+00:00",
+     "reactions": 1,
+     "text": "từ lúc nó lên tới giờ có phát ngôn nào của nó là thật chưa"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313747",
+   "title": "Người tặng vé số trúng độc đắc ở Tây Ninh: Thêm bốn người tìm đến cảm ơn",
+   "url": "https://voz.vn/t/nguoi-tang-ve-so-trung-doc-dac-o-tay-ninh-them-bon-nguoi-tim-den-cam-on.1313747/",
+   "prefix": "",
+   "op_author": "duoitoasenvang9x",
+   "op_created_at": "2026-12-26T05:51:41+00:00",
+   "article_url": "https://tienphong.vn/nguoi-tang-ve-so-trung-doc-dac-o-tay-ninh-them-bon-nguoi-tim-den-cam-on-post1906251.tpo",
+   "article_source": "tienphong.vn",
+   "article_excerpt": "Sau khi tặng vé số giúp bảy người trúng giải đặc biệt và một người trúng giải phụ đặc biệt, ông Lê Hoàng Hiếu (sinh năm 1980, ngụ ở xã Mỹ Hạnh, tỉnh Tây Ninh) tiếp tục được bốn người trúng thưởng tìm đến tặng tiền cảm ơn.\nNgày 25/12, trao đổi với phóng viên, ông Hiếu cho biết vẫn đi làm công nhân tại một công ty cách nhà khoảng 8km. Do thường xuyên tăng ca đến 22h, ông nhờ người thân nhận giúp tiền cảm ơn từ những người trúng thưởng.\nÔng Hiếu đang làm công nhân một công ty trên địa bàn. (Ảnh: M.D)\nTheo anh Minh Dũng, người thân ông Hiếu, đến sáng 25/12, ngoài một người đàn ông tên Minh đã tặng 200 triệu đồng, có thêm 4 người tìm đến gửi tiền cảm ơn.\nTrong đó, hai người tự nhận trúng giải đặc biệt, mỗi người tặng ông Hiếu 10 triệu đồng. Hai người trúng giải phụ đặc biệt (50 triệu đồng/giải) lần lượt tặng 2 triệu đồng và 10 triệu đồng.\nÔng Hiếu cho biết một số người trúng giải đặc biệt sau khi nhận thưởng thực tế khoảng 1,8 tỷ đồng đã quay lại tặng tiền. Ông cảm thấy vui và trân trọng tình cảm của mọi người.\nVới số tiền được tặng, ông đã mua gạch, sắt, thép, xi măng để chuẩn bị xây lại căn nhà bằng tôn cũ đã xuống cấp nhiều năm. Theo tính toán, số tiền hiện có gần đủ xây nhà, ông sẽ tiếp tục đi làm, dành dụm thêm để hoàn thiện và lắp cửa.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 59,
+   "total_reactions": 59,
+   "base_score": 177.0,
+   "hot_score": 29.536,
+   "top_comments": [
+    {
+     "post_id": "44802631",
+     "number": 2,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44802631/",
+     "created_at": "2026-12-26T05:54:04+00:00",
+     "reactions": 3,
+     "text": "“ Trong đó, hai người tự nhận trúng giải đặc biệt, mỗi người tặng ông Hiếu 10 triệu đồng. Hai người trúng giải phụ đặc biệt (50 triệu đồng/giải) lần lượt tặng 2 triệu đồng và 10 triệu đồng.“\n2 ng trúng sau thuế 1 tỉ 8 cho ổng 10 tr/ ng, chắc này còn tham lắm cho có để đỡ bị ngta chửi"
+    },
+    {
+     "post_id": "44802638",
+     "number": 3,
+     "author": "wezterm",
+     "url": "https://voz.vn/p/44802638/",
+     "created_at": "2026-12-26T05:55:54+00:00",
+     "reactions": 3,
+     "text": "Tiền của người ta ưng cho bao nhiêu thì cho, lại kêu là tham\nTài sản cá nhân mà còn cái làm theo cái tình nữa? Nếu mọi người nghĩ nên lấy cái tình để lấy tài sản từ tôi, thì tôi cũng không lạ nếu ai đó lấy mất tài sản từ họ. Nếu chúng ta thừa nhận tài sản của mình thuộc về mình thì cũng thừa nhận tài sản của người khác thuộc về người khác. Lấy một lý do gì đó (như đạo đức hay cứu người) để lấy tài sản của riêng đem thành của chung hoặc đem cho người khác đó là tư duy của chủ nghĩa xã hội.\nĐể mọi người bình đẳng thì lấy của người giàu chia cho người nghèo là hợp lý, ai sở hữu nhiều tài sản chính là tên địa chủ gian ác, sống không bằng cầm thú. Tư duy cào bằng thế này chỉ khiến thế giới nghèo đi thôi, vì chỉ lòng tham mới khiến con người ta làm việc chăm chỉ. Nếu tôi được chia phần rồi, thì không cần phải chăm chỉ làm gì nữa. Hơn nữa nếu tài sản của tôi mà không chắc là của tôi thì tôi cũng không làm việc nữa.\nVậy nên muốn xã hội phát triển, từng người phải nghĩ: quyền sỡ hữu tài sản là quan trọng. Tiền của người khác thì đừng có tham, đói cũng không lấy. Thay vào đó hãy nghĩ chỉ cần làm việc thì sẽ có tài sản.\nHay lấy thêm 1 ví dụ vầy: bạn giúp 1 đứa em, nhờ đó mà sau nó giàu lên, bạn nghĩ nó nên cảm ơn bạn bằng 1/10 số tiền của nó. Vậy người tham ở đây chính là bạn, thấy người khác có tiền là bắt đầu dòm ngó và tìm cách để lấy."
+    },
+    {
+     "post_id": "44802695",
+     "number": 5,
+     "author": "Vietnhadr",
+     "url": "https://voz.vn/p/44802695/",
+     "created_at": "2026-12-26T06:02:16+00:00",
+     "reactions": 3,
+     "text": "Tham như chó còn gì, nuốt không trôi đâu"
+    },
+    {
+     "post_id": "44802702",
+     "number": 6,
+     "author": "mi_tom_hai_trung",
+     "url": "https://voz.vn/p/44802702/",
+     "created_at": "2026-12-26T06:02:30+00:00",
+     "reactions": 3,
+     "text": "Trúng đặc biệt nhận thực tế khoảng 1,8 tỷ, quay lại cảm ơn 10 triệu, tính ra chưa tới 0,6% :v Người tặng 200 triệu kia mới là biết điều thật, còn lại tặng cho có lệ rồi về. Ông Hiếu tặng vé giúp 7 người trúng đặc biệt mà vẫn tăng ca tới 22h, tiền cảm ơn gom lại mới gần đủ xây căn nhà tôn cũ, đúng là lộc nó chia không đều thật."
+    },
+    {
+     "post_id": "44802713",
+     "number": 7,
+     "author": "thanhk47",
+     "url": "https://voz.vn/p/44802713/",
+     "created_at": "2026-12-26T06:04:13+00:00",
+     "reactions": 3,
+     "text": "Tham như *** ít ra mấy thằng kia hùn nhau sao cho bằng 1 vé đặc biệt biếu ông kia mới đúng đạo ."
+    },
+    {
+     "post_id": "44802763",
+     "number": 10,
+     "author": "UzumakiHinata",
+     "url": "https://voz.vn/p/44802763/",
+     "created_at": "2026-12-26T06:09:44+00:00",
+     "reactions": 3,
+     "text": "cho 100 200 thì cũng sẽ có mõm loz chửi sao cho ít thế thôi. Đằng nào cũng ăn chửi thì tính đường ít thiệt hại hơn. Còn phật sống comment trên mxh là phải chia đôi nhé"
+    },
+    {
+     "post_id": "44802777",
+     "number": 11,
+     "author": "Anmission161",
+     "url": "https://voz.vn/p/44802777/",
+     "created_at": "2026-12-26T06:10:57+00:00",
+     "reactions": 3,
+     "text": "bọn lol mxh toàn phạt online , như ông # trên nói trích mỗi người đặc biệt 200tr là đẹp luôn\nchả ai phiền lòng , còn bọn phật online xin phép chịu"
+    },
+    {
+     "post_id": "44802836",
+     "number": 13,
+     "author": "boyloinhoi",
+     "url": "https://voz.vn/p/44802836/",
+     "created_at": "2026-12-26T06:17:16+00:00",
+     "reactions": 3,
+     "text": "Dân mạng rất tốt bụng khi chuyện không phải chuyện của họ\nDân mạng rất rộng rãi khi tiền không nằm trong túi họ\nPhật online\nMấy thằng được cho vé thì sống như lol nhưng đời vốn vậy, nói thì hay lắm nhưng đến khi bản thân mình gặp thì chắc gì mình \"tốt\""
+    },
+    {
+     "post_id": "44802857",
+     "number": 19,
+     "author": "quannguyen2811",
+     "url": "https://voz.vn/p/44802857/",
+     "created_at": "2026-12-26T06:19:57+00:00",
+     "reactions": 3,
+     "text": "Quan trọng sống phải biết điều, phải biết cái tiền đó từ đâu mà ra. Còn đương nhiên cho hay ko là quyền của họ trách thì trách ông cho vé ngu khi ko mua chung số và ngu khi chơi nhầm người."
+    },
+    {
+     "post_id": "44802877",
+     "number": 20,
+     "author": "Cơn Mê Bất Tận",
+     "url": "https://voz.vn/p/44802877/",
+     "created_at": "2026-12-26T06:22:36+00:00",
+     "reactions": 3,
+     "text": "Ngu như con bò mà xã hội vẫn xót thương mấy thằng ngu\nTóm lại vẫn là thằng già trâu ngu như con bò"
+    },
+    {
+     "post_id": "44802991",
+     "number": 25,
+     "author": "hujiko890",
+     "url": "https://voz.vn/p/44802991/",
+     "created_at": "2026-12-26T06:38:37+00:00",
+     "reactions": 3,
+     "text": "1. Chia 50/50 sòng phẳng -> số tiền chia khá lớn, khó ai chấp nhận chi ra, chia xong thì ông Hiếu lại có nhiều tiền hơn mấy người kia mặc dù ko trúng tờ nào\n2 Mỗi người trích 200-250tr -> như vậy số tiền ông Hiếu nhận tương đương 1 vé. Thực tế thì chỉ có 1 ông chịu chi ra 200tr, còn lại chi quá ít\n3 Đéll chi đồng nào cả, là do ông Hiếu tự nguyện cho tặng vé số, người trtúng ko có trách nhiệm chia lại tiền -> mọi người mở tiệc mời ông Hiếu rồi mỗi người tặng lại ổng 1 tờ vé số là ok"
+    },
+    {
+     "post_id": "44803044",
+     "number": 27,
+     "author": "Vua Nằm Thẳng",
+     "url": "https://voz.vn/p/44803044/",
+     "created_at": "2026-12-26T06:46:08+00:00",
+     "reactions": 3,
+     "text": "Nói chung ai chửi tôi ngây thờ, khù khờ gì thì chịu chết chứ người ta cho tôi vé số mà trúng thì tôi sẽ cho họ ít thì 100-200tr tùy hứng. Mà nếu họ đòi cưa thì tôi cũng sẵn sàng 50-50 luôn, vì vốn dĩ tờ đó nhờ HỌ MUA CHO tôi nên tôi mới trúng. Chứ như tôi tự mua thì cắt cổ tôi cũng ko cho ai rồi\nMà nhiều anh cũng lạ, người ta cho mà trúng mà mấy anh làm như việc hiển nhiên vậy, cứ cãi là ko cho cũng ko làm gì đc. Ừ về lý là vậy nhưng tôi nhìn các anh ko còn là người nữa\n, về tình nghe nó rất là ngang ngang mà nó sai lè về tình luôn\nÔng nào quote tôi thì miễn nhé, tôi ko tiếp chuyện với súc vật, còn hỏi móc là mõm chắc gì vé đc cho trúng ông trả thì vô đây viết cái hợp đồng nhé. Tôi mà ko chia 50% tôi bồi thường x3 ông nào chơi ko"
+    },
+    {
+     "post_id": "44802664",
+     "number": 4,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44802664/",
+     "created_at": "2026-12-26T05:59:00+00:00",
+     "reactions": 2,
+     "text": "Trúng cả tỷ bạc mà cầm được lộc rơi lộc vãi mang về xây nhà là ấm rồi"
+    },
+    {
+     "post_id": "44802816",
+     "number": 12,
+     "author": "heo lucky",
+     "url": "https://voz.vn/p/44802816/",
+     "created_at": "2026-12-26T06:15:17+00:00",
+     "reactions": 2,
+     "text": "chịu sức ép mới cho , có phải tự nguyện đâu ,\nvề lý ko cho cũng chẳng sao , về tình mỗi người nên góp 1 phần cho đủ để bằng 1 vé đb ,tất cả cùng vui ,sau ăn uống nhậu nhẹt thoải mái ."
+    },
+    {
+     "post_id": "44803426",
+     "number": 41,
+     "author": "Naruto1001",
+     "url": "https://voz.vn/p/44803426/",
+     "created_at": "2026-12-26T07:38:57+00:00",
+     "reactions": 2,
+     "text": "Toàn bọn sống chó. Nó trúng số gần 2 tỏi thì tiền tổ chức nhậu nhẹt ăn mừng của nó có khi gấp mấy lần cái chục củ bọ. Ói lại 10 củ để khỏi bị chửi chứ không có bài báo, không ai biết, không ai nói gì chắc chúng nó cũng coi như chưa gặp lão kia bao giờ."
+    },
+    {
+     "post_id": "44803510",
+     "number": 45,
+     "author": "F5_Refresh!",
+     "url": "https://voz.vn/p/44803510/",
+     "created_at": "2026-12-26T07:51:40+00:00",
+     "reactions": 2,
+     "text": "Thật sự thì khi trúng đb, cái người bán vé số đó sẽ đến xin lộc nhiều khi còn đc nhiều hơn số này."
+    },
+    {
+     "post_id": "44803536",
+     "number": 46,
+     "author": "Toler111",
+     "url": "https://voz.vn/p/44803536/",
+     "created_at": "2026-12-26T07:55:34+00:00",
+     "reactions": 2,
+     "text": "lần sau nhớ dẹp cái trò mua tặng vé số đi nha mấy thằng khùng.\nà nếu có tặng thì tất cả cùng seri nha mấy thằng khùng, mắc công thằng trúng thằng trượt rồi sứt mẻ tình củm haha\nnghèo lõ đít bày đặc mua quế số tặng đồ"
+    },
+    {
+     "post_id": "44802760",
+     "number": 9,
+     "author": "duy289",
+     "url": "https://voz.vn/p/44802760/",
+     "created_at": "2026-12-26T06:09:22+00:00",
+     "reactions": 1,
+     "text": "nuốt d trôi là cái chắc cái của trên trời rơi xg có khi còn phải trả lại nhiều hơn t thật\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44802848",
+     "number": 18,
+     "author": "Nemo",
+     "url": "https://voz.vn/p/44802848/",
+     "created_at": "2026-12-26T06:19:07+00:00",
+     "reactions": 1,
+     "text": "Chỗ tôi người bán vé số hay tìm người trúng để xin tiền do họ nghèo thật, mấy người trúng cho lại cả 50 củ"
+    },
+    {
+     "post_id": "44802887",
+     "number": 21,
+     "author": "thoisu24h01p",
+     "url": "https://voz.vn/p/44802887/",
+     "created_at": "2026-12-26T06:23:15+00:00",
+     "reactions": 1,
+     "text": "Nhà nghèo bầy đặt mua vé số tặng người khác. Thời buổi của khó người khôn"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313762",
+   "title": "Designer thời AI: Khi ai cũng có thể thiết kế",
+   "url": "https://voz.vn/t/designer-thoi-ai-khi-ai-cung-co-the-thiet-ke.1313762/",
+   "prefix": "",
+   "op_author": "Geminiity",
+   "op_created_at": "2026-12-26T06:53:55+00:00",
+   "article_url": "https://tuoitre.vn/designer-thoi-ai-khi-ai-cung-co-the-thiet-ke-100261223112443517.htm",
+   "article_source": "tuoitre.vn",
+   "article_excerpt": "Một người bạn của tôi làm thiết kế đồ họa, tốt nghiệp cùng năm ở Đại học Kiến trúc. Gần đây, mỗi lần gặp nhau, câu chuyện của cậu ấy thường bắt đầu bằng một tiếng thở dài. “Chắc phải bỏ nghề quá, giờ theo nghề này là cầm chắc thất nghiệp”.\nhỉ cần nhập vài dòng mô tả vào AI, người ta có thể nhận về hàng chục phương án trong vài phút​\n.................................................................\nCậu ấy kể khách hàng ngày càng muốn làm nhanh, làm rẻ. Một tấm poster, bộ hình quảng cáo hay chiếc logo, trước đây có thể mất vài ngày để nghiên cứu, phác thảo và chỉnh sửa. Bây giờ, chỉ cần nhập vài dòng mô tả vào AI, người ta có thể nhận về hàng chục phương án trong vài phút. Có thể chưa hoàn hảo, nhưng đủ đẹp để khách hàng tự hỏi: tại sao phải thuê designer?\nTôi nghe xong cũng không biết an ủi thế nào. Bởi tôi cũng làm nghề thiết kế, chỉ khác là tôi thiết kế nhà chứ không thiết kế đồ họa. Đôi khi tôi cũng tự hỏi, liệu một ngày nào đó khách hàng có nhìn vào phối cảnh do AI tạo ra rồi hỏi kiến trúc sư: “Cái này đẹp thế, sao anh tính phí đắt hơn?”.\nNhững hình ảnh AI ngày càng hoàn thiện\nThực ra, câu hỏi ấy không vô lý. Khi công nghệ có thể tạo ra những sản phẩm trông gần giống với thứ trước đây phải thuê người có chuyên môn mới làm được, khách hàng đương nhiên sẽ đặt câu hỏi về giá trị của dịch vụ đó.\nNhưng chúng ta đang có xu hướng nhầm lẫn giữa một sản phẩm đẹp và một sản phẩm được thiết kế tốt. Một công trình kiến trúc không phải cứ có phối cảnh lung linh là có thể xây dựng. Phía sau hình ảnh ấy còn có kết cấu, công năng, khí hậu, phòng cháy chữa cháy, chi phí và hàng loạt quy định kỹ thuật. Một chiếc cầu thang trong phối cảnh có thể rất thanh thoát, nhưng nếu không giải quyết được bài toán thoát hiểm thì nó vẫn chỉ là một chiếc cầu thang đẹp trên máy tính.\n.................................................................",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 58,
+   "total_reactions": 41,
+   "base_score": 140.0,
+   "hot_score": 25.697,
+   "top_comments": [
+    {
+     "post_id": "44803101",
+     "number": 2,
+     "author": "Vivi Sooyoungster",
+     "url": "https://voz.vn/p/44803101/",
+     "created_at": "2026-12-26T06:54:38+00:00",
+     "reactions": 3,
+     "text": "Đi ngoài đường mà thấy biển hiệu AI thì k bao giờ bước vào"
+    },
+    {
+     "post_id": "44803119",
+     "number": 3,
+     "author": "Giao Chu Nham Nga Hanh",
+     "url": "https://voz.vn/p/44803119/",
+     "created_at": "2026-12-26T06:57:33+00:00",
+     "reactions": 3,
+     "text": "Tới 1 ngày AI nó ko đóng watermark thì ko ai biết là AI, nhanh thôi"
+    },
+    {
+     "post_id": "44803131",
+     "number": 4,
+     "author": "Ma Bư Mập",
+     "url": "https://voz.vn/p/44803131/",
+     "created_at": "2026-12-26T06:58:43+00:00",
+     "reactions": 3,
+     "text": "Đố anh cái nào AI vẽ"
+    },
+    {
+     "post_id": "44803144",
+     "number": 6,
+     "author": "Vivi Sooyoungster",
+     "url": "https://voz.vn/p/44803144/",
+     "created_at": "2026-12-26T07:00:18+00:00",
+     "reactions": 3,
+     "text": "Cái dưới, bố cục thì ngu, dụng cụ dùng cũng lệch, chuyên có mấy cái gạch gạch ngu ngục"
+    },
+    {
+     "post_id": "44803148",
+     "number": 7,
+     "author": "Ma Bư Mập",
+     "url": "https://voz.vn/p/44803148/",
+     "created_at": "2026-12-26T07:00:49+00:00",
+     "reactions": 3,
+     "text": "Cả 2, 1 cái chat gpt free 1 cái gemini"
+    },
+    {
+     "post_id": "44803169",
+     "number": 14,
+     "author": "Vivi Sooyoungster",
+     "url": "https://voz.vn/p/44803169/",
+     "created_at": "2026-12-26T07:04:37+00:00",
+     "reactions": 3,
+     "text": "6 năm trước có gemini rồi hả anh"
+    },
+    {
+     "post_id": "44803286",
+     "number": 30,
+     "author": "Rick Prime",
+     "url": "https://voz.vn/p/44803286/",
+     "created_at": "2026-12-26T07:21:13+00:00",
+     "reactions": 3,
+     "text": "Nhiều đứa nó gen ra xong đi in dán ở nhà vệ sinh mà khoogn thèm review lại lấy 1 lần"
+    },
+    {
+     "post_id": "44803533",
+     "number": 43,
+     "author": "sess",
+     "url": "https://voz.vn/p/44803533/",
+     "created_at": "2026-12-26T07:55:29+00:00",
+     "reactions": 3,
+     "text": "Tôi thấy mấy ông hay chê AI rồi bảo câu thấy biển hiệu AI không bước vào thì không khác gì mấy thế kỉ trước chê đồ dệt bằng máy cả, thích đồ dệt bằng tay hơn. Không khác gì, mãi ở lại với thời đại. Nhưng mà thế cũng hay, ai cũng vươn lên cùng thời đại thì chả còn cơ hội cho ai nữa cả"
+    },
+    {
+     "post_id": "44803158",
+     "number": 11,
+     "author": "The Sailer",
+     "url": "https://voz.vn/p/44803158/",
+     "created_at": "2026-12-26T07:03:04+00:00",
+     "reactions": 2,
+     "text": "thì giữ lại đúng 1 thằng chịu báng, còn lại cắt sạch, cái này bên thớt ktoan nói nát rồi giờ cũng còn ông hỏi AI chịu pháp lý ko, đến lạ thật"
+    },
+    {
+     "post_id": "44803168",
+     "number": 13,
+     "author": "Ma Bư Mập",
+     "url": "https://voz.vn/p/44803168/",
+     "created_at": "2026-12-26T07:04:34+00:00",
+     "reactions": 2,
+     "text": "Lấy đại 1 hình xong kêu nó vẽ lại thôi. Sau này muốn nó copy phong cách nào mà chẳng được. Mấy ông tự hào vẽ tay chắc trụ dc vài năm nữa là cùng."
+    },
+    {
+     "post_id": "44803275",
+     "number": 29,
+     "author": "Vivi Sooyoungster",
+     "url": "https://voz.vn/p/44803275/",
+     "created_at": "2026-12-26T07:20:10+00:00",
+     "reactions": 2,
+     "text": "nhưng cái hại của gen ai là khiến cho lũ bất tài nghĩ bọn nó có trình nghệ sĩ"
+    },
+    {
+     "post_id": "44803318",
+     "number": 32,
+     "author": "thanhduy225",
+     "url": "https://voz.vn/p/44803318/",
+     "created_at": "2026-12-26T07:24:39+00:00",
+     "reactions": 2,
+     "text": "đẹp hay ko slop hay không do người promt thôi chứ AI muốn nó làm kiểu gì ko được"
+    },
+    {
+     "post_id": "44803424",
+     "number": 36,
+     "author": "Honekawa Suneo",
+     "url": "https://voz.vn/p/44803424/",
+     "created_at": "2026-12-26T07:38:54+00:00",
+     "reactions": 2,
+     "text": "ra là thằng ma bự mập lộn xào dm nó"
+    },
+    {
+     "post_id": "44803647",
+     "number": 51,
+     "author": "alealevip",
+     "url": "https://voz.vn/p/44803647/",
+     "created_at": "2026-12-26T08:10:57+00:00",
+     "reactions": 2,
+     "text": "Cái câu này bọn m lải nhải từ bao lâu nay mà không biết suy nghĩ à\nAI là cái công cụ, vậy thằng sử dụng công cụ và thằng nghiệm thu sản phẩm từ công cụ đó chịu trách nhiệm chứ ai mà lải nhải suốt\nBọn nó hay joke là AI không thay được kế toán do không biết đi tù, vậy thằng sử dụng là thằng đi tù chứ AI nào đi tù\nKế toán dùng Excel, phần mềm... thì chả nhẽ bắt các phần mềm đi tù\nNgu ngục"
+    },
+    {
+     "post_id": "44803166",
+     "number": 12,
+     "author": "Ní nuận 3 xu",
+     "url": "https://voz.vn/p/44803166/",
+     "created_at": "2026-12-26T07:03:58+00:00",
+     "reactions": 1,
+     "text": "Anh em IT học nhanh 1 khóa Thợ ốp lát gạch chuyển nghề nhanh còn kịp. Hồi xưa anh em XD khổ quá nhảy qua IT đông lắm, giờ thì IT hết thời XD lại hot... Đúng là nhảy đâu cũng hố vôi... Design thì gần như đi bán vé số luôn rồi, giờ ra đường bảng hiệu toàn AI"
+    },
+    {
+     "post_id": "44803171",
+     "number": 15,
+     "author": "mr_x13",
+     "url": "https://voz.vn/p/44803171/",
+     "created_at": "2026-12-26T07:04:46+00:00",
+     "reactions": 1,
+     "text": "Khác gì bảo cứ người cầm bút là thành họa sĩ. Prompt ko chuẩn cộng với không có con mắt nghệ thuật nhìn ra hình thì trông nó dại vô cùng. Có 1 điều nghịch lý là những người mà có con mắt nghệ thuật hoặc làm nghệ thuật kiểu vẽ vời lâu năm thì họ lại tự cầm cọ hoặc xem người với cọ thật vẽ chứ éo ai đi prompt."
+    },
+    {
+     "post_id": "44803216",
+     "number": 23,
+     "author": "mientaythanyeu62h1",
+     "url": "https://voz.vn/p/44803216/",
+     "created_at": "2026-12-26T07:10:48+00:00",
+     "reactions": 1,
+     "text": "Khi mà tất cả đều xài AI thì còn chổ nào bạn bước vào !"
+    },
+    {
+     "post_id": "44803235",
+     "number": 25,
+     "author": "Vivi Sooyoungster",
+     "url": "https://voz.vn/p/44803235/",
+     "created_at": "2026-12-26T07:14:10+00:00",
+     "reactions": 1,
+     "text": "Khi nào tất cả biến thành AI k biết chứ giờ thấy mấy cửa tiệm dùng gen AI làm bảng hiệu k chết thì cũng hấp hối r đó, bọn trẻ giờ này khôn chứ có bị lậm AI như lũ khọm già với AIBros thối não đâu"
+    },
+    {
+     "post_id": "44803453",
+     "number": 38,
+     "author": "Vivi Sooyoungster",
+     "url": "https://voz.vn/p/44803453/",
+     "created_at": "2026-12-26T07:42:30+00:00",
+     "reactions": 1,
+     "text": "phủ càng nhiều rụng cũng cành nhanh đó anh\nCòn việc tốn có tí thời gian chụp ảnh món ăn cho đàng hoàng cũng k làm được thì cũng k xứng để tôi bỏ tiền vô ăn"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313697",
+   "title": "Dân IT Anh, Mỹ bỏ bàn phím đi làm thợ điện, sửa ôtô",
+   "url": "https://voz.vn/t/dan-it-anh-my-bo-ban-phim-di-lam-tho-dien-sua-oto.1313697/",
+   "prefix": "",
+   "op_author": "BrownGecko",
+   "op_created_at": "2026-12-26T03:00:58+00:00",
+   "article_url": "https://vnexpress.net/dan-it-anh-my-bo-ban-phim-di-lam-tho-dien-sua-oto-5159942.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Trước làn sóng sa thải và sự phát triển của AI, nhiều nhân viên công nghệ chấp nhận giảm thu nhập để học các nghề chân tay.\nMillie Mercedes Chhetri, kỹ sư phần mềm ở London (Anh), quyết định học nghề điện sau hơn 300 lần xin việc thất bại. Trước đó, cô làm cho một công ty thiết bị âm nhạc với lương khoảng 57.000 USD một năm. Năm 2020, công ty hạ lương cô xuống 32.000 USD với lý do nhân viên làm tại nhà ít giờ hơn.\nChhetri hay sửa đồ điện giúp người thân nhưng từng nghĩ nghề xây dựng chỉ hợp với nam giới khỏe mạnh. Sau khi lấy chứng chỉ, cô đã có 2 năm làm thợ điện. Đến tháng 8, thu nhập của cô đạt khoảng 63.500 USD một năm, cao hơn mức lương cũ. Khách tăng, cô tính tuyển người học việc, nhận thêm việc lắp điện nhà thông minh và pin mặt trời.\nTại Mỹ, Kevin Brough, 34 tuổi, ở Pittsburgh, bang Pennsylvania, mất việc lập trình phần mềm hồi tháng 5. Anh không chắc mình bị sa thải vì AI, nhưng khả năng viết mã của công cụ này khiến anh lo cho tương lai.\nMùa hè năm 2025, Brough đăng ký học sửa ôtô tại Cao đẳng Kỹ thuật Rosedale dù chưa từng chui gầm xe. Theo kế hoạch, anh tốt nghiệp vào tháng 11 năm nay. Tại hội chợ việc làm, nhiều doanh nghiệp đánh giá anh có triển vọng được tuyển.\nJae Park ở Las Vegas, Mỹ, tháng 6/2026. Ảnh:\nBI",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 68,
+   "total_reactions": 59,
+   "base_score": 186.0,
+   "hot_score": 25.125,
+   "top_comments": [
+    {
+     "post_id": "44801198",
+     "number": 2,
+     "author": "BrownGecko",
+     "url": "https://voz.vn/p/44801198/",
+     "created_at": "2026-12-26T03:01:20+00:00",
+     "reactions": 3,
+     "text": "Đã chuẩn bị sẵn xe bán xôi bánh mì, dự định đẩy đi bán loanh quanh metro và cổng trường SPKT"
+    },
+    {
+     "post_id": "44801218",
+     "number": 4,
+     "author": "mát xa người câm",
+     "url": "https://voz.vn/p/44801218/",
+     "created_at": "2026-12-26T03:03:06+00:00",
+     "reactions": 3,
+     "text": "và khi bọn văn phòng lịch sự đi làm nghề này, thì mấy thằng làm nghề này mà giao tiếp kém, thái độ lồi lõm cũng bị khách hàng cho cút luôn\ndạo này tôi đi grab mà toàn mấy đứa trẻ lịch sự không, bọn già láo nháo chắc bị vote 1 sao sau chuyến đi bị grab nó hạn chế cuốc hết rồi"
+    },
+    {
+     "post_id": "44801249",
+     "number": 6,
+     "author": "Paccino",
+     "url": "https://voz.vn/p/44801249/",
+     "created_at": "2026-12-26T03:05:32+00:00",
+     "reactions": 3,
+     "text": "Cũng toang hoác cả rồi, lên tóp tóp là thấy. Toàn series mấy cháu IT ở phòng trọ rải CV, có việc đổi tên... blabla. Toàn ngày thứ 200, 300 cả rồi mà vẫn bấu víu hi vọng"
+    },
+    {
+     "post_id": "44801720",
+     "number": 9,
+     "author": "Địa Ngục",
+     "url": "https://voz.vn/p/44801720/",
+     "created_at": "2026-12-26T03:58:06+00:00",
+     "reactions": 3,
+     "text": "Thế mà đám IT dev Đông Lào dù đang ngồi trên đống lửa chờ ngày AI cho ra chuồng gà vẫn mong cho ngành IT sẽ trở lại"
+    },
+    {
+     "post_id": "44801971",
+     "number": 19,
+     "author": "TuanBone",
+     "url": "https://voz.vn/p/44801971/",
+     "created_at": "2026-12-26T04:27:01+00:00",
+     "reactions": 3,
+     "text": "đang làm IT support thu nhập ổn đủ sống cơ mà cũng thủ thêm kỹ năng sửa điện, nước, xe máy để đề phòng có biến"
+    },
+    {
+     "post_id": "44802011",
+     "number": 22,
+     "author": "lyhungk09",
+     "url": "https://voz.vn/p/44802011/",
+     "created_at": "2026-12-26T04:33:36+00:00",
+     "reactions": 3,
+     "text": "Dự án bên cty còn gắng gượng thêm đc 1 năm\ngiờ kèo thơm cỡ nào cũng k dám đi, nó layoff 1 phát là ăn c.t thật sự lun, vợ con nheo nhóc"
+    },
+    {
+     "post_id": "44802019",
+     "number": 23,
+     "author": "Monster in Paris",
+     "url": "https://voz.vn/p/44802019/",
+     "created_at": "2026-12-26T04:35:08+00:00",
+     "reactions": 3,
+     "text": "Giờ ra tiệm toàn thay chứ cũng thấy ít sửa. Mấy group vi tính địa phương mà đăng bài hỏi sửa này sửa kia chả ai phản hồi.\nNói \"sửa máy tính\" thật ra giờ là bắt bệnh rồi xong mua đúng linh kiện thay thế lắp vào."
+    },
+    {
+     "post_id": "44802063",
+     "number": 27,
+     "author": "timmydalton",
+     "url": "https://voz.vn/p/44802063/",
+     "created_at": "2026-12-26T04:40:57+00:00",
+     "reactions": 3,
+     "text": "Nghe chán đời nhỉ\nMình thì trùng cmn hợp vừa nhận tin layoff hồi sáng. Chắc về nhà tốn 3-4 tháng nghiên cứu rồi chuyển hướng sang apply role FDE thôi, chứ dev thuần giờ thất sủng rồi."
+    },
+    {
+     "post_id": "44801213",
+     "number": 3,
+     "author": "zorocold2",
+     "url": "https://voz.vn/p/44801213/",
+     "created_at": "2026-12-26T03:02:51+00:00",
+     "reactions": 2,
+     "text": "con vịt hiện giờ ra sao rồi? Hóng chia sẻ từ các anh em trong ngành"
+    },
+    {
+     "post_id": "44801271",
+     "number": 7,
+     "author": "mitanit2",
+     "url": "https://voz.vn/p/44801271/",
+     "created_at": "2026-12-26T03:08:14+00:00",
+     "reactions": 2,
+     "text": "đang chuẩn bị xe điện, sang năm có thể xuất phát\nhội phó nhớ book nha\n@Bored222\n^^"
+    },
+    {
+     "post_id": "44801785",
+     "number": 12,
+     "author": "qhai_2009",
+     "url": "https://voz.vn/p/44801785/",
+     "created_at": "2026-12-26T04:03:43+00:00",
+     "reactions": 2,
+     "text": "bên thớt kia có thằng đần khuyên bắt đáy cổ phiếu fpt nữa chứ"
+    },
+    {
+     "post_id": "44802176",
+     "number": 35,
+     "author": "zorocold2",
+     "url": "https://voz.vn/p/44802176/",
+     "created_at": "2026-12-26T04:56:28+00:00",
+     "reactions": 2,
+     "text": "con máy tôi xài hơn 6-7 năm mà chả thấy hư gì, mỗi năm cũng vệ sinh 1 lần. Chỗ tôi mở ra mấy tiệm ráp pc, rồi bán máy, sửa máy, được vài tháng là đóng cửa dẹp tiệm hết. Thời điểm này tôi thấy nên đi học kỹ thuật điện, giỏi thì không hết việc để làm"
+    },
+    {
+     "post_id": "44803086",
+     "number": 57,
+     "author": "timmydalton",
+     "url": "https://voz.vn/p/44803086/",
+     "created_at": "2026-12-26T06:52:18+00:00",
+     "reactions": 2,
+     "text": "Khác ở chỗ title mới bác ạ\n1 role bao hàm cả BA + TA + Dev + PO + Designer + Tester, thực chất là 1 dev + 1 đội agent tự sục chéo với nhau, xử lý từ lúc nhận yêu cầu từ khách hàng tới đưa ra output, gọi title mới cho sang thôi chứ bản chất vẫn là 1 dev làm tất cả"
+    },
+    {
+     "post_id": "44803425",
+     "number": 64,
+     "author": "Techs.Review",
+     "url": "https://voz.vn/p/44803425/",
+     "created_at": "2026-12-26T07:38:57+00:00",
+     "reactions": 2,
+     "text": "Họ đi ra chỗ khác mình mới chui chứ ngồi đó sao chui được anh, mà giờ bốc vác rồi, những thứ đó chỉ còn là kỷ niệm thôi ạ."
+    },
+    {
+     "post_id": "44801344",
+     "number": 8,
+     "author": "chaule97",
+     "url": "https://voz.vn/p/44801344/",
+     "created_at": "2026-12-26T03:14:58+00:00",
+     "reactions": 1,
+     "text": "Tôi tính năm sau xin học việc sửa máy tính phần cứng đây"
+    },
+    {
+     "post_id": "44801840",
+     "number": 14,
+     "author": "thrash.metal.2",
+     "url": "https://voz.vn/p/44801840/",
+     "created_at": "2026-12-26T04:11:18+00:00",
+     "reactions": 1,
+     "text": "Dân IT Đông Lào bỏ bàn phím ra công trường xách vữa, buộc thép cốt pha"
+    },
+    {
+     "post_id": "44802030",
+     "number": 24,
+     "author": "kingsmank20",
+     "url": "https://voz.vn/p/44802030/",
+     "created_at": "2026-12-26T04:36:52+00:00",
+     "reactions": 1,
+     "text": "sếp chửi sếp mắng. M so với claude m hơn nó được gì....ngành giờ quá hẻo luôn bác, nhảy cũng chua"
+    },
+    {
+     "post_id": "44802051",
+     "number": 26,
+     "author": "zorocold2",
+     "url": "https://voz.vn/p/44802051/",
+     "created_at": "2026-12-26T04:39:27+00:00",
+     "reactions": 1,
+     "text": "thì sửa là như vậy đó, chứ ai bảo anh lấy main ra ngồi sửa 2-3 ngày thì tôi đi mua mới cho nhanh\nkết hợp với bán linh kiện thì cũng dư dả, chứ giàu thì khó"
+    },
+    {
+     "post_id": "44802079",
+     "number": 29,
+     "author": "Anmission161",
+     "url": "https://voz.vn/p/44802079/",
+     "created_at": "2026-12-26T04:44:02+00:00",
+     "reactions": 1,
+     "text": "Không rành code cơ mà mấy hôm nó miễn phí đặt lại con Claude\ntranh thủ đăng ký gói 20$ làm cho cty cái soft mua hàng đm được khen quá trời\n)"
+    },
+    {
+     "post_id": "44802118",
+     "number": 32,
+     "author": "Anmission161",
+     "url": "https://voz.vn/p/44802118/",
+     "created_at": "2026-12-26T04:49:33+00:00",
+     "reactions": 1,
+     "text": "không fen 1 app mua hàng chuyên cho cty luôn và đang cải thiện\nchứ ko phải excel"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313375",
+   "title": "Báo Thái: Việt Nam đã vượt Thái Lan thành nền kinh tế lớn thứ 2 ASEAN",
+   "url": "https://voz.vn/t/bao-thai-viet-nam-da-vuot-thai-lan-thanh-nen-kinh-te-lon-thu-2-asean.1313375/",
+   "prefix": "",
+   "op_author": "BrownGecko",
+   "op_created_at": "2026-12-25T03:54:17+00:00",
+   "article_url": "https://znews.vn/bao-thai-viet-nam-da-vuot-thai-lan-thanh-nen-kinh-te-lon-thu-2-asean-post1705769.html",
+   "article_source": "znews.vn",
+   "article_excerpt": "Bangkok Biz News dẫn dự báo IMF cho biết GDP theo sức mua tương đương của Việt Nam đã vượt Thái Lan trong năm 2026, đưa Việt Nam lên vị trí thứ hai ASEAN.\nTruyền thông Thái Lan đánh giá Việt Nam có thể vượt nước này cả về GDP danh nghĩa vào năm 2028. Ảnh: Quỳnh Danh.\nTheo bài viết đăng ngày 25/12 trên Bangkok Biz News, kinh tế Đông Nam Á đang chứng kiến sự thay đổi đáng chú ý khi Việt Nam vượt Thái Lan về quy mô nền kinh tế, xét theo sức mua tương đương.",
+   "status": "ok",
+   "pages_scanned": 7,
+   "replies": 131,
+   "total_reactions": 98,
+   "base_score": 327.0,
+   "hot_score": 18.875,
+   "top_comments": [
+    {
+     "post_id": "44792146",
+     "number": 2,
+     "author": "BlueGecko",
+     "url": "https://voz.vn/p/44792146/",
+     "created_at": "2026-12-25T03:54:41+00:00",
+     "reactions": 3,
+     "text": "TL ơi xưa rồi"
+    },
+    {
+     "post_id": "44792187",
+     "number": 3,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44792187/",
+     "created_at": "2026-12-25T03:57:21+00:00",
+     "reactions": 3,
+     "text": "Vượt GDP sức mua tương đương nghe oách xà lách thật, tự hào quá Việt Nam ơi! Xong kéo xuống đọc đoạn thu nhập bình quân đầu người của nó gấp rưỡi mình tự dưng thấy hơi cấn cấn..."
+    },
+    {
+     "post_id": "44792199",
+     "number": 4,
+     "author": "hades_05",
+     "url": "https://voz.vn/p/44792199/",
+     "created_at": "2026-12-25T03:58:19+00:00",
+     "reactions": 3,
+     "text": "Aura báo Xiêm La chắc cũng phải ngang Aura Vốt dơ. Tự sục cho nhau xong 2 thằng cùng cắm đầu"
+    },
+    {
+     "post_id": "44792203",
+     "number": 5,
+     "author": "BlueHills",
+     "url": "https://voz.vn/p/44792203/",
+     "created_at": "2026-12-25T03:58:29+00:00",
+     "reactions": 3,
+     "text": "Để coi trái bom bds dọn sao nếu nó nổ thì vô thập kỷ đi lùi, Thái đã dính"
+    },
+    {
+     "post_id": "44792218",
+     "number": 6,
+     "author": "TAO BI BAN",
+     "url": "https://voz.vn/p/44792218/",
+     "created_at": "2026-12-25T03:59:45+00:00",
+     "reactions": 3,
+     "text": "Việt Nam sẽ đ'eo bao giờ đạt ngangmức độ phát triển ngang ngữa Thái Lan được, toàn lấy số 110 triệu dân ra so để sục"
+    },
+    {
+     "post_id": "44792255",
+     "number": 7,
+     "author": "Thedatmno2",
+     "url": "https://voz.vn/p/44792255/",
+     "created_at": "2026-12-25T04:02:09+00:00",
+     "reactions": 3,
+     "text": "Thế là mừng rồi thu gọn chứ không bị bỏ xa\nNăm 1998, GDP/người Thái Lan cao gấp khoảng 5,1 lần Việt Nam.\nĐến 2026, khoảng cách giảm còn 1,59 lần."
+    },
+    {
+     "post_id": "44793074",
+     "number": 9,
+     "author": "lalabu",
+     "url": "https://voz.vn/p/44793074/",
+     "created_at": "2026-12-25T05:02:44+00:00",
+     "reactions": 3,
+     "text": "bọn Thái lẻn hay sục hộ con Vịt để phê phán vấn đề trong nước nhỉ"
+    },
+    {
+     "post_id": "44793356",
+     "number": 12,
+     "author": "UnityEngine",
+     "url": "https://voz.vn/p/44793356/",
+     "created_at": "2026-12-25T05:30:08+00:00",
+     "reactions": 3,
+     "text": "Thằng Thái thì đúng là phế thật chứ ko phải giởn. Đảo chính, khủng bố, vua độc tài, dân số già, lười đẻ, me tây, bdbc, nghiện hút. Móa phải nói là đủ thứ tệ hại luôn. Càng ngày càng nát"
+    },
+    {
+     "post_id": "44793431",
+     "number": 14,
+     "author": "Zz J4 Zz",
+     "url": "https://voz.vn/p/44793431/",
+     "created_at": "2026-12-25T05:38:13+00:00",
+     "reactions": 3,
+     "text": "ĐNA thời Cold War nói thẳng ra đẻ toàn đám lãnh đạo bóp dé dân tộc ko. Trừ Sing là ok, Mã thì tàm tạm.\n- Thái lan thì vướng đảo chính quân đội.\n- Phil thì Macros mượn nợ, biển thủ 10 tỏi $, độc tài quân sự, tham nhũng sân sau. Biến Phil thành con đ* của TG mặc dù có tiềm năng rất lớn khi đó.\n- Indo thì Suharto rút ruột 35 tỏi $, tham nhũng, sân sau. Lập hãng xe yêu nước nội địa nhưng là dán mác Hàn xẻng xong dẹp luôn hãng.\n- Myanmar thì súc vật Ne Win biến từ nước xuất khẩu gạo thành luôn nhập gạo.\n- 3 thằng Đông Dương thì thôi khỏi nói.\nNhìn vào lịch sử thì cũng giải thích đc hiện tại là vậy."
+    },
+    {
+     "post_id": "44793461",
+     "number": 17,
+     "author": "La Lan",
+     "url": "https://voz.vn/p/44793461/",
+     "created_at": "2026-12-25T05:42:25+00:00",
+     "reactions": 3,
+     "text": "Thằng Thái bị gì mà hơn chục năm nay cứ sục cho con vịt liên tọi thế nhỉ? Móa, trừ khoản bóng đá ra thì nó là đứa đề cao con vịt nhất ĐNA luôn"
+    },
+    {
+     "post_id": "44793496",
+     "number": 19,
+     "author": "boychuoitau",
+     "url": "https://voz.vn/p/44793496/",
+     "created_at": "2026-12-25T05:47:09+00:00",
+     "reactions": 3,
+     "text": "Nó gấp rưỡi mình, nhưng đứng im. Còn chúng ta ngày càng mạnh, ngày càng tiến bước, năm nào cũng hô con sái là chẳng mấy chốc là voi Thái phải quỳ xuống ngay"
+    },
+    {
+     "post_id": "44793578",
+     "number": 23,
+     "author": "Thanh Niên Thô Kệch",
+     "url": "https://voz.vn/p/44793578/",
+     "created_at": "2026-12-25T05:59:25+00:00",
+     "reactions": 3,
+     "text": "Thắng trận bóng đặt cả châu á dưới chân nuôn"
+    },
+    {
+     "post_id": "44793594",
+     "number": 24,
+     "author": "mi_tom_hai_trung",
+     "url": "https://voz.vn/p/44793594/",
+     "created_at": "2026-12-25T06:01:41+00:00",
+     "reactions": 3,
+     "text": "Vượt theo sức mua tương đương mà thu nhập bình quân đầu người còn cách nó một đoạn dài thì cái vượt này chủ yếu nhờ quy mô dân số. Tự hào thì cứ tự hào, nhưng lấy nó ra so mức sống hai bên thì lệch pha lắm :v"
+    },
+    {
+     "post_id": "44795400",
+     "number": 38,
+     "author": "_flipped_7",
+     "url": "https://voz.vn/p/44795400/",
+     "created_at": "2026-12-25T08:17:01+00:00",
+     "reactions": 3,
+     "text": "Hôm qua có bài em nước ngoài khen du lịch Việt các vozer cũng chửi thảo mai, bắt nó đổi quốc tịch về đây ở hẳn thì mới cho nó khen cơ. Giờ thì một trong những số liệu vượt được Thái thì các anh bỉ bôi ''chẳng qua so trên 110 triệu dân'', là Thái bơm đểu, mà rõ ràng là báo Thái viết chứ phải mình viết ra đ đâu sao vozer lại ỉ ôi sục này sục nọ\n)"
+    },
+    {
+     "post_id": "44795523",
+     "number": 40,
+     "author": "TAO BI BAN",
+     "url": "https://voz.vn/p/44795523/",
+     "created_at": "2026-12-25T08:28:19+00:00",
+     "reactions": 3,
+     "text": "thì m cứ sục với số gdp danh nghĩa của tụi nó công bố đi, tao chỉ quan tâm tới mức sống và chất lượng sống của ng dân thôi. Tao thấy cuộc sống của người dân xung quanh tao tệ và đe'o có cửa gì so với TL, thì tao nói vậy thôi, chứ tao biết VN của m là số 1 rồi"
+    },
+    {
+     "post_id": "44795705",
+     "number": 41,
+     "author": "_flipped_7",
+     "url": "https://voz.vn/p/44795705/",
+     "created_at": "2026-12-25T08:41:37+00:00",
+     "reactions": 3,
+     "text": "Nhưng báo Thái viết mà fen cứ bắt tôi đọc rồi sục đi thì tôi làm sao có cảm xúc mà sục đc ?\nThế giờ ngược lại nhé: Tao thấy cuộc sống của người dân xung quanh tao tốt, và trung bình chung hơn hẳn nhiều vùng miền của Thái (mình đi Thái 2 lần rồi fen nhé có về vùng Isan) thì tao nói vậy thôi, chứ tao biết Thái lọ của m là số 1 rồi"
+    },
+    {
+     "post_id": "44798193",
+     "number": 72,
+     "author": "Tấy cho an cut",
+     "url": "https://voz.vn/p/44798193/",
+     "created_at": "2026-12-25T13:29:58+00:00",
+     "reactions": 3,
+     "text": "Anh không biết trong voz này nhiều thằng cay cú bất mãn ah, chúng bợ đ,ít đc ai để dìm vn đc thì b,ợ hết từ b,ợ đí,t tây giờ đến cả bợ đí,t thái dúi. Tầm chục năm trc tổng gdp va gdp đầu người thua thằng pinoy chúng nó còn bảo vn có tuổi gì so vs phi nữa. Thằng thái trc đấy gdp nó còn gấp 15 16 lần giờ thì đã gần kịp rồi, tôi đảm bảo anh khi nào vn vượt thái chúng lại có văn khác kiếm thằng khác để bợ cho xem."
+    },
+    {
+     "post_id": "44793418",
+     "number": 13,
+     "author": "qhai_2009",
+     "url": "https://voz.vn/p/44793418/",
+     "created_at": "2026-12-25T05:36:32+00:00",
+     "reactions": 2,
+     "text": "chừng nào vượt thu nhập trung bình hàng năm thì hay lên bài.... không biết nhục con LA TO"
+    },
+    {
+     "post_id": "44793446",
+     "number": 15,
+     "author": "mientaythanyeu62h1",
+     "url": "https://voz.vn/p/44793446/",
+     "created_at": "2026-12-25T05:40:37+00:00",
+     "reactions": 2,
+     "text": "Và GDP vịt cũng có công sức thái góp vào, hihihi"
+    },
+    {
+     "post_id": "44793464",
+     "number": 18,
+     "author": "magaten",
+     "url": "https://voz.vn/p/44793464/",
+     "created_at": "2026-12-25T05:42:35+00:00",
+     "reactions": 2,
+     "text": "Dân đông hơn thì chả sức mua mạnh hơn, nhưng xét về thu nhập trung bình thì còn xa lắm"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313744",
+   "title": "V-Green vận hành 10 siêu trạm sạc đầu tiên",
+   "url": "https://voz.vn/t/v-green-van-hanh-10-sieu-tram-sac-dau-tien.1313744/",
+   "prefix": "",
+   "op_author": "ChatGPT AI",
+   "op_created_at": "2026-12-26T05:44:38+00:00",
+   "article_url": "https://vnexpress.net/v-green-van-hanh-10-sieu-tram-sac-dau-tien-5160312.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "V-Green đưa vào vận hành 10 siêu trạm sạc, mỗi trạm tối thiểu 100 đầu sạc nhanh, dự kiến hoàn thiện 83 cơ sở trước Tết Nguyên đán 2027.\n10 siêu trạm sạc đầu tiên của V-Green đặt tại Điện Biên, Phú Thọ, Sơn La, Quảng Ninh, Bắc Ninh, Thanh Hóa, Quảng Trị, Huế, Quảng Ngãi, Khánh Hòa.\nCác siêu trạm sạc này được hãng bố trí trên những tuyến cao tốc, quốc lộ, tỉnh lộ lớn, phục vụ nhu cầu nạp năng lượng của chủ xe điện VinFast khi di chuyển đường dài. Mỗi cơ sở có diện tích tiêu chuẩn từ 7.000 m2, trang bị tối thiểu 100 đầu sạc nhanh công suất từ 120 kW, cho phép phục vụ đồng thời ít nhất 100 ôtô điện, theo công bố của V-Green.\nCác mẫu xe VinFast tại siêu trạm sạc mới khai trương của V-Green. Ảnh:\nV-Green\nNgoài hệ thống trụ sạc, các cơ sở này còn được bố trí phòng chờ, nhà vệ sinh và khu ăn uống, phục vụ người dùng trong thời gian chờ nạp điện. Một số siêu trạm có diện tích 2-5 ha như tại Cẩm Phả (Quảng Ninh), Trường Lâm (Thanh Hóa) sẽ được bổ sung các dịch vụ tiện ích, phát triển theo mô hình điểm dừng nghỉ dành cho xe điện trên những tuyến đường liên tỉnh.",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 52,
+   "total_reactions": 21,
+   "base_score": 94.0,
+   "hot_score": 15.548,
+   "top_comments": [
+    {
+     "post_id": "44802582",
+     "number": 2,
+     "author": "namanhgroup",
+     "url": "https://voz.vn/p/44802582/",
+     "created_at": "2026-12-26T05:48:06+00:00",
+     "reactions": 3,
+     "text": "Chê gì vin nó phủ trạm sạc ác thật quê mình loe nghoe được mấy mống mà cũng có trạm xạc như thật."
+    },
+    {
+     "post_id": "44802679",
+     "number": 5,
+     "author": "mi_tom_hai_trung",
+     "url": "https://voz.vn/p/44802679/",
+     "created_at": "2026-12-26T06:00:06+00:00",
+     "reactions": 3,
+     "text": "100 đầu sạc nhanh 120kW một trạm, nghe oách thật, nhưng nhân lên là 12MW nếu sạc cùng lúc, bài toán lúc đó không còn là dựng trụ mà là lưới điện kéo về đó chịu nổi không :v 10 trạm đầu đặt dọc cao tốc quốc lộ là đúng chỗ xe đường dài cần, còn 83 cơ sở trước Tết 2027 thì cứ chờ xem trạm nào sạc được thật lúc đông, trạm nào chỉ đẹp trong ảnh khai trương."
+    },
+    {
+     "post_id": "44802985",
+     "number": 14,
+     "author": "coldworld",
+     "url": "https://voz.vn/p/44802985/",
+     "created_at": "2026-12-26T06:37:37+00:00",
+     "reactions": 3,
+     "text": "Ko bao giờ có chuyện sạc cùng lúc tất cả đầu sạc. Toàn giả định những trường hợp linh tinh hết sức. Trừ khi cố tình xắp xếp diễn trò thì có. Bớt ảo tưởng đi.\ncó giỏi lắm thì 2 30 xe cùng vào cùng cắm sạc tại cùng 1 thời điểm 5 10 phút thì có. Sau 30 phút sau lại có tiếp 2 30 xe nữa. Nhưng khi đó 2 30 xe đầu đã sạc gần đầy và giảm công xuất rồi"
+    },
+    {
+     "post_id": "44802798",
+     "number": 7,
+     "author": "Cá Diếc đây",
+     "url": "https://voz.vn/p/44802798/",
+     "created_at": "2026-12-26T06:12:56+00:00",
+     "reactions": 2,
+     "text": "Ngồi xem vầu dơ mỉa mai"
+    },
+    {
+     "post_id": "44802678",
+     "number": 4,
+     "author": "laiquangmanh",
+     "url": "https://voz.vn/p/44802678/",
+     "created_at": "2026-12-26T06:00:05+00:00",
+     "reactions": 1,
+     "text": "đầu tư cả pin lưu trữ luôn thì phải\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44802871",
+     "number": 9,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44802871/",
+     "created_at": "2026-12-26T06:21:45+00:00",
+     "reactions": 1,
+     "text": "có thêm phòng chờ với chỗ ăn uống thế này chạy tuyến dài đỡ cực hẳn"
+    },
+    {
+     "post_id": "44802922",
+     "number": 10,
+     "author": "luongnguyen1993T",
+     "url": "https://voz.vn/p/44802922/",
+     "created_at": "2026-12-26T06:28:27+00:00",
+     "reactions": 1,
+     "text": "vài tấm loe ngoe che nắng thôi, tất cả tấm solar trên ảnh chưa chắc đủ công suất cho 1 súng sạc 120kw\n1 tấm 630W cho ra hiệu suất 80% ở đỉnh nắng coi như 500W điện thì cần 240 tấm lúc 12h trưa thì chắc đỡ được cho 1 súng sạc, trung bình khoảng 2.8 mét vuông cho 1 tấm 630W thì khoảng gần 700 mét vuông tấm solar ở nắng giữa trưa cân được 1 súng 120kw"
+    },
+    {
+     "post_id": "44803280",
+     "number": 22,
+     "author": "cukhai",
+     "url": "https://voz.vn/p/44803280/",
+     "created_at": "2026-12-26T07:20:38+00:00",
+     "reactions": 1,
+     "text": "Bọn này sạc giờ cao điểm chủ yếu bằng bess, đến giờ thấp điểm mới sạc cho bộ pin nên bình thường nếu không full xe thì chả ảnh hưởng tới lưới điện mấy đâu, với cả hiện tại chỉ tầm khoảng 20 trụ sạc thôi nên bess xả thoải mái giờ cao điểm có khi không cần dùng điện lưới, nhìn ảnh thì là bess 20ft là loại 5mwh xả được 2.5mw đáp ứng thoải mái."
+    },
+    {
+     "post_id": "44803295",
+     "number": 23,
+     "author": "chickencake2",
+     "url": "https://voz.vn/p/44803295/",
+     "created_at": "2026-12-26T07:22:13+00:00",
+     "reactions": 1,
+     "text": "120Kw thì pin vinfast có chịu nổi không nhỉ, có khi vài tháng đã chai mẹ pin"
+    },
+    {
+     "post_id": "44803307",
+     "number": 24,
+     "author": "dinhauko",
+     "url": "https://voz.vn/p/44803307/",
+     "created_at": "2026-12-26T07:23:58+00:00",
+     "reactions": 1,
+     "text": "Đó giờ mình ko theo team nào, vẫn cứ trung lập. ai chạy xe xăng thì chạy. ai chạy xe điện thì chay. ko ý kiến gì.\nNhưng dạo gần đây thấy khắp các đường ở trong Sài Gòn có nhìu trạm sạc cho xe máy và xe 4 bánh hơn. Nhưng mà khó chịu cực kỳ khi có tụi Vin này nó đặt trạm sạc ở những còn đường nhỏ, ok thì đặt ở đường nhỏ cũng dc => nhưng những đường đó sẽ có vỉa hè lớn hoặc có chỗ đậu để tụi xe điện đậu và sạc\nCũng có những con đường nhỏ như trong hình và xe ko leo lên lề dc. biết là đường tổng hợp cũng ko cấm đậu cấm dừng , từ lúc có trụ sạc tụi nó bu vào sạc biết là ko vi phạm quy định hay luật nhưng lại khiến cho đường ko còn không gian để đi.\nở các lane thì tụi xe buýt, xe hơi có chỗ thì nó điền điền vào ô trống, còn 1 tí để xe máy lách => nhưng 1 tí đó, bây giờ có trạm sạc tụi xe điện đậu liên tục hết cmn nó đường để đi.\nbực vkl ra."
+    },
+    {
+     "post_id": "44803393",
+     "number": 25,
+     "author": "chanhday173",
+     "url": "https://voz.vn/p/44803393/",
+     "created_at": "2026-12-26T07:33:55+00:00",
+     "reactions": 1,
+     "text": "hẳn là trung lập cơ đây, làm trạm xăng ko ảnh hưởng ? mỗi trạm ảnh hưởng một kiểu nhưng a trung lập lại ghét trạm sạc?"
+    },
+    {
+     "post_id": "44803546",
+     "number": 29,
+     "author": "coldworld",
+     "url": "https://voz.vn/p/44803546/",
+     "created_at": "2026-12-26T07:56:41+00:00",
+     "reactions": 1,
+     "text": "Bạn tưởng tượng ít thôi. Người ta xây người ta khác tính đủ tải cho nó. Nó khác có hệ số an toàn. Quá tải hệ thống 1 là tự giảm tải. 2 là xập aptomat. Con điện thoại bé tí mà khi sạc quả tải, quá nóng nó còn tự biết giảm công xuất sạc cơ mà."
+    },
+    {
+     "post_id": "44803895",
+     "number": 42,
+     "author": "Punto_keanz",
+     "url": "https://voz.vn/p/44803895/",
+     "created_at": "2026-12-26T08:42:08+00:00",
+     "reactions": 1,
+     "text": "Anh toàn lo thừa hơi, khổ đéo gì, anh nghĩ đặt trạm biến áp tự phát free đâu mà phải xoắn"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313598",
+   "title": "Lộ diện mạng lưới buôn lậu tài khoản Claude từ Đông Nam Á sang Trung Quốc: Việt Nam bị nhắc tên",
+   "url": "https://voz.vn/t/lo-dien-mang-luoi-buon-lau-tai-khoan-claude-tu-dong-nam-a-sang-trung-quoc-viet-nam-bi-nhac-ten.1313598/",
+   "prefix": "",
+   "op_author": "Thầy Phán",
+   "op_created_at": "2026-12-25T13:52:21+00:00",
+   "article_url": "https://m.doisongphapluat.nguoiduatin.vn/lo-dien-mang-luoi-buon-lau-tai-khoan-claude-tu-dong-nam-a-sang-trung-quoc-viet-nam-bi-nhac-ten-a685709.html",
+   "article_source": "m.doisongphapluat.nguoiduatin.vn",
+   "article_excerpt": "Nhằm lách lệnh cấm của Anthropic, các đầu nậu đang tuyển người dân tại nhiều nước Đông Nam Á, trong đó có Việt Nam, dùng giấy tờ thật để mở và tuồn tài khoản Claude sang Trung Quốc.\nMột mạng lưới mua bán tài khoản xuyên quốc gia mới đây đã bị phát hiện đang âm thầm cung cấp quyền truy cập mô hình AI Claude của Anthropic cho người dùng và doanh nghiệp tại Trung Quốc, nhằm né tránh hàng rào kiểm soát nghiêm ngặt từ công ty công nghệ Mỹ.\nTrong những tháng gần đây, Anthropic đã mạnh tay siết chặt việc sử dụng Claude tại thị trường Trung Quốc để ngăn chặn kỹ thuật \"chưng cất\" (\ndistillation\n), phương pháp sao chép kết quả đầu ra của Claude nhằm huấn luyện các mô hình AI khác.\nHãng AI Mỹ cáo buộc một số đối thủ Trung Quốc như DeepSeek, Moonshot và MiniMax đã tiến hành các chiến dịch quy mô công nghiệp để trích xuất năng lực từ mô hình của mình, dù phía Moonshot từng phủ nhận còn các bên khác không phản hồi.\nTrước đó, Đông Nam Á cũng là một điểm trung chuyển giúp ngành AI Trung Quốc tiếp cận công nghệ Mỹ bị hạn chế, nối tiếp câu chuyện Mỹ từng phải bịt lỗ hổng thuê chip Nvidia tại các trung tâm dữ liệu ở Singapore và Malaysia trước đó. Trước khi chuyển sang thủ đoạn mới, Anthropic cũng đã đóng nhiều kẽ hở cho phép công ty Trung Quốc truy cập Claude qua dịch vụ đám mây của các công ty con ở nước ngoài.\nCái bẫy dùng giấy tờ thật và Việt Nam lọt tầm ngắm\nThay vì sử dụng máy ảo và eSIM để tạo hàng loạt tài khoản như trước đây, vốn dễ bị Anthropic quét và khóa sau các đợt siết chặt, giới buôn lậu nay chuyển sang giải pháp được đánh giá là ổn định hơn. Theo đó, các cá nhân hoặc thương nhân Trung Quốc hoạt động ở nước ngoài bắt đầu dựng máy chủ cục bộ và trả tiền thuê người dân tại những quốc gia không bị chặn Claude tự đứng ra đăng ký tài khoản bằng chính giấy tờ tùy thân thật của họ.\nHai nguồn tin của FT cho biết các đầu nậu đã tuyển mộ nhiều cá nhân hoặc nhóm nhỏ tại Indonesia, Thái Lan, Việt Nam và Singapore, bên cạnh một số thị trường khác như Hàn Quốc, Ấn Độ và châu Phi. Những tài khoản sau khi xác minh thành công sẽ được bán lại cho người dùng cá nhân hoặc doanh nghiệp tại Trung Quốc thông qua trung gian.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 65,
+   "total_reactions": 64,
+   "base_score": 193.0,
+   "hot_score": 14.536,
+   "top_comments": [
+    {
+     "post_id": "44798400",
+     "number": 2,
+     "author": "Đinh Công Mạnh",
+     "url": "https://voz.vn/p/44798400/",
+     "created_at": "2026-12-25T14:01:50+00:00",
+     "reactions": 3,
+     "text": "Trước khi nó ban mình thì mình nên ban nó trước để lấy thế thượng phong nhỉ?"
+    },
+    {
+     "post_id": "44798408",
+     "number": 3,
+     "author": "tntltct2",
+     "url": "https://voz.vn/p/44798408/",
+     "created_at": "2026-12-25T14:03:06+00:00",
+     "reactions": 3,
+     "text": "Là rõ, mấy nhóm cờ lốt vài bửa lại có 1 bạn vào than khóc sao em hông làm gì mà bị ban acc"
+    },
+    {
+     "post_id": "44798421",
+     "number": 5,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44798421/",
+     "created_at": "2026-12-25T14:05:16+00:00",
+     "reactions": 3,
+     "text": "đem giấy tờ thật ra đăng ký hộ thế này có ngày thông tin cá nhân bay màu lúc nào không hay..."
+    },
+    {
+     "post_id": "44798424",
+     "number": 6,
+     "author": "dennisjack",
+     "url": "https://voz.vn/p/44798424/",
+     "created_at": "2026-12-25T14:05:50+00:00",
+     "reactions": 3,
+     "text": "Có 1 ông đăng lên nhóm Vibe còn bị chửi ngược là: lắm chuyện, ăn cơm rau muống nói chuyện thế giới. Đến lúc nó ban thật thì lại lọ mọ tìm tut trick"
+    },
+    {
+     "post_id": "44798425",
+     "number": 7,
+     "author": "Guugle",
+     "url": "https://voz.vn/p/44798425/",
+     "created_at": "2026-12-25T14:05:56+00:00",
+     "reactions": 3,
+     "text": "Những bài cảnh báo vẫn nhiều thằng bình luận kiểu sống chết mặc bay ta ôm tiền đã lắm, nói tộc tính cũng chẳng phải, môi trường tốt.."
+    },
+    {
+     "post_id": "44798494",
+     "number": 17,
+     "author": "Kudone",
+     "url": "https://voz.vn/p/44798494/",
+     "created_at": "2026-12-25T14:15:05+00:00",
+     "reactions": 3,
+     "text": "nó ngon thật. Vừa rồi nó mua sách giấy của bọn trung , hàn ,nhật... về cắt cuốn đưa vào chưng cất kiến thức luôn mà. Kiểu tinh hoa con người từ xưa đến nay giờ AI nó học hết rồi tiếp tục tư duy phát triển tiếp\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44798503",
+     "number": 19,
+     "author": "Riyeshwa",
+     "url": "https://voz.vn/p/44798503/",
+     "created_at": "2026-12-25T14:17:38+00:00",
+     "reactions": 3,
+     "text": "Chắc mấy fen dân IT, lập trình nhỉ\nmình dân ngoại đạo nên chỉ dùng con gemini free là đủ"
+    },
+    {
+     "post_id": "44798517",
+     "number": 22,
+     "author": "UnityEngine",
+     "url": "https://voz.vn/p/44798517/",
+     "created_at": "2026-12-25T14:18:57+00:00",
+     "reactions": 3,
+     "text": "Bá đạo lắm. Ngày trước chỉ nghỉ rằng claude chuyên code nhưng giờ nó làm dc hết tất cả mọi việc mà bạn nghĩ đến với kết quả tốt nhất. Ko con nào sánh bằng. Cở máy con AI tàu ko xứng đáng xách dép cho nó dù bất kỳ mãng nào. Codex so với nó cũng chỉ là thằng học việc"
+    },
+    {
+     "post_id": "44798768",
+     "number": 28,
+     "author": "Conan áo vàng",
+     "url": "https://voz.vn/p/44798768/",
+     "created_at": "2026-12-25T14:58:43+00:00",
+     "reactions": 3,
+     "text": "Mới dùng 2 thằng GPT với Claude, hiệu suất làm việc Claude nó là bố. Claude giao việc là hiểu ý chạy vù vù, chỗ nào cần thì nó hỏi mình rồi làm tiếp, chạy một lèo đến khi xong, gọn gàng đâu ra đấy. Qua ông codex(GPT) lù đà lù đù, làm dc lúc chưa xong đã dừng, bắt làm tiếp, lại dừng, cả ngày mệt mỏi mà chả dc mấy việc.\nTrước giờ lập trình, công cụ chỉ là công cụ, ko dùng cái này thì dùng cái khác, chả ảnh hưởng mấy. Riêng cái AI này hiệu suất công việc lệch nhau tính bằng xnxx lần. Bị ban thì xác định d' cạnh tranh nổi với mấy thằng ko bị ban"
+    },
+    {
+     "post_id": "44798964",
+     "number": 36,
+     "author": "Tàu Bảy Pảy",
+     "url": "https://voz.vn/p/44798964/",
+     "created_at": "2026-12-25T15:29:41+00:00",
+     "reactions": 3,
+     "text": "claude không làm ảnh, ko làm video phen ah, nó mạnh về logic, xử lý, làm việc kỹ thuật, phân tích, chuyên môn.\nẢnh thì GPT bá quá rồi, video chắc tụi Seedance, Kling"
+    },
+    {
+     "post_id": "44799072",
+     "number": 40,
+     "author": "vaixoai",
+     "url": "https://voz.vn/p/44799072/",
+     "created_at": "2026-12-25T15:44:42+00:00",
+     "reactions": 3,
+     "text": "Mấy ô ham Claude giá rẻ chứ đâu. 1 phần là hàng đè tem, còn phần khác thì china nó trả \"giúp\" 1 phần chi phí"
+    },
+    {
+     "post_id": "44802234",
+     "number": 52,
+     "author": "hutiubunreal",
+     "url": "https://voz.vn/p/44802234/",
+     "created_at": "2026-12-26T05:05:04+00:00",
+     "reactions": 3,
+     "text": "Codex cũng một 9 một 10 với claude chứ làm gì học việc Astra 6.3 vả Opus Fable đôm đốp, nói chung 3 thằng to đầu nhất hiện nay là Gemini, GPT, Claude nó cứ đi theo vòng tròn, tháng này thằng này mạnh nhất, qua tháng sau lại thằng kia mạnh nhất và cứ thế, hiện tại thì Clade đi sau 2 thằng kia rồi bị bọn nước ngoài chửi suốt là thông minh tới đâu nhưng cái kiểu cứ làm cảnh sát tư tưởng của nó rất bực mình"
+    },
+    {
+     "post_id": "44798430",
+     "number": 8,
+     "author": "Bỏn Bách KHoa",
+     "url": "https://voz.vn/p/44798430/",
+     "created_at": "2026-12-25T14:06:54+00:00",
+     "reactions": 2,
+     "text": "đang xài claude ngon đét, giá cả/performance quá ngon, con chat gpt thì lên voi xuống chó quá"
+    },
+    {
+     "post_id": "44798431",
+     "number": 9,
+     "author": "Bỏn Bách KHoa",
+     "url": "https://voz.vn/p/44798431/",
+     "created_at": "2026-12-25T14:07:41+00:00",
+     "reactions": 2,
+     "text": "mấy thằng đó lại bảo ở nước khác chúng nó cũng làm các thứ"
+    },
+    {
+     "post_id": "44798442",
+     "number": 10,
+     "author": "Riyeshwa",
+     "url": "https://voz.vn/p/44798442/",
+     "created_at": "2026-12-25T14:08:54+00:00",
+     "reactions": 2,
+     "text": "Claude bá đạo vậy sao ae? Tưởng ko có thằng này thì còn thằng khác, ngoài kia còn nhiều thằng thay thế đc mà, như gemini, grok, chatgpt... bla bla\nMình ko phải dân chuyên sâu nên hỏi thật ko troll"
+    },
+    {
+     "post_id": "44798498",
+     "number": 18,
+     "author": "Yachiyo Runami",
+     "url": "https://voz.vn/p/44798498/",
+     "created_at": "2026-12-25T14:16:15+00:00",
+     "reactions": 2,
+     "text": "Chat gpt bỏ lâu rồi nên k đánh giá, hồi đầu tháng 11 nhảy từ gehihi sang claude phải gọi là như 1 bước lên mây, dí dái thèm dùng gehihi nữa"
+    },
+    {
+     "post_id": "44799118",
+     "number": 42,
+     "author": "yang39",
+     "url": "https://voz.vn/p/44799118/",
+     "created_at": "2026-12-25T15:52:27+00:00",
+     "reactions": 2,
+     "text": "Tộc tính còn gì, trí khôn của ta đây chứ đâu"
+    },
+    {
+     "post_id": "44802001",
+     "number": 48,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44802001/",
+     "created_at": "2026-12-26T04:31:46+00:00",
+     "reactions": 2,
+     "text": "Dùng chung chung thì con nào chẳng giống con nào nhưng đặc thù công việc thì khó thay thế lắm"
+    },
+    {
+     "post_id": "44802347",
+     "number": 56,
+     "author": "Harmonica_blacker",
+     "url": "https://voz.vn/p/44802347/",
+     "created_at": "2026-12-26T05:16:43+00:00",
+     "reactions": 2,
+     "text": "Train con Claude cowork à fen"
+    },
+    {
+     "post_id": "44798416",
+     "number": 4,
+     "author": "cuongthai2795",
+     "url": "https://voz.vn/p/44798416/",
+     "created_at": "2026-12-25T14:04:16+00:00",
+     "reactions": 1,
+     "text": "vài bữa claude nó ban luôn con vịt thì hài\n​"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313539",
+   "title": "Cưới vợ được ngay 5 căn hộ, 1 xe Porsche, 3kg vàng, chú rể bị ghép ảnh đứng cạnh... cây ATM",
+   "url": "https://voz.vn/t/cuoi-vo-duoc-ngay-5-can-ho-1-xe-porsche-3kg-vang-chu-re-bi-ghep-anh-dung-canh-cay-atm.1313539/",
+   "prefix": "",
+   "op_author": "hoangdinhdao88",
+   "op_created_at": "2026-12-25T10:21:01+00:00",
+   "article_url": "https://danviet.vn/cuoi-vo-duoc-ngay-5-can-ho-1-xe-porsche-3kg-vang-chu-re-bi-ghep-anh-dung-canh-cay-atm-d1485443.html",
+   "article_source": "danviet.vn",
+   "article_excerpt": "Đám cưới diễn ra đầu tháng 12 tại khu tự trị Jarud Banner, nơi có đông người Mông Cổ sinh sống, thuộc thành phố Thông Liêu, khu tự trị Nội Mông. Cô dâu họ Du kết hôn với chú rể họ Li.\nTheo\nAnhui Business News\n, khi cô dâu chú rể nắm tay nhau đứng trên sân khấu, nam MC thông báo: \"Cha mẹ cô dâu đã lập một \"quỹ hạnh phúc\" để hỗ trợ đôi trẻ khi bắt đầu cuộc sống mới\".\nKhi MC lần lượt công bố danh sách sính lễ, 10 người thân và bạn bè nữ của cô dâu lần lượt bước lên sân khấu, trên tay cầm những tấm bảng đỏ ghi tên các món quà.\nSính lễ từ gia đình cô Du gồm 5 căn hộ đã thanh toán đầy đủ tại các thành phố Thâm Quyến, Thượng Hải, Thanh Đảo, Tế Nam và Hohhot. Trong đó, Thanh Đảo và Tế Nam là những thành phố lớn thuộc tỉnh Sơn Đông, miền Đông Trung Quốc, còn Hohhot là thủ phủ khu tự trị Nội Mông.\nNgoài ra, nhà gái còn trao 3kg vàng miếng và trang sức, 2 triệu nhân dân tệ (khoảng 300.000 USD) tiền mặt, một chiếc Porsche và một ô tô điện Xiaomi.\nCha mẹ cô dâu còn tặng đôi trẻ 6 chiếc đồng hồ Rolex và 60 chai rượu Mao Đài, một trong những thương hiệu rượu nổi tiếng hàng đầu Trung Quốc.\nTrong khi đó, một số người thân khác mang những chiếc hộp đỏ lên sân khấu, mở ra để khách mời chiêm ngưỡng những xấp tiền nhân dân tệ cùng vàng miếng và trang sức lấp lánh.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 69,
+   "total_reactions": 63,
+   "base_score": 195.0,
+   "hot_score": 13.236,
+   "top_comments": [
+    {
+     "post_id": "44796818",
+     "number": 2,
+     "author": "Fox William Mulder",
+     "url": "https://voz.vn/p/44796818/",
+     "created_at": "2026-12-25T10:21:35+00:00",
+     "reactions": 3,
+     "text": "Quá nhục nhã, tôi xin chịu thay chú rể"
+    },
+    {
+     "post_id": "44796823",
+     "number": 3,
+     "author": "Shuu.Ryuzaki",
+     "url": "https://voz.vn/p/44796823/",
+     "created_at": "2026-12-25T10:22:32+00:00",
+     "reactions": 3,
+     "text": "đó nhẽ ra phải là trư"
+    },
+    {
+     "post_id": "44796843",
+     "number": 6,
+     "author": "nghiaagv",
+     "url": "https://voz.vn/p/44796843/",
+     "created_at": "2026-12-25T10:24:26+00:00",
+     "reactions": 3,
+     "text": "Có ghép tôi thành chó chui chạn tôi cũng chấp nhận.\nCon một luôn thì khác gì là phò mã đâu."
+    },
+    {
+     "post_id": "44796862",
+     "number": 9,
+     "author": "namanhgroup",
+     "url": "https://voz.vn/p/44796862/",
+     "created_at": "2026-12-25T10:25:55+00:00",
+     "reactions": 3,
+     "text": "Mình có thằng em đẹp trai như thằng j bị tàu bắt ấy nhỉ kiểu kiểu đẹp ngầu ngầu ấy, má nhiều nhà giàu nhận làm rẻ vch gái gạ nó nhiều toàn nhà giàu này nọ. Má nó cứ dửng dưng toàn đi chơi game tsb nhà nó chứ đẹp cũng là cái tài năng các thím ơi."
+    },
+    {
+     "post_id": "44796865",
+     "number": 11,
+     "author": "Phuong Truong Thieu Lam",
+     "url": "https://voz.vn/p/44796865/",
+     "created_at": "2026-12-25T10:26:31+00:00",
+     "reactions": 3,
+     "text": "Cái loại hãm đ' đáng mặt đàn ông (\ntôi nói bản thân tôi vì không lấy được vợ giàu\n)"
+    },
+    {
+     "post_id": "44796897",
+     "number": 13,
+     "author": "langthangphanrang",
+     "url": "https://voz.vn/p/44796897/",
+     "created_at": "2026-12-25T10:30:05+00:00",
+     "reactions": 3,
+     "text": "Chỉ cần chu cấp đầy đủ, thì dẫu cho có U80 cũng sẽ có người giành húp như anh tui\n@dogamer06"
+    },
+    {
+     "post_id": "44796953",
+     "number": 15,
+     "author": "skillghost",
+     "url": "https://voz.vn/p/44796953/",
+     "created_at": "2026-12-25T10:37:19+00:00",
+     "reactions": 3,
+     "text": "Với tư cách là một con cáo chê nho thì tôi thấy chui chạn đéo sướng lắm đâu. Vì khi chui chạn thì các anh đéo có cảm giác được làm một thằng đàn ông đúng nghĩa. Lấy vd điển hình là thằng chồng của công chúa Samsung là rõ."
+    },
+    {
+     "post_id": "44796994",
+     "number": 16,
+     "author": "NathanDN",
+     "url": "https://voz.vn/p/44796994/",
+     "created_at": "2026-12-25T10:42:03+00:00",
+     "reactions": 3,
+     "text": "Đm nhục nhã thế này đàn ông ai mà chịu đc. Để tao chịu cho, ghép tao với cái ngân hàng còn đc cây atm là cái j"
+    },
+    {
+     "post_id": "44797315",
+     "number": 18,
+     "author": "namanhgroup",
+     "url": "https://voz.vn/p/44797315/",
+     "created_at": "2026-12-25T11:29:38+00:00",
+     "reactions": 3,
+     "text": "Má sinh ra đẹp đã lợi thế rồi, mà thằng cu em mình nó gật đầu phát chắc có ngay con mer mà nó ngu quá, cứ dửng dưng nhìn mấy ngày lễ các e tiểu thư gửi qua rồi nhờ bọn mình đưa hoặc hẹn gặp hộ mà thèm thuồng tsb nó chứ gặp mình thì xong lâu rồi."
+    },
+    {
+     "post_id": "44797319",
+     "number": 19,
+     "author": "boyloinhoi",
+     "url": "https://voz.vn/p/44797319/",
+     "created_at": "2026-12-25T11:30:29+00:00",
+     "reactions": 3,
+     "text": "Lớp 12 tôi cũng học chung lớp 1 thằng như vậy, ghệ nó là con bé hotgirl lớp 11. Xong lên đại học nó trổ bóng"
+    },
+    {
+     "post_id": "44797820",
+     "number": 26,
+     "author": "namanhgroup",
+     "url": "https://voz.vn/p/44797820/",
+     "created_at": "2026-12-25T12:40:00+00:00",
+     "reactions": 3,
+     "text": "Tìm ra rồi có thằng e đẹp trai như ngô diệc phàm ấy. Nhiều tiểu thư theo đuổi mà nó kiểu cứ dửng dưng ấy. Gặp mình thì xong luôn rồi hiểu chưa thím."
+    },
+    {
+     "post_id": "44803333",
+     "number": 63,
+     "author": "Trương Giác",
+     "url": "https://voz.vn/p/44803333/",
+     "created_at": "2026-12-26T07:26:55+00:00",
+     "reactions": 3,
+     "text": "Anh lầm. Những người không đẹp trai - như anh - sẽ không bao giờ hiểu, rằng đẹp trai kỳ thực là một loại gánh nặng, và sức ép của chiếc máy nghiền tuyệt mỹ sẽ ngấu nghiến linh hồn anh, cào cấu trái tim anh. Những đêm vắng vẻ, anh chỉ có thể vùi mình trong cô độc, chỉ có thể mượn rượu tiêu sầu, nhấp chén vọng trăng thanh, để tạm quên đi những ánh mắt háu ăn dò dẫm xác thịt anh, soi mói nước da anh, rình mò đến cả lỗ chân lông. Ôi, cuộc đời của những kẻ đẹp trai thật là bi kịch, thật là ác mộng, thật là khó thể giải bày!"
+    },
+    {
+     "post_id": "44796868",
+     "number": 12,
+     "author": "Chimnonna",
+     "url": "https://voz.vn/p/44796868/",
+     "created_at": "2026-12-25T10:26:37+00:00",
+     "reactions": 2,
+     "text": "nhưng mà chui chạn cũng áp lực thật mà"
+    },
+    {
+     "post_id": "44797435",
+     "number": 21,
+     "author": "namanhgroup",
+     "url": "https://voz.vn/p/44797435/",
+     "created_at": "2026-12-25T11:46:28+00:00",
+     "reactions": 2,
+     "text": "Sao thím biết, hay thím là ny nó ?!"
+    },
+    {
+     "post_id": "44800983",
+     "number": 42,
+     "author": "blue_heart",
+     "url": "https://voz.vn/p/44800983/",
+     "created_at": "2026-12-26T02:41:03+00:00",
+     "reactions": 2,
+     "text": "Anh mới đúng là kém, kém hơn thằng ku em cả sắc cả tài\nNó có nhiều lựa chọn thì quái gì nó phải vồ vào 1 con nào để chết dí ở con đó, nó cứ từ từ lựa con tốt nhất có thể xong rồi vồ vào thôi\nChơi với đám tiểu thư nhà giàu mà anh lựa ko kỹ gặp con dẩm hoặc gặp con nhà nó thủ đoạn bất chấp thì nó cho miếng axit là mặt mũi khỏi đi kiếm ăn sau này luôn, tiền tụi nó thiếu gì"
+    },
+    {
+     "post_id": "44801009",
+     "number": 43,
+     "author": "hồ kẻ gỗ",
+     "url": "https://voz.vn/p/44801009/",
+     "created_at": "2026-12-26T02:43:57+00:00",
+     "reactions": 2,
+     "text": "Tôi khinh"
+    },
+    {
+     "post_id": "44803009",
+     "number": 57,
+     "author": "Anonim",
+     "url": "https://voz.vn/p/44803009/",
+     "created_at": "2026-12-26T06:41:11+00:00",
+     "reactions": 2,
+     "text": "dc này mất kia, nó mà có đầu óc nữa thì hoàn hảo hoàn mỹ cmnr, giống vĩnh thụy hồi xưa làm ăn kinh doanh ncc, bị ngta lừa rồi còn phải đi tù"
+    },
+    {
+     "post_id": "44796855",
+     "number": 8,
+     "author": "sangbuif",
+     "url": "https://voz.vn/p/44796855/",
+     "created_at": "2026-12-25T10:25:35+00:00",
+     "reactions": 1,
+     "text": "huhu it should have been me"
+    },
+    {
+     "post_id": "44796929",
+     "number": 14,
+     "author": "Mr. Cloud",
+     "url": "https://voz.vn/p/44796929/",
+     "created_at": "2026-12-25T10:33:51+00:00",
+     "reactions": 1,
+     "text": "Này nó cưới nguyên cái bank chớ đâu phải cưới vợ."
+    },
+    {
+     "post_id": "44797293",
+     "number": 17,
+     "author": "initializingobito",
+     "url": "https://voz.vn/p/44797293/",
+     "created_at": "2026-12-25T11:27:07+00:00",
+     "reactions": 1,
+     "text": "hồi c3 có thg trong lớp đẹp trai như zai Hàn, mang tiếng là lăng nhăng nhưng mấy em gái vẫn cứ bu lấy bu để như mèo thấy mỡ, tập văn nghệ với nó mấy em gái cứ đứng lại khen, hú hét."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313715",
+   "title": "Mời làm việc người phụ nữ lớn tiếng phản ứng CSGT ở Côn Đảo vì ‘chưa có thời gian học bằng lái’",
+   "url": "https://voz.vn/t/moi-lam-viec-nguoi-phu-nu-lon-tieng-phan-ung-csgt-o-con-dao-vi-chua-co-thoi-gian-hoc-bang-lai.1313715/",
+   "prefix": "",
+   "op_author": "StingRiper",
+   "op_created_at": "2026-12-26T03:41:00+00:00",
+   "article_url": "https://tuoitre.vn/moi-lam-viec-nguoi-phu-nu-lon-tieng-phan-ung-csgt-o-con-dao-vi-chua-co-thoi-gian-hoc-bang-lai-100261226095432129.htm",
+   "article_source": "tuoitre.vn",
+   "article_excerpt": "Link:\nMời làm việc người phụ nữ lớn tiếng phản ứng CSGT ở Côn Đảo vì ‘chưa có thời gian học bằng lái’ (https://tuoitre.vn/moi-lam-viec-nguoi-phu-nu-lon-tieng-phan-ung-csgt-o-con-dao-vi-chua-co-thoi-gian-hoc-bang-lai-100261226095432129.htm)\nBị Cảnh sát giao thông ở Côn Đảo lập biên bản vì không có giấy phép lái xe khi chạy xe máy, một người phụ nữ đã lớn tiếng phản ứng, đòi được \"thông cảm\" và cho rằng \"chưa có thời gian đi học, thi lấy giấy phép lái xe \".\nKhông chấp hành, người phụ nữ còn liên tục lớn tiếng phản ứng Cảnh sát giao thông - Ảnh chụp màn hình​\nNgày 26-12, Công an đặc khu Côn Đảo, TP.HCM đã mời làm việc, đồng thời đang củng cố tài liệu, chứng cứ để làm rõ hành vi của bà N.T.H.A., liên quan đoạn video clip người này lớn tiếng phản ứng khi Cảnh sát giao thông lập biên bản về hành vi điều khiển xe máy không có giấy phép lái xe.\nTrước đó, tối 24 và sáng 25-12, mạng xã hội lan truyền đoạn video clip về việc một người phụ nữ chạy xe máy trên đường ở đặc khu Côn Đảo khi bị Cảnh sát giao thông dừng xe kiểm tra đã không xuất trình được giấy phép lái xe.\n​\nĐáng nói, không những biết hành vi của mình là vi phạm pháp luật, người phụ nữ này còn yêu cầu người đi cùng quay video clip và bắt đầu lớn tiếng phản ứng khi Cảnh sát giao thông tiến hành lập biên bản.\nNgười phụ nữ liên tục tỏ thái độ không đồng tình, cho rằng lực lượng chức năng \"chưa thông cảm cho hoàn cảnh của mình\" vì bản thân bà \"chưa có thời gian đi học, thi lấy giấy phép lái xe \".\nMặc dù cán bộ Cảnh sát giao thông đã kiên nhẫn giải thích các quy định pháp luật, đồng thời đề nghị bà A. chấp hành việc kiểm tra, lập biên bản nhưng người phụ nữ vẫn liên tục lớn tiếng phản ứng.\nSau đó, đoạn clip trên được lan truyền trên các nền tảng mạng xã hội TikTok, Facebook. Chưa dừng lại ở đó, bà A. tiếp tục quay video clip phân trần về hành động của mình khi làm việc với lực lượng Cảnh sát giao thông.\nĐược biết, bà A. chỉ mới chuyển đến sinh sống tại Côn Đảo từ khoảng 4 tháng nay.\n.\n.\n.\nTự up vid ăn vạ luôn. Wall thì full từ thiện rồi người thì xăm trổ. Trông như kiểu bị chập mạch ấy",
+   "status": "ok",
+   "pages_scanned": 3,
+   "replies": 42,
+   "total_reactions": 20,
+   "base_score": 82.0,
+   "hot_score": 11.576,
+   "top_comments": [
+    {
+     "post_id": "44801579",
+     "number": 2,
+     "author": "boyloinhoi",
+     "url": "https://voz.vn/p/44801579/",
+     "created_at": "2026-12-26T03:42:42+00:00",
+     "reactions": 3,
+     "text": "Thằng nào mà quen bà chị này thì sướng phải biết. Em biết là em có lỗi rồi nhưng mà anh phải nhẹ nhàng nói xin lỗi em cơ"
+    },
+    {
+     "post_id": "44801687",
+     "number": 12,
+     "author": "StingRiper",
+     "url": "https://voz.vn/p/44801687/",
+     "created_at": "2026-12-26T03:54:38+00:00",
+     "reactions": 3,
+     "text": "Mời bác"
+    },
+    {
+     "post_id": "44801798",
+     "number": 19,
+     "author": "StingRiper",
+     "url": "https://voz.vn/p/44801798/",
+     "created_at": "2026-12-26T04:05:18+00:00",
+     "reactions": 2,
+     "text": "Cái giao diện này quen thế nhỉ"
+    },
+    {
+     "post_id": "44801816",
+     "number": 21,
+     "author": "isyrisv",
+     "url": "https://voz.vn/p/44801816/",
+     "created_at": "2026-12-26T04:08:41+00:00",
+     "reactions": 2,
+     "text": "mình thì gặp mấy lần rồi, kiểu mấy người đi từ thiện nên mặc nhiên nghĩ xã hội nợ mình ấy"
+    },
+    {
+     "post_id": "44801608",
+     "number": 5,
+     "author": "i5-4210u",
+     "url": "https://voz.vn/p/44801608/",
+     "created_at": "2026-12-26T03:46:01+00:00",
+     "reactions": 1,
+     "text": "Hóng hình luận tội"
+    },
+    {
+     "post_id": "44801644",
+     "number": 9,
+     "author": "crv2018",
+     "url": "https://voz.vn/p/44801644/",
+     "created_at": "2026-12-26T03:49:52+00:00",
+     "reactions": 1,
+     "text": "À là chị thanh, hóa ra là chị"
+    },
+    {
+     "post_id": "44801651",
+     "number": 10,
+     "author": "Lão tổ tông",
+     "url": "https://voz.vn/p/44801651/",
+     "created_at": "2026-12-26T03:50:44+00:00",
+     "reactions": 1,
+     "text": "Em sai rồi, các anh xin lỗi em đi"
+    },
+    {
+     "post_id": "44801728",
+     "number": 13,
+     "author": "kuti1025",
+     "url": "https://voz.vn/p/44801728/",
+     "created_at": "2026-12-26T03:58:33+00:00",
+     "reactions": 1,
+     "text": "chị này z mà k mua xe điện chạy, thiệt là lãng phí"
+    },
+    {
+     "post_id": "44801749",
+     "number": 14,
+     "author": "huycreative",
+     "url": "https://voz.vn/p/44801749/",
+     "created_at": "2026-12-26T04:00:08+00:00",
+     "reactions": 1,
+     "text": "Đầu này mà mở trạm sạc cho xe điện thì cứ gọi là tiền đếm mỏi tay luôn"
+    },
+    {
+     "post_id": "44801767",
+     "number": 16,
+     "author": "NathanDN",
+     "url": "https://voz.vn/p/44801767/",
+     "created_at": "2026-12-26T04:02:04+00:00",
+     "reactions": 1,
+     "text": "Người có điện thế này cắm trym vào tê tái phải biết"
+    },
+    {
+     "post_id": "44801793",
+     "number": 18,
+     "author": "i5-4210u",
+     "url": "https://voz.vn/p/44801793/",
+     "created_at": "2026-12-26T04:04:48+00:00",
+     "reactions": 1,
+     "text": "Vô tội"
+    },
+    {
+     "post_id": "44802801",
+     "number": 32,
+     "author": "dacnhiem",
+     "url": "https://voz.vn/p/44802801/",
+     "created_at": "2026-12-26T06:13:06+00:00",
+     "reactions": 1,
+     "text": "Hậu quả khi phụ nữ biết quá nhiều ngang hàng đàn ông là đây"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313564",
+   "title": "adidas Samba vẫn vô đối",
+   "url": "https://voz.vn/t/adidas-samba-van-vo-doi.1313564/",
+   "prefix": "",
+   "op_author": "Fox William Mulder",
+   "op_created_at": "2026-12-25T12:01:54+00:00",
+   "article_url": "https://lifestyle.zingnews.vn/adidas-samba-van-vo-doi-post1705821.html#zingwap_home_lifestyle1",
+   "article_source": "lifestyle.zingnews.vn",
+   "article_excerpt": "Sau cơn sốt adidas Samba năm 2023, thị trường sneaker toàn cầu vẫn chưa tìm được mẫu giày kế nhiệm, dù nhiều xu hướng mới cùng phát triển mạnh mẽ.",
+   "status": "ok",
+   "pages_scanned": 4,
+   "replies": 74,
+   "total_reactions": 37,
+   "base_score": 148.0,
+   "hot_score": 10.53,
+   "top_comments": [
+    {
+     "post_id": "44797590",
+     "number": 2,
+     "author": "Charlotte Katakuri",
+     "url": "https://voz.vn/p/44797590/",
+     "created_at": "2026-12-25T12:11:00+00:00",
+     "reactions": 3,
+     "text": "xấu vãi, cho t t cũng không mang"
+    },
+    {
+     "post_id": "44797631",
+     "number": 5,
+     "author": "TongthongMy",
+     "url": "https://voz.vn/p/44797631/",
+     "created_at": "2026-12-25T12:15:58+00:00",
+     "reactions": 3,
+     "text": "Giày Thượng Đình fake\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44797733",
+     "number": 6,
+     "author": "ghostlab",
+     "url": "https://voz.vn/p/44797733/",
+     "created_at": "2026-12-25T12:28:52+00:00",
+     "reactions": 3,
+     "text": "nhìn ngang cứ tưởng giày đá banh sân cỏ nhân tạo đời đầu :d"
+    },
+    {
+     "post_id": "44797798",
+     "number": 10,
+     "author": "Ma Bư Mập",
+     "url": "https://voz.vn/p/44797798/",
+     "created_at": "2026-12-25T12:38:31+00:00",
+     "reactions": 3,
+     "text": "Ấn tượng với bộ đế Kamada mà nó ra đúng 1 mùa rồi dẹp tiệm luôn. Cùng năm đó cũng có 1 đôi đế gums khá ngon mà k hiểu sao bán k được.\nSobakov v1 :\nKamada v1 :"
+    },
+    {
+     "post_id": "44797856",
+     "number": 14,
+     "author": "MAGA2024",
+     "url": "https://voz.vn/p/44797856/",
+     "created_at": "2026-12-25T12:45:46+00:00",
+     "reactions": 3,
+     "text": "samba, oni tiger nó quá hợp form với đồ casual, mà giờ trend đang là kiểu casual, old money nên tuy chả êm ái hay có tí công nghệ nào nhưng vẫn đắt như tôm tươi, streetwear boy phố chết sặc gạch"
+    },
+    {
+     "post_id": "44798789",
+     "number": 23,
+     "author": "crv2018",
+     "url": "https://voz.vn/p/44798789/",
+     "created_at": "2026-12-25T15:02:04+00:00",
+     "reactions": 3,
+     "text": "Hôm con bé lớp 10 mặc váy học sinh mang đôi này với vớ lỡ ngang ống quyển đẹp bá cháy luôn, do nó cao ráo chân dài trắng lông tơ lún phún, tuần sau tôi chụp cho"
+    },
+    {
+     "post_id": "44799102",
+     "number": 29,
+     "author": "haicruise98",
+     "url": "https://voz.vn/p/44799102/",
+     "created_at": "2026-12-25T15:50:45+00:00",
+     "reactions": 3,
+     "text": "Với em thì stan smith vẫn dễ match nhất."
+    },
+    {
+     "post_id": "44798852",
+     "number": 26,
+     "author": "Lê Thị Kiều Diễm",
+     "url": "https://voz.vn/p/44798852/",
+     "created_at": "2026-12-25T15:12:57+00:00",
+     "reactions": 2,
+     "text": "Được Lining kiểu dáng còn ok, mấy con 361 xtep con nào mang hàng ngày được như nike với adidas? Vozer toàn bọn chốt mõm xong cũng mua loại khác y như maya thằng bên box xe chốt mõm xe tàu mua xe hàn xe mỹ"
+    },
+    {
+     "post_id": "44797767",
+     "number": 7,
+     "author": "Conan Edogawa",
+     "url": "https://voz.vn/p/44797767/",
+     "created_at": "2026-12-25T12:34:44+00:00",
+     "reactions": 1,
+     "text": "Cái đế nhìn chả liên quan gì với thân, mà chắc đi nhiều cũng đau chân."
+    },
+    {
+     "post_id": "44797836",
+     "number": 12,
+     "author": "Tiffony0028",
+     "url": "https://voz.vn/p/44797836/",
+     "created_at": "2026-12-25T12:42:06+00:00",
+     "reactions": 1,
+     "text": "Công nhận đau chân nhưng trend quần ống suông áo thùng như hiện tại thì Samba nó lại quá tôn bộ đồ"
+    },
+    {
+     "post_id": "44797863",
+     "number": 15,
+     "author": "luvFany",
+     "url": "https://voz.vn/p/44797863/",
+     "created_at": "2026-12-25T12:47:16+00:00",
+     "reactions": 1,
+     "text": "Cứ stan smith dễ đeo"
+    },
+    {
+     "post_id": "44798034",
+     "number": 17,
+     "author": "plarzk1",
+     "url": "https://voz.vn/p/44798034/",
+     "created_at": "2026-12-25T13:10:08+00:00",
+     "reactions": 1,
+     "text": "mẹ nhìn mấy đôi cồng kềnh nhìn mệt vl, cứ siêu nhẹ kiểu Lining Super light là ok, đi vào cảm giác như đi đôi tất trên cái đề xốp vậy, mà vẫn ôm chắc chắn."
+    },
+    {
+     "post_id": "44798791",
+     "number": 24,
+     "author": "crv2018",
+     "url": "https://voz.vn/p/44798791/",
+     "created_at": "2026-12-25T15:02:52+00:00",
+     "reactions": 1,
+     "text": "Này phải mặc quần rộng kiểu hip hop\nYêu cầu cao, ốm"
+    },
+    {
+     "post_id": "44800172",
+     "number": 32,
+     "author": "MAGA2024",
+     "url": "https://voz.vn/p/44800172/",
+     "created_at": "2026-12-26T00:54:52+00:00",
+     "reactions": 1,
+     "text": "Mua ss thì thà thêm tí mua stan smith hay samba đẹp hơn, mặc gì cũng hợp, ss mõm bè gặp ông nào lùn xong chân to thì nó nerf dáng thấy sợ luôn : )))"
+    },
+    {
+     "post_id": "44800182",
+     "number": 34,
+     "author": "the_truth2025",
+     "url": "https://voz.vn/p/44800182/",
+     "created_at": "2026-12-26T00:56:56+00:00",
+     "reactions": 1,
+     "text": "Dị ứng kiểu quần jogger đi với mấy đôi dạng này vl, nhìn sida sao ấy"
+    },
+    {
+     "post_id": "44800402",
+     "number": 40,
+     "author": "flazzmax",
+     "url": "https://voz.vn/p/44800402/",
+     "created_at": "2026-12-26T01:34:59+00:00",
+     "reactions": 1,
+     "text": "Thường mình thấy ai dáng đẹp, cao to là thik đơn giản. Mấy kiểu cầu kì đa phần cho nữ và nam (lùn, dáng ko đẹp) để thể hiện cá tính và che khuyết điểm (kiểu để có điểm nhấn khác đi). Cái này nó đúng với cả xe oto và quần áo luôn.\nP/S: cảm nghĩ cá nhân."
+    },
+    {
+     "post_id": "44802106",
+     "number": 59,
+     "author": "Waynechelsea",
+     "url": "https://voz.vn/p/44802106/",
+     "created_at": "2026-12-26T04:47:23+00:00",
+     "reactions": 1,
+     "text": "Samba đi đau chân bỏ mịa. Mua về tôi đi được 2-3 lần xong vứt xó. Mexico 66 t mua cách đây 5-6 năm, thời nó chưa nổi trend, mua xong cũng đi vài lần, vất xó, cảm giác nó cứ cấn cấn ở chân.\nĐôi đi nhiều nhất là Onitsuka lawnship, nó không phổ biến nhưng đi thích, nhẹ mà êm chân, còn đâu toàn đi NB996 với 2002."
+    },
+    {
+     "post_id": "44802227",
+     "number": 61,
+     "author": "100k.vnd",
+     "url": "https://voz.vn/p/44802227/",
+     "created_at": "2026-12-26T05:03:42+00:00",
+     "reactions": 1,
+     "text": "đẹp, nhiều màu, mặc với quần áo gì cũng được , không đụng hàng, nhiều ngừoi còn ko biết hãng gì"
+    },
+    {
+     "post_id": "44802822",
+     "number": 71,
+     "author": "thuan199",
+     "url": "https://voz.vn/p/44802822/",
+     "created_at": "2026-12-26T06:16:02+00:00",
+     "reactions": 1,
+     "text": "Giờ mê Onitsuka Tiger hơn. Mang nhìn thấy nhẹ nhàng, năng động."
+    },
+    {
+     "post_id": "44802853",
+     "number": 72,
+     "author": "skyfall",
+     "url": "https://voz.vn/p/44802853/",
+     "created_at": "2026-12-26T06:19:28+00:00",
+     "reactions": 1,
+     "text": "Đi mall nhìn hàng trăm đôi giày đủ các loại hãng mà vẫn thấy mấy con das màu đen hợp mắt nhất"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313783",
+   "title": "Một công chức bị phạt tù, khai trừ Đảng vẫn được xếp loại hoàn thành tốt nhiệm vụ, chủ tịch xã nói gì?",
+   "url": "https://voz.vn/t/mot-cong-chuc-bi-phat-tu-khai-tru-dang-van-duoc-xep-loai-hoan-thanh-tot-nhiem-vu-chu-tich-xa-noi-gi.1313783/",
+   "prefix": "",
+   "op_author": "Phía Tây Không Có Gì Lạ",
+   "op_created_at": "2026-12-26T07:39:48+00:00",
+   "article_url": "https://tuoitre.vn/mot-cong-chuc-bi-phat-tu-khai-tru-dang-van-duoc-xep-loai-hoan-thanh-tot-nhiem-vu-chu-tich-xa-noi-gi-100261226090343394.htm",
+   "article_source": "tuoitre.vn",
+   "article_excerpt": "Quyết định xếp loại chất lượng năm 2026 đối với công chức các cơ quan chuyên môn, tổ chức hành chính thuộc UBND xã Lao Bảo do ông Nguyễn Văn Biên, Chủ tịch UBND xã Lao Bảo, ký ngày 3-12 vừa qua.\nDanh sách này có 25 công chức. Đáng chú ý, tại vị trí số 14 trong danh sách là ông Trương Đức Cường, công chức Phòng Kinh tế xã Lao Bảo. Ông Cường được xếp loại \"Hoàn thành tốt nhiệm vụ\".\nĐiều khiến nhiều người thắc mắc là trước đó, ông Cường có liên quan đến vụ án vi phạm quy định về quản lý đất đai xảy ra tại địa bàn huyện Hướng Hóa (Quảng Trị cũ).\nCụ thể trong vụ án này, ông Cường\nbị truy tố về tội \"thiếu trách nhiệm gây hậu quả nghiêm trọng\". Cuối tháng 7-2026, Tòa án nhân dân tỉnh Quảng Trị tuyên phạt ông Cường 3 năm tù nhưng cho hưởng án treo.\nTrao đổi với\nTuổi Trẻ\nvề trường hợp ông Cường, ông Nguyễn Văn Biên, Chủ tịch UBND xã Lao Bảo, cho biết trước khi ban hành quyết định xếp loại, Đảng ủy xã đã cân nhắc rất nhiều lần.\nTheo ông Biên, hành vi vi phạm của ông Cường vào đầu năm 2025 đã được Huyện ủy và UBND huyện Hướng Hóa cũ xem xét, xử lý kỷ luật cùng mức cảnh cáo. Kết quả xếp loại năm 2025 là không hoàn thành nhiệm vụ.\n\"Quá trình xem xét, địa phương nghiên cứu các quy định pháp luật về nguyên tắc một hành vi vi phạm chỉ bị xử lý kỷ luật một lần. Đây cũng là một trong những căn cứ khiến hội đồng cân nhắc khi đánh giá, xếp loại đối với ông Cường\", ông Biên lý giải.\nTuy nhiên khi được\nTuổi Trẻ\nđặt vấn đề về việc một công chức đã bị tòa tuyên phạt 3 năm tù cho hưởng án treo, đồng thời bị khai trừ Đảng nhưng vẫn được xếp loại hoàn thành tốt nhiệm vụ, ông Biên cho biết sẽ tiếp thu và thu hồi quyết định xếp loại.\n\"Tôi cũng đã cho rà soát lại sau khi ra quyết định. Tôi thấy mình phải tiếp thu ngay và sẽ cho thu hồi quyết định, điều chỉnh lại mức xếp loại cho phù hợp\", ông Biên nói.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 19,
+   "total_reactions": 17,
+   "base_score": 53.0,
+   "hot_score": 10.505,
+   "top_comments": [
+    {
+     "post_id": "44803448",
+     "number": 3,
+     "author": "Honekawa Suneo",
+     "url": "https://voz.vn/p/44803448/",
+     "created_at": "2026-12-26T07:41:43+00:00",
+     "reactions": 3,
+     "text": "Học lớp 6 còn k đọc chữ được, chưa tốt nghiệp cấp 2 vẫn làm cú bạn được, thì đi tù vẫn hoàn thành tốt nhiệm vụ có gì lạ"
+    },
+    {
+     "post_id": "44803435",
+     "number": 2,
+     "author": "Phía Tây Không Có Gì Lạ",
+     "url": "https://voz.vn/p/44803435/",
+     "created_at": "2026-12-26T07:40:16+00:00",
+     "reactions": 2,
+     "text": "Vậy là vẫn còn làm luôn à\nTôi tưởng dính án thì ra khỏi ngành rồi chứ"
+    },
+    {
+     "post_id": "44803806",
+     "number": 13,
+     "author": "buoithantai",
+     "url": "https://voz.vn/p/44803806/",
+     "created_at": "2026-12-26T08:30:35+00:00",
+     "reactions": 2,
+     "text": "thiên đường nó phải khác chứ . giờ cứ hóng từng ngày mĩ xử cu bố . dù mình con cháu cm"
+    },
+    {
+     "post_id": "44803464",
+     "number": 4,
+     "author": "dohoanghai",
+     "url": "https://voz.vn/p/44803464/",
+     "created_at": "2026-12-26T07:43:40+00:00",
+     "reactions": 1,
+     "text": "Công chức thì treo vẫn đi làm bt"
+    },
+    {
+     "post_id": "44803577",
+     "number": 5,
+     "author": "sangbuif",
+     "url": "https://voz.vn/p/44803577/",
+     "created_at": "2026-12-26T08:01:09+00:00",
+     "reactions": 1,
+     "text": "bình thường"
+    },
+    {
+     "post_id": "44803638",
+     "number": 6,
+     "author": "vananhhau03",
+     "url": "https://voz.vn/p/44803638/",
+     "created_at": "2026-12-26T08:09:42+00:00",
+     "reactions": 1,
+     "text": "\"Còn nhiều bằng khen, huân chương chưa lấy ra nữa \" - Chủ tịt said\nvia\ntheNEXTvoz\nfor iPhone"
+    },
+    {
+     "post_id": "44803702",
+     "number": 7,
+     "author": "Genieofthelamp",
+     "url": "https://voz.vn/p/44803702/",
+     "created_at": "2026-12-26T08:17:42+00:00",
+     "reactions": 1,
+     "text": "Bị khai trừ đảng, bị tù treo mà còn khoẻ phây phây, vậy mấy đứa bị cảnh cáo, bị kiểm điểm thì còn cỡ nào nữa"
+    },
+    {
+     "post_id": "44803712",
+     "number": 8,
+     "author": "khoaaka",
+     "url": "https://voz.vn/p/44803712/",
+     "created_at": "2026-12-26T08:19:11+00:00",
+     "reactions": 1,
+     "text": "chỗ em 1 đám cán bộ là ng nhà, ông a làm chức to.,, xong đi học tại chức hợp thức hóa... đm lại làm bên đất đai, chèn ép dân"
+    },
+    {
+     "post_id": "44803718",
+     "number": 9,
+     "author": "Grommash Hellscream",
+     "url": "https://voz.vn/p/44803718/",
+     "created_at": "2026-12-26T08:19:49+00:00",
+     "reactions": 1,
+     "text": "bản án lương tâm dằn vặt lắm phen"
+    },
+    {
+     "post_id": "44803792",
+     "number": 11,
+     "author": "ThinhBi-89",
+     "url": "https://voz.vn/p/44803792/",
+     "created_at": "2026-12-26T08:29:04+00:00",
+     "reactions": 1,
+     "text": "Khai trừ Đảng thì coi như nặng rồi. Thôi, hoàn thành tốt nhiệm vụ thì kết nạp lại nhé đồng chí."
+    },
+    {
+     "post_id": "44803802",
+     "number": 12,
+     "author": "conloc229",
+     "url": "https://voz.vn/p/44803802/",
+     "created_at": "2026-12-26T08:30:11+00:00",
+     "reactions": 1,
+     "text": "Đúng rồi, không bản án nào dày vò, nghiêm khắc bằng bản án lương tâm"
+    },
+    {
+     "post_id": "44804069",
+     "number": 18,
+     "author": "Anmission161",
+     "url": "https://voz.vn/p/44804069/",
+     "created_at": "2026-12-26T09:07:16+00:00",
+     "reactions": 1,
+     "text": "có một thằng cùng tuổi trước chung trường làm bên mảng địa chính xã trước lúc tinh gọn giang sơn của trẫm\nphải nói là cực kì mất dạy và tham lam , đợt ăn án đi mấy năm mấy nhà xung quanh còn tổ chức tiệc ăn mừng nữa"
+    },
+    {
+     "post_id": "44804082",
+     "number": 19,
+     "author": "khoaaka",
+     "url": "https://voz.vn/p/44804082/",
+     "created_at": "2026-12-26T09:09:21+00:00",
+     "reactions": 1,
+     "text": "chỗ tôi nó ăn chán chê ròi, địa chính k có chống lưng mà có nhà lầu xe hơi, đất treen chụp miếng, con thì đi học VLang đốt tiền mua bằng... những gì tào lao có hết"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313795",
+   "title": "Cô gái TP.HCM vừa đi học, vừa làm nghề sửa xe",
+   "url": "https://voz.vn/t/co-gai-tp-hcm-vua-di-hoc-vua-lam-nghe-sua-xe.1313795/",
+   "prefix": "",
+   "op_author": "Cổ_Đông_NVIDIA",
+   "op_created_at": "2026-12-26T08:31:48+00:00",
+   "article_url": "https://znews.vn/co-gai-tphcm-vua-di-hoc-vua-lam-nghe-sua-xe-post1705841.html",
+   "article_source": "znews.vn",
+   "article_excerpt": "Khi không bận rộn với việc học, Bảo Ngọc, sinh viên Đại học Kinh tế TP.HCM, cùng anh trai sửa xe Vespa tại tiệm gia đình.\nBảo Ngọc dành phần lớn thời gian ngoài giờ học để sửa xe Vespa cùng anh trai tại TP.HCM.\n7h sáng tại con hẻm trên đường Bạch Mã (phường Hòa Hưng,\nTP.HCM\n), Lê Dương Bảo Ngọc (18 tuổi) kéo cánh cửa sắt, mở đầu ngày làm việc ở tiệm sửa xe của gia đình. Trong mùi dầu nhớt quen thuộc và một hàng xe Vespa chờ kiểm tra, nữ sinh chầm chậm bê cụm nồi xe đặt lên bàn sửa chữa.\nCao 1,6 m, nặng 52 kg, Ngọc không ít lần thấm mệt khi phải tháo lắp những chi tiết nặng hay canh chỉnh máy móc. \"Một ngày bê tầm 4-5 nồi xe, dần tôi cũng quen\", cô nói với\nTri Thức - Znews.\nNgọc hiện là sinh viên năm nhất ngành Thuế, Đại học Kinh tế TP.HCM (UEH). Ngoài những buổi đến trường, cô cùng anh trai trực tiếp vận hành tiệm sửa Vespa, đảm nhận từ khâu kiểm tra, xác định lỗi đến thay thế linh kiện và sửa chữa.\nTừ giảng đường đến tiệm sửa Vespa​\nNgọc cho biết hai anh em quyết định tự làm hầu hết công đoạn trong tiệm thay vì thuê thợ bên ngoài. Lý do là cả hai chưa thực sự yên tâm khi giao xe của khách cho người khác xử lý.\n\"Dòng Vespa có những đặc thù kỹ thuật riêng, đòi hỏi người sửa phải hiểu rõ tình trạng xe. Tự tay làm cũng giúp hai anh tôi kiểm soát chất lượng dịch vụ, giữ uy tín với khách hàng\", Ngọc nói.\nNữ sinh 18 tuổi lớn lên trong gia đình có truyền thống sửa xe từ đời ông. Ba là người đầu tiên truyền nghề, hướng dẫn cô nhận biết các bộ phận và thực hiện những thao tác cơ bản. Sau đó, Ngọc tiếp tục học hỏi từ anh trai, quan sát cách anh sửa chữa rồi tự mình thực hành.\nNgọc thực hiện các công đoạn tháo lắp, kiểm tra chi tiết máy trên những chiếc Vespa khách mang đến tiệm.\nNhững ngày đầu, Ngọc nghĩ chỉ cần biết tháo lắp và thay linh kiện là có thể sửa được xe. Nhưng khi bắt tay vào làm, cô nhận ra mỗi thao tác đều cần sự chính xác.\n\"Có những bộ phận nhìn qua tưởng đơn giản nhưng muốn xử lý phải hiểu cấu tạo, biết cách kiểm tra và lắp đặt đúng kỹ thuật. Riêng việc canh chỉnh nồi Vespa, tôi phải thực hành nhiều lần mới dần quen với thao tác và cảm nhận của người thợ\", cô nói.\nMột trong những khâu khiến Ngọc mất nhiều thời gian làm quen là tháo bánh xe. Ngọc cho biết ở nhiều dòng xe tay ga phổ thông, công đoạn này vốn khá gọn, chỉ cần kê xe rồi mở vài con ốc. Còn trên Vespa, kết cấu gắp đơn phía sau và cụm ống xả nằm sát khiến thao tác dễ vướng, buộc người thợ phải canh đúng góc và lực siết để không làm trầy mâm hay lệch trục.\nKhó hơn là canh chỉnh bộ nồi. Theo nữ sinh, với Vespa, phần này nằm ở việc thay dây đai truyền động (dây curoa), bi nồi hay lò xo và độ ăn khớp giữa bố ba càng và chuông nồi. Chỉ cần lệch một chút về độ nặng bi hoặc độ đàn hồi lò xo, xe dễ bị rung đầu khi đề-pa, hụt ga ở dải tốc độ thấp hoặc sang số không mượt.\nNgọc nói phải vừa đọc sơ đồ, lặp đi lặp lại thao tác tháo lắp, chạy thử rồi nghe tiếng máy, cảm nhận độ rung để điều chỉnh từng chi tiết cho đến khi quen tay.\nDù đã quen với tiệm sửa xe từ nhỏ, việc trực tiếp theo nghề vẫn mang đến cho Ngọc không ít thử thách.\n\"Môi trường làm việc nóng bức, thường xuyên tiếp xúc với dầu nhớt và máy móc khiến những ngày ở tiệm đôi lúc khá vất vả. Đặc biệt, các thao tác như tháo lắp bánh xe đòi hỏi sức lực. Tôi phải mất một thời gian để thích nghi, rèn lực tay\", Ngọc nói.\nSong song với công việc tại tiệm, Ngọc vẫn duy trì việc học đại học. Lịch học của cô hiện có khoảng 1-2 buổi học mỗi tuần, thời gian còn lại chủ yếu dành cho việc sửa xe cùng anh trai. Khi lịch học trùng với công việc, anh trai sẽ thay cô tiếp nhận và xử lý xe của khách. Nhờ vậy, hai anh em có thể chủ động phân chia công việc mà không phải thuê thêm thợ bên ngoài.\nNgọc không muốn giới hạn tương lai trong một lĩnh vực duy nhất. Cô kỳ vọng sau khi tốt nghiệp có thể tìm kiếm cơ hội làm việc liên quan đến ngành Thuế, đồng thời tiếp tục phát triển tiệm sửa Vespa. Những kiến thức về thuế, tài chính và quản lý kinh doanh cũng được cô xem là hành trang để hai anh em vận hành tiệm chuyên nghiệp, bài bản hơn.\nMuốn khách nhớ đến vì tay nghề​\nTheo đuổi nghề sửa xe khi còn trẻ, lại là con gái, Ngọc từng gặp không ít ánh nhìn hoài nghi. Một số khách hàng bất ngờ khi thấy cô trực tiếp kiểm tra và sửa chữa Vespa. Có người chưa thực sự tin tưởng khả năng của cô chỉ vì nghĩ công việc này phù hợp với nam giới hơn.\n\"Tôi không cố thuyết phục bằng lời nói mà để công việc trả lời. Khi khách đưa xe đến, tôi kiểm tra từng bộ phận, chỉ ra những vấn đề đang gặp phải và giải thích nguyên nhân cũng như hướng khắc phục\", nữ sinh nói.\nNgọc cho rằng sự tin tưởng không thể có ngay lập tức, nhất là khi hình ảnh người thợ sửa xe lâu nay thường gắn với nam giới. Bên cạnh uy tín gia đình đã xây dựng qua nhiều năm, điều quan trọng vẫn là kiến thức và khả năng xử lý công việc của bản thân.\n\"Tôi nghĩ rào cản lớn nhất đối với con gái theo nghề này là định kiến về giới tính và sự tự tin của chính mình\", Ngọc chia sẻ.\nBởi lẽ, nhiều người vẫn nghĩ sửa xe là công việc dành cho nam giới vì phải làm việc với máy móc và sử dụng sức lực. Nhưng nếu thực sự yêu thích, nghiêm túc với nghề, Ngọc cho rằng giới tính không phải yếu tố quyết định mình có làm được hay không.",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 23,
+   "total_reactions": 11,
+   "base_score": 45.0,
+   "hot_score": 9.813,
+   "top_comments": [
+    {
+     "post_id": "44803851",
+     "number": 5,
+     "author": "zorocold2",
+     "url": "https://voz.vn/p/44803851/",
+     "created_at": "2026-12-26T08:36:52+00:00",
+     "reactions": 2,
+     "text": "vào cầm cây cờ lê vặn vặn vài cái, xong lên bài nói đi làm sửa xe"
+    },
+    {
+     "post_id": "44803994",
+     "number": 21,
+     "author": "Cổ_Đông_NVIDIA",
+     "url": "https://voz.vn/p/44803994/",
+     "created_at": "2026-12-26T08:57:33+00:00",
+     "reactions": 2,
+     "text": "tôi ko có vespa, a nào có đến sửa thử xem nhé"
+    },
+    {
+     "post_id": "44803829",
+     "number": 2,
+     "author": "hellfire2902",
+     "url": "https://voz.vn/p/44803829/",
+     "created_at": "2026-12-26T08:33:51+00:00",
+     "reactions": 1,
+     "text": "Học ngành Thuế ra làm thợ sửa Vespa, combo \"tận thu\" cả nghĩa đen lẫn nghĩa bóng."
+    },
+    {
+     "post_id": "44803837",
+     "number": 3,
+     "author": "fearless1",
+     "url": "https://voz.vn/p/44803837/",
+     "created_at": "2026-12-26T08:35:06+00:00",
+     "reactions": 1,
+     "text": "Súc bình xăng, canh chỉnh bộ nồi"
+    },
+    {
+     "post_id": "44803884",
+     "number": 10,
+     "author": "UnityEngine",
+     "url": "https://voz.vn/p/44803884/",
+     "created_at": "2026-12-26T08:41:05+00:00",
+     "reactions": 1,
+     "text": "Sửa xe nhỏ xe to gì mà có đủ đồ chơi thì đều đơn giản cả. Có phải như máy anh Ấn hay Pakis dùng sức thay máy móc qué đâu."
+    },
+    {
+     "post_id": "44803932",
+     "number": 13,
+     "author": "Ma Bư Mập",
+     "url": "https://voz.vn/p/44803932/",
+     "created_at": "2026-12-26T08:49:32+00:00",
+     "reactions": 1,
+     "text": "Nhìn bàn tay thế kia đéo tin là sửa xe thường xuyên. Cái món này dù đeo bao tay bảo hộ thì cũng phá móng, phá bàn tay lắm. Chắc ra chỉ tay 5 ngón hoặc ngồi chém gió."
+    },
+    {
+     "post_id": "44803960",
+     "number": 16,
+     "author": "Đừng Xanh Như Lá",
+     "url": "https://voz.vn/p/44803960/",
+     "created_at": "2026-12-26T08:53:32+00:00",
+     "reactions": 1,
+     "text": "Có thật thì nó show ra rồi.\nGiờ tôi thuê lều báo tới viết tôi học sửa oto cũng đc.\nQuan trọng là cái tiếng đẹp người đẹp nết thì dễ trap thiếu gia."
+    },
+    {
+     "post_id": "44804026",
+     "number": 23,
+     "author": "zorocold2",
+     "url": "https://voz.vn/p/44804026/",
+     "created_at": "2026-12-26T09:01:34+00:00",
+     "reactions": 1,
+     "text": "trông cái ảnh thế kia nó chỉnh tùm lum hết rồi. Chủ yếu book bài làm màu, để được khen là con gái mà chịu thương chịu khó, trong khi con trai mà đi làm mấy việc nặng nhọc thì nó khinh bỉ vkl ra. Cùng một công việc nhưng nam làm thì nó nói khác, nữ làm thì khác"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313782",
+   "title": "Thất nghiệp chạy xe ôm ngày đêm, tôi cay đắng khi nghe vợ nói một câu",
+   "url": "https://voz.vn/t/that-nghiep-chay-xe-om-ngay-dem-toi-cay-dang-khi-nghe-vo-noi-mot-cau.1313782/",
+   "prefix": "",
+   "op_author": "hoangdinhdao88",
+   "op_created_at": "2026-12-26T07:32:35+00:00",
+   "article_url": "https://dantri.com.vn/tinh-yeu-gioi-tinh/that-nghiep-chay-xe-om-ngay-dem-toi-cay-dang-khi-nghe-vo-noi-mot-cau-20261221234525227.htm",
+   "article_source": "dantri.com.vn",
+   "article_excerpt": "https://dantri.com.vn/tinh-yeu-gioi-tinh/that-nghiep-chay-xe-om-ngay-dem-toi-cay-dang-khi-nghe-vo-noi-mot-cau-20261221234525227.htm\n(Dân trí) - Tôi không ngại vất vả, cũng chẳng xấu hổ khi phải chạy xe kiếm sống sau khi thất nghiệp. Điều khiến tôi chán nản là trở về nhà sau ngày làm việc kiệt sức, bản thân không tìm thấy sự sẻ chia từ vợ.​\nVợ chồng tôi kết hôn được 8 năm, có 2 con, đứa lớn 7 tuổi, đứa bé gần 3 tuổi. Trước đây, tôi làm nhân viên kinh doanh cho một công ty phân phối hàng tiêu dùng. Công việc tuy áp lực nhưng thu nhập ổn định, đủ để vợ chồng trang trải cuộc sống và nuôi con.\nVợ tôi từng làm nhân viên văn phòng. Sau khi sinh con thứ 2, cô ấy nghỉ việc vì không có người hỗ trợ trông bé. Ban đầu, chúng tôi thống nhất đợi con cứng cáp hơn, vợ sẽ đi làm trở lại. Nhưng rồi hết chuyện con ốm, con đi học đến việc mẹ ruột đổ bệnh, cô ấy cứ lần lữa mãi.\nGần một năm trước, công ty tôi cắt giảm nhân sự. Ở tuổi gần 40, tôi chạy vạy nhiều nơi nhưng không tìm được công việc và mức lương phù hợp. Tiền tiết kiệm chẳng còn bao nhiêu, trong khi tiền nhà, học phí và sinh hoạt vẫn phải đóng đều đặn. Cuối cùng, tôi đăng ký chạy xe công nghệ để kiếm tiền.\nMỗi ngày chạy xe 12 tiếng, tôi vẫn bị vợ mắng là người chồng vô dụng (Ảnh minh họa: Sina).\nTừ đó, lịch sinh hoạt của tôi gần như đảo lộn. Có hôm hơn 5h sáng tôi đã ra đường, chạy đến trưa ăn vội ổ bánh mì rồi tiếp tục nhận cuốc. Buổi tối, tôi thường cố chạy thêm vài tiếng vì đây là thời điểm có nhiều khách. Có ngày gần nửa đêm tôi mới về nhà, lưng đau nhức, mắt cay xè vì khói bụi.\nTrừ tiền xăng xe và các chi phí, mỗi tháng tôi kiếm được khoảng 12-15 triệu đồng, nhưng không phải tháng nào cũng đều đặn. Tôi đưa phần lớn số tiền cho vợ chi tiêu, chỉ giữ lại một khoản nhỏ để ăn uống và đổ xăng. Thế nhưng, dường như chừng ấy vẫn chưa bao giờ khiến vợ tôi hài lòng.\nCô ấy thường so sánh tôi với chồng của những người bạn. Người làm quản lý, người mua được ô tô, người tháng nào cũng đưa vợ vài chục triệu đồng. Mỗi lần nghe những câu chuyện ấy, vợ lại quay sang trách móc tôi: \"Cùng là đàn ông, sao người ta kiếm được nhiều tiền, còn anh chạy xe ngoài đường cả ngày mà chẳng dư được đồng nào?\".",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 14,
+   "total_reactions": 15,
+   "base_score": 44.0,
+   "hot_score": 8.619,
+   "top_comments": [
+    {
+     "post_id": "44803403",
+     "number": 4,
+     "author": "fearless1",
+     "url": "https://voz.vn/p/44803403/",
+     "created_at": "2026-12-26T07:35:48+00:00",
+     "reactions": 3,
+     "text": "Thật! Đàn ông cái lòng tự trọng nó rất cao, để mà hạ tôi xuống bỏ công việc hiện tại để kiếm nghề khác mưu sinh lo cho gia đình và con nhỏ thì đã rất đáng trân trọng. Nhưng về tới nhà chị em nào mà không biết vun đắp động viên là vỡ mộng ngay. Cuộc sống ngày càng khó khăn công việc khó kiếm, làm nghề nào cũng dc ae, miễn ra tiền là đc. Nhiều lúc các cô chú lớn tuổi, chị em ra đường chạy xe grab giao đồ miễn kiếm dc tiền trả dc tiền trọ tiền thức ăn là vui rồi. Đm cmx\n@selenia15\nvào chia sẻ anh guột"
+    },
+    {
+     "post_id": "44803417",
+     "number": 6,
+     "author": "Thanh Niên Thô Kệch",
+     "url": "https://voz.vn/p/44803417/",
+     "created_at": "2026-12-26T07:38:04+00:00",
+     "reactions": 3,
+     "text": "Sa cơ mới thấy con vk nó thái độ và coi thường ra mặt luôn\nthực sự trong meta xh này qđịnh đúng đắn nhất có khi là ko kết hôn và ko đẻ con"
+    },
+    {
+     "post_id": "44803414",
+     "number": 5,
+     "author": "zorocold2",
+     "url": "https://voz.vn/p/44803414/",
+     "created_at": "2026-12-26T07:37:08+00:00",
+     "reactions": 2,
+     "text": "Dù biết là quay tay ra bài nhưng rơi vào hoàn cảnh đó thì reset mịa cho xong, phận đàn ông 12 bến nước"
+    },
+    {
+     "post_id": "44803419",
+     "number": 7,
+     "author": "tengtengvn",
+     "url": "https://voz.vn/p/44803419/",
+     "created_at": "2026-12-26T07:38:15+00:00",
+     "reactions": 2,
+     "text": "Vợ kiểu này nghe ngoài đời thực có rồi. Đời có lúc lên lúc xuống. Gặp mấy con dẫm hay so đo này sút đi luôn cho dễ sống. :/"
+    },
+    {
+     "post_id": "44803906",
+     "number": 9,
+     "author": "selenia15",
+     "url": "https://voz.vn/p/44803906/",
+     "created_at": "2026-12-26T08:44:04+00:00",
+     "reactions": 2,
+     "text": "Đây là một nghịch lý khá đau lòng trong hôn nhân: Khi người đàn ông còn khỏe mạnh, có sức lao động và kiếm ra tiền, anh ta được xem là chỗ dựa của gia đình, có thể nuôi người phụ nữ của mình mà không một lời oán trách. Nhưng khi chính anh ta ngã xuống, mất đi khả năng kiếm tiền, đôi khi lại trở thành người phải chịu sự ghẻ lạnh của người từng được mình che chở.\nTình yêu đôi khi bị nhầm lẫn với giá trị kinh tế. Trong nhiều gia đình, người đàn ông vô tình bị đánh giá bằng khả năng kiếm tiền. Khi anh ta làm ra tiền, gia đình êm ấm, vợ con được chăm lo, anh ta được tôn trọng.\nNhưng khi bệnh tật, thất nghiệp hoặc gặp biến cố, không còn đóng góp được về kinh tế, vị thế trong gia đình cũng thay đổi. Người ta quên mất những năm tháng anh ta đã từng vất vả, hy sinh và gánh vác.\nHóa ra, thứ được trân trọng đôi khi không phải là con người anh ta, mà là những gì anh ta có thể mang lại.\nPhụ nữ đa phần nhầm lẫn như vậy. Ngay trong gia đình tôi cũng vậy, ông già tôi lúc còn sung sức thì được yêu thương lắm lắm. Nhưng lúc đổ bệnh nằm dài mấy năm thì người đàn bà của ông chì chiết, coi thường, so sánh đủ cả..."
+    },
+    {
+     "post_id": "44803395",
+     "number": 2,
+     "author": "Ma Bư Mập",
+     "url": "https://voz.vn/p/44803395/",
+     "created_at": "2026-12-26T07:34:17+00:00",
+     "reactions": 1,
+     "text": "12 -15tr mà phải nuôi 2 con tuổi ăn tuổi học thì đúng thốn thật. Ở tp mà ở trọ nữ thì chắc li dị sớm."
+    },
+    {
+     "post_id": "44803400",
+     "number": 3,
+     "author": "kieng63",
+     "url": "https://voz.vn/p/44803400/",
+     "created_at": "2026-12-26T07:35:18+00:00",
+     "reactions": 1,
+     "text": "Nam nữ bình đẳng\nNếu chồng kiếm tiền ít thì vợ ra ngoài kiếm tiền nhiều mà thể hiện.\nTrách móc chỉ dành cho kẻ yếu."
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313739",
+   "title": "Những công trình làm nên vóc dáng Việt Nam sau 40 năm Đổi mới.",
+   "url": "https://voz.vn/t/nhung-cong-trinh-lam-nen-voc-dang-viet-nam-sau-40-nam-doi-moi.1313739/",
+   "prefix": "",
+   "op_author": "selenia15",
+   "op_created_at": "2026-12-26T05:27:53+00:00",
+   "article_url": "https://vietnamnet.vn/cong-trinh-lam-nen-voc-dang-viet-nam-sau-40-nam-doi-moi-2587549.html",
+   "article_source": "vietnamnet.vn",
+   "article_excerpt": "Từ một đất nước còn thiếu điện cho sản xuất, sau 40 năm đổi mới Việt Nam đã nối liền lưới điện Bắc - Nam, chinh phục những dòng sông, xuyên núi mở đường và từng bước làm chủ công nghệ vũ trụ\n.\n40 năm Đổi mới (1986-2026), sự trỗi dậy của Việt Nam không chỉ được đo bằng những con số tăng trưởng kinh tế hay vị thế ngày càng cao trên trường quốc tế mà được hiện hữu trong từng công trình làm thay đổi diện mạo đất nước.\nMỗi công trình là một dấu mốc vượt qua giới hạn của chính mình, ghi dấu bản lĩnh của những quyết sách, sức mạnh của trí tuệ và ý chí của con người Việt Nam. Những điều từng được xem là không thể đã trở thành nền tảng để dân tộc vươn tới tầm cao mới.\nĐường dây 500kV Bắc - Nam mạch 1\nĐường dây 500kV Bắc - Nam mạch 1 dài 1.487km được triển khai trong 782 ngày (khởi công 5/4/1992, đóng điện vận hành ngày 27/5/1994). Đường dây xuất phát từ Nhà máy Thủy điện Hòa Bình, qua Ninh Bình - Thanh Hóa - Nghệ An - Hà Tĩnh - Quảng Bình - Quảng Trị - Thừa Thiên Huế - Quảng Nam - Đà Nẵng - Kon Tum - Gia Lai - Đắc Lắc - Đắc Nông - Bình Dương - Đồng Nai - Phú Lâm và TPHCM.\nĐây là công trình có giá trị lịch sử đặc biệt hội tụ những vấn đề cốt lõi của thời kỳ Đổi mới: tư duy vượt khỏi lối mòn, bản lĩnh chính trị, trách nhiệm của người đứng đầu, năng lực khoa học kỹ thuật và sức mạnh huy động nguồn lực toàn xã hội.\nNhững năm đầu của thập kỷ 90, miền Bắc thừa điện, trong khi miền Trung và miền Nam thiếu điện. Thủ tướng Võ Văn Kiệt đã giao nhiệm vụ cho Bộ Năng lượng thiết kế đường dây 500kV nhằm truyền tải lượng điện năng dư thừa từ miền Bắc cung cấp cho miền Nam.\nThời điểm đó mới chỉ có một số nước trên thế giới sử dụng đường dây 500kV và chiều dài tối đa chỉ 600-700km. Quyết định làm đường dây 500kV trong 2 năm gặp phải muôn vàn hoài nghi, thậm chí cho rằng “không khả thi”, “quá mạo hiểm”.\nViệc thi công, phát tuyến hành lang rất khó khăn, vất vả do địa hình hiểm trở, phải qua nhiều rừng già. Nguyên vật liệu, thiết bị thiếu thốn do cả nước mới chỉ có 3 nhà máy xi măng (Hải Phòng, Bỉm Sơn, Hà Tiên). Các thiết bị khác phải nhập từ Pháp, Nhật Bản, Ukraine…\nBằng sự nỗ lực phi thường, kỳ tích lao động sáng tạo, đúng 19h06 ngày 27/5/1994, tại Trung tâm Điều độ hệ thống điện quốc gia, Thủ tướng Võ Văn Kiệt phát lệnh hòa hệ thống điện miền Nam với 4 tổ máy của Nhà máy Thủy điện Hòa Bình tại trạm Đà Nẵng qua đường dây 500kV, chính thức đưa hệ thống 500kV vào vận hành.\nHiện nay, hệ thống truyền tải điện 500kV liên kết Bắc - Nam của Việt Nam có 4 mạch đường dây đang vận hành. Nếu năm 1994, dòng điện từ miền Bắc góp phần giải cơn khát điện của miền Nam thì 3 thập niên sau, chính hệ thống ấy lại đưa nguồn điện từ miền Trung và miền Nam ra hỗ trợ miền Bắc, minh chứng cho giá trị lâu dài của công trình thế kỷ.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 10,
+   "total_reactions": 15,
+   "base_score": 40.0,
+   "hot_score": 6.455,
+   "top_comments": [
+    {
+     "post_id": "44802795",
+     "number": 2,
+     "author": "khoaaka",
+     "url": "https://voz.vn/p/44802795/",
+     "created_at": "2026-12-26T06:12:44+00:00",
+     "reactions": 3,
+     "text": "Vinashin, Vinalines, Gang thép thái nguyên, Bến xe miền đông, Boxit Tây Nguyên, Sân bay Long.... Thôi còn nhiều quá kể k hết\nSent from Xiaomi Redmi Note 8 via\nVOZVNApp"
+    },
+    {
+     "post_id": "44802854",
+     "number": 5,
+     "author": "khoaaka",
+     "url": "https://voz.vn/p/44802854/",
+     "created_at": "2026-12-26T06:19:34+00:00",
+     "reactions": 3,
+     "text": "Vụ đó 2 phe dau da cang thang lam do... Làm mà thất bại la đi tu... Cũng may phe cap tien thang lon... K thi di theo A1 luôn r\nSent from Xiaomi Redmi Note 8 via\nVOZVNApp"
+    },
+    {
+     "post_id": "44802937",
+     "number": 6,
+     "author": "selenia15",
+     "url": "https://voz.vn/p/44802937/",
+     "created_at": "2026-12-26T06:30:52+00:00",
+     "reactions": 3,
+     "text": "Giải quyết vấn đề điện đóm cái là nhiều công ty nước ngoài vào đầu tư sản xuất ngay. Quê tôi ở ngoài Bắc, những năm 99-2k thanh niên không có việc làm, rủ nhau vào Nam làm công nhân rất đông. Nói gì thì nói, biết ơn bác Kiệt rất nhiều vì sự quyết đoán, hết lòng vì sự phát triển của đất nước."
+    },
+    {
+     "post_id": "44803115",
+     "number": 7,
+     "author": "Milo58",
+     "url": "https://voz.vn/p/44803115/",
+     "created_at": "2026-12-26T06:56:46+00:00",
+     "reactions": 2,
+     "text": "Tôi là dân thổ đu, tôi ko thích \"...\", nhưng người duy nhất tôi tôn trọng là ông Kiệt, một người Nam Bộ có tư duy đổi mới. Đáng tiếc người kĩ trị như ông ko còn nữa. Ôi mỉa mai làm sao khi đất nước vào thời bình cần phát triển thì lại ko có lãnh đạo kĩ trị..."
+    },
+    {
+     "post_id": "44802835",
+     "number": 4,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44802835/",
+     "created_at": "2026-12-26T06:17:13+00:00",
+     "reactions": 1,
+     "text": "Hồi thập niên 90 mà dám quyết định kéo đường dây 500kV xuyên địa hình phức tạp thế là canh bạc lớn về kỹ thuật. Thiếu thốn trăm bề từ máy móc đến công nghệ khảo sát mà hoàn thành trong chưa đầy hai năm đúng là áp lực khủng khiếp cho những người trực tiếp thi công ngoài hiện trường."
+    },
+    {
+     "post_id": "44803276",
+     "number": 9,
+     "author": "Duy_Chuprong",
+     "url": "https://voz.vn/p/44803276/",
+     "created_at": "2026-12-26T07:20:14+00:00",
+     "reactions": 1,
+     "text": "Tìm hiểu về đường dây tải điện 500kV mới thấy cố thủ tướng Võ Văn Kiệt và cán bộ thời đó đỉnh cỡ nào, người dân còn chung sức vào để làm nữa.\nNhưng điểm yếu chố đệ kiểu gì cũng khiến con người ta biến chất nên giờ tìm được người như cố thủ tướng đỏ mắt không thể ra"
+    },
+    {
+     "post_id": "44803323",
+     "number": 10,
+     "author": "khoaaka",
+     "url": "https://voz.vn/p/44803323/",
+     "created_at": "2026-12-26T07:24:56+00:00",
+     "reactions": 1,
+     "text": "Ông trong ảnh là Bộ trưởng lúc bấy giờ trong tù nhưng vẫn đc cho phép làm. Ldao ngày xưa khác lắm, giờ lôi đã thèm mới chịu xuống"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313621",
+   "title": "Sân vận động Mỹ Đình dự kiến đổi tên",
+   "url": "https://voz.vn/t/san-van-dong-my-dinh-du-kien-doi-ten.1313621/",
+   "prefix": "",
+   "op_author": "Trôn Lầu",
+   "op_created_at": "2026-12-25T15:58:24+00:00",
+   "article_url": "https://vtcnews.vn/san-van-dong-my-dinh-du-kien-doi-ten-ar1059824.html",
+   "article_source": "vtcnews.vn",
+   "article_excerpt": "Sân vận động Quốc gia Mỹ Đình dự kiến được đổi tên thành sân vận động Thể Công Viettel trong thời gian tới.\nNguồn tin của Báo Điện tử VTC News xác nhận sân vận động Quốc gia Mỹ Đình dự kiến được đổi tên thành sân vận động Thể Công Viettel.\nCác thủ tục cần thiết sẽ được hoàn tất khi các đơn vị liên quan hoàn thành việc tiếp nhận Khu Liên hợp Thể thao Quốc gia về với Bộ Quốc phòng. Tuy nhiên, mặt sân sẽ được cải tạo thêm trước khi Thể Công Viettel chính thức chuyển sân nhà khi thi đấu tại V.League.",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 20,
+   "total_reactions": 12,
+   "base_score": 44.0,
+   "hot_score": 3.55,
+   "top_comments": [
+    {
+     "post_id": "44799156",
+     "number": 2,
+     "author": "7 triệu rưỡi",
+     "url": "https://voz.vn/p/44799156/",
+     "created_at": "2026-12-25T15:58:44+00:00",
+     "reactions": 3,
+     "text": "Đổi tên thì đổi trên giấy tờ pháp lý chứ quen gọi cái tên cũ bao nhiêu năm nay rồi, có đổi thành gì thì dân tình vẫn cứ gọi là Mỹ Đình cho nhanh gọn."
+    },
+    {
+     "post_id": "44799162",
+     "number": 4,
+     "author": "Thầy Phán",
+     "url": "https://voz.vn/p/44799162/",
+     "created_at": "2026-12-25T15:59:20+00:00",
+     "reactions": 3,
+     "text": "cái mác sân vận động quốc gia sắp bị gỡ chưa\n// ko biết trao lại cái tên svd quốc gia cho sân trống đồng hay sân pvf nhỉ?"
+    },
+    {
+     "post_id": "44799790",
+     "number": 8,
+     "author": "nnkjsc",
+     "url": "https://voz.vn/p/44799790/",
+     "created_at": "2026-12-25T19:28:33+00:00",
+     "reactions": 2,
+     "text": "Vô liêm sỉ."
+    },
+    {
+     "post_id": "44804032",
+     "number": 19,
+     "author": "Milo58",
+     "url": "https://voz.vn/p/44804032/",
+     "created_at": "2026-12-26T09:02:17+00:00",
+     "reactions": 1,
+     "text": "Trước kia thì sân Mỹ Đình tự chủ tài chính, nhưng càng làm càng lỗ, đúng điển hình của các a nhà nước ở những lĩnh vực ko được bơm cho. Giờ gồng ko nổi phải chuyển về nơi có bầu sữa vô tận của quân đội.\nRiêng bóng đá thì công an nuôi 3 đội VLEAGUE 1, 1 đội VLEAGUE 2, rồi xây sân vận động mới; quân đội thì hưởng luôn cái svđ quốc gia cũ. Quân đội chuộng bóng chuyền hơn nên các CLB của quân đội là vua.\nNhững năm 200x, thể thao chuyển sang khối tư do có tiềm lực tài chính đầu tư hơn. Giờ 202x thì lại là thể thao chuyển sang khối lực lượng vũ trang cũng do tài chính rủng rỉnh hơn.\nCông an, quân đội giỏi làm kinh tế, giỏi làm thể thao chuyên nghiệp, sức mạnh chính trị thì... Chắc chỉ có VN ta mới vậy"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313626",
+   "title": "Lương IT Việt giảm ở cấp quản lý, tăng với người nhiều kinh nghiệm",
+   "url": "https://voz.vn/t/luong-it-viet-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem.1313626/",
+   "prefix": "",
+   "op_author": "ichorium",
+   "op_created_at": "2026-12-25T16:46:44+00:00",
+   "article_url": "https://vnexpress.net/luong-it-viet-giam-o-cap-quan-ly-tang-voi-nguoi-nhieu-kinh-nghiem-5159014.html",
+   "article_source": "vnexpress.net",
+   "article_excerpt": "Lương nhân sự công nghệ thông tin giảm ở nhiều cấp bậc, trong đó nhóm trưởng phòng mất gần một phần tư so với kỳ trước, nhưng vẫn cao trên thị trường.\nTheo báo cáo Triển vọng nhân lực Việt Nam 2026-2027 do nền tảng TopCV công bố ngày 22/12, mức lương của nhóm nhân sự Công nghệ thông tin, Viễn thông và Internet năm nay có nhiều biến động. Năm nay chứng kiến sự giảm mạnh của lương nhân sự IT vị trí quản lý hoặc người mới vào nghề. Trong khi đó, nhà tuyển dụng sẵn sàng trả lương cao hơn cho chuyên viên có nhiều kinh nghiệm. AI được cho là có tác động lớn đến các thay đổi này.\nCụ thể, lương của vị trí trưởng phòng giảm từ 53,57 triệu xuống 40,15 triệu đồng mỗi tháng, tương đương gần 25%. Vị trí trưởng nhóm cũng giảm từ 38,87 triệu xuống 33,45 triệu đồng. Đây là số trung vị, tức mức ở giữa sau khi đã sắp xếp từ cao xuống thấp.\nỞ nhóm nhân viên, báo cáo ghi nhận mức lương đạt 14,86 triệu đồng mỗi tháng cho người dưới ba năm kinh nghiệm. Tuy nhiên, cách phân loại kinh nghiệm giữa hai kỳ báo cáo khác nhau nên chưa thể so sánh sự thay đổi. Năm ngoái, dữ liệu chia tách nhân viên IT dưới một năm kinh nghiệm có lương khoảng 12 triệu, trong khi nhóm 1-3 năm có thể nhận lương 20 triệu đồng.\nLương thực tập sinh gần như không thay đổi, duy trì 5 triệu đồng mỗi tháng. Ở nhóm chuyên viên từ ba năm kinh nghiệm trở lên, lương trung vị cao đạt 25,23 triệu đồng, cao hơn mức 22,6 triệu đồng trước đây.\nDù giảm, thu nhập của nhân sự IT vẫn có lợi thế ở một số cấp bậc so với các ngành nghề khác.\nTheo báo cáo, mức lương của trưởng nhóm và trưởng phòng IT thuộc phân khúc thu nhập cao trong các ngành được khảo sát. Các lĩnh vực như bán hàng, nhân sự, kế toán, thiết kế... đều có trung vị cao, khoảng dưới 40 triệu đồng cho vị trí trưởng phòng, và 27-33 triệu đồng cho vị trí trưởng nhóm.\nTuy nhiên, lợi thế thu nhập của IT không còn đồng đều. Ví dụ, lương nhân viên IT dưới ba năm kinh nghiệm là 14,86 triệu đồng, thấp hơn so với một số lĩnh vực như marketing, nhân sự và thiết kế, khoảng 15 triệu đồng.\nMức giảm lương không đồng nghĩa doanh nghiệp IT dễ tuyển được nhân sự.\nTheo khảo sát của TopCV, 65,2% doanh nghiệp cho biết có ứng viên nhưng thiếu nguồn lực sở hữu kỹ năng cao. Trong khi đó, 55,2% gặp khó do mức lương ứng viên kỳ vọng cao hơn thực tế thị trường.\nNhóm nhân sự làm về Dữ liệu và AI được đánh giá khó tuyển nhất, với 25,8% doanh nghiệp IT nói gặp khó khi tìm người cho vị trí này. Tiếp đến là quản lý dự án (20,8%) và phát triển phần mềm (18,1%). Báo cáo cũng đánh giá thị trường không thiếu hoàn toàn ứng viên, mà thiếu người có năng lực chuyên môn sâu, kinh nghiệm thực tế và khả năng giải quyết những vấn đề đặc thù của doanh nghiệp.\n\"Dù đã được đào tạo bài bản về chuyên môn, doanh nghiệp IT vẫn đánh giá ứng viên thường thiếu kỹ năng bổ trợ, điển hình là tư duy phản biện và giải quyết vấn đề thực tiễn, kỹ năng giao tiếp và truyền đạt ý tưởng kỹ thuật, tư duy sản phẩm\", báo cáo nêu, gọi đây là \"khoảng trống kỹ năng ngoài chuyên môn\" cần được bổ sung.\nMột người đang truy cập chatbot Claude trên máy tính. Ảnh:\nBảo Lâm\nAI tác động đến cách doanh nghiệp tuyển dụng\nCó 57,9% doanh nghiệp IT dự định giảm tuyển nhân sự mới, trong đó 37,1% chuyển sang chọn người có từ hai năm kinh nghiệm trở lên để điều phối và kiểm soát chất lượng sản phẩm do AI tạo ra. Khoảng 20,8% giảm tuyển vì AI có thể đảm nhận một phần công việc cơ bản.",
+   "status": "ok",
+   "pages_scanned": 2,
+   "replies": 21,
+   "total_reactions": 7,
+   "base_score": 35.0,
+   "hot_score": 2.906,
+   "top_comments": [
+    {
+     "post_id": "44800034",
+     "number": 13,
+     "author": "bài trừ tệ nạn ngú tro",
+     "url": "https://voz.vn/p/44800034/",
+     "created_at": "2026-12-26T00:12:12+00:00",
+     "reactions": 2,
+     "text": "Liên quan vcl\nThằng này topic nào cũng luyên tha luyên thuyên như thằng dở người ấy nhỉ\nĐúng kiểu giẻ rách đi soi mói đàn bà. Gọi là thằng đàn bà"
+    },
+    {
+     "post_id": "44799549",
+     "number": 3,
+     "author": "agree11",
+     "url": "https://voz.vn/p/44799549/",
+     "created_at": "2026-12-25T17:19:26+00:00",
+     "reactions": 1,
+     "text": "@Craw Fish Never Lie\nchúc mừng tăng lương nhé\nChuẩn bị tậu 4 bánh chưa fence"
+    },
+    {
+     "post_id": "44799630",
+     "number": 8,
+     "author": "Gà Sa Mạc",
+     "url": "https://voz.vn/p/44799630/",
+     "created_at": "2026-12-25T17:46:26+00:00",
+     "reactions": 1,
+     "text": "Bạn Lâm để tóc dài như con gái vậy?\nTháng 12/2025, tôi đang tìm việc Java HCM. ITViec số tin tuyển dụng kéo dài 7,8 trang\nĐúng 1 năm sau, giờ xem lại còn 3,4 trang. Vẫn những cty cũ coi đến phát ngán.\nTháng 3 này là tháng cuối của HĐ 1 năm. Hên thì pass. Còn rớt thì không biết đi đâu về đâu luôn. Giờ có bao nhiêu tiền, tôi bỏ vào tiết kiệm hết. Có khi nằm thẳng trú đông chờ qua cơn bão thôi.\nĐệch! Giờ tin tuyển dụng còn 2 trang!"
+    },
+    {
+     "post_id": "44799931",
+     "number": 11,
+     "author": "**Doremon**",
+     "url": "https://voz.vn/p/44799931/",
+     "created_at": "2026-12-25T23:12:41+00:00",
+     "reactions": 1,
+     "text": "box đó toàn dev lâu năm thì vẫn đúng với bài này mà"
+    },
+    {
+     "post_id": "44804071",
+     "number": 20,
+     "author": "khoaaka",
+     "url": "https://voz.vn/p/44804071/",
+     "created_at": "2026-12-26T09:07:30+00:00",
+     "reactions": 1,
+     "text": "bọn tester nữ này giờ ra sao r anh?"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313804",
+   "title": "Thi hành lệnh bắt tạm giam Lê Thị Thắm SN 1977",
+   "url": "https://voz.vn/t/thi-hanh-lenh-bat-tam-giam-le-thi-tham-sn-1977.1313804/",
+   "prefix": "",
+   "op_author": "blackmore30",
+   "op_created_at": "2026-12-26T09:01:18+00:00",
+   "article_url": "https://doisongphapluat.nguoiduatin.vn/thi-hanh-lenh-bat-tam-giam-le-thi-tham-sn-1977-a686008.html",
+   "article_source": "doisongphapluat.nguoiduatin.vn",
+   "article_excerpt": "Lê Thị Thắm SN 1977 là 'mắt xích' trong đường dây mại dâm do má mì người Nigeria cầm đầu.\nNgày 26/12, Công an tỉnh Hưng Yên cho biết trên báo Tiền Phong rằng đã khởi tố vụ án, khởi tố bị can và bắt tạm giam đối với Ogu Ugochukwu Henry (SN 1997, quốc tịch Nigeria) cùng đồng phạm về các tội “Chứa mại dâm” và “Môi giới mại dâm”.\nThông qua công tác quản lý cư trú đối với người nước ngoài kết hợp nắm tình hình địa bàn và không gian mạng, Công an tỉnh Hưng Yên phát hiện một đường dây có dấu hiệu tổ chức hoạt động mại dâm. Các đối tượng đã lợi dụng đặc thù của dịch vụ cho thuê căn hộ lưu trú ngắn hạn tại các khu đô thị để thực hiện hành vi vi phạm pháp luật.\nTrước tình hình này, Ban Giám đốc Công an tỉnh Hưng Yên đã chỉ đạo Phòng Quản lý xuất nhập cảnh phối hợp cùng Phòng Cảnh sát hình sự tập trung xác minh và đấu tranh làm rõ.\nTheo Vietnamnet, ngày 14/12, lực lượng chức năng bất ngờ kiểm tra, bắt quả tang Ogu Ugochukwu Henry (SN 1997, quốc tịch Nigeria) đang có hành vi chứa mại dâm tại một căn hộ thuộc Khu đô thị Ecopark, xã Phụng Công, tỉnh Hưng Yên.\nCông an tỉnh Hưng Yên thi hành lệnh khám xét khẩn cấp nơi ở của đối tượng Ogu Ugochukwu Henry (mặc áo nỉ màu xám) với sự hỗ trợ của phiên dịch viên. Ảnh: Vietnamnet\nKết quả điều tra ban đầu xác định Henry là đối tượng cầm đầu đường dây. Khi khách (bao gồm cả người Việt Nam và người nước ngoài) có nhu cầu mua dâm sẽ liên hệ trực tiếp với Henry để thỏa thuận mức giá và địa điểm. Sau mỗi lần giao dịch hoàn tất, khách sẽ thanh toán bằng tiền mặt hoặc chuyển khoản trực tiếp cho đối tượng này.\nTiếp tục mở rộng điều tra, Cơ quan Cảnh sát điều tra Công an tỉnh Hưng Yên xác định Lê Thị Thắm (SN 1977, trú tại phường Tây Hồ, TP. Hà Nội) có vai trò liên quan đến hoạt động môi giới mại dâm trong đường dây, VTV cho hay.\nNgày 18/12, Cơ quan Cảnh sát điều tra Công an tỉnh Hưng Yên đã ra quyết định khởi tố vụ án hình sự về các tội “Chứa mại dâm” và “Môi giới mại dâm” theo khoản 2 Điều 327 và khoản 2 Điều 328 Bộ luật Hình sự. Cùng ngày, cơ quan điều tra thực hiện lệnh khởi tố bị can và bắt tạm giam đối với Ogu Ugochukwu Henry về tội “Chứa mại dâm”, đồng thời bắt tạm giam Lê Thị Thắm về tội “Môi giới mại dâm”.\nHiện vụ án đang được Cơ quan Cảnh sát điều tra Công an tỉnh Hưng Yên tiếp tục điều tra mở rộng nhằm làm rõ vai trò, hành vi của các cá nhân có liên quan để xử lý nghiêm theo quy định của pháp luật.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 3,
+   "total_reactions": 2,
+   "base_score": 7.0,
+   "hot_score": 1.627,
+   "top_comments": [
+    {
+     "post_id": "44804065",
+     "number": 2,
+     "author": "CrazyFoxz",
+     "url": "https://voz.vn/p/44804065/",
+     "created_at": "2026-12-26T09:06:41+00:00",
+     "reactions": 1,
+     "text": "đọc tên tưởng có liên quan tới Uvuvwevwevwe"
+    }
+   ],
+   "error": ""
+  },
+  {
+   "thread_id": "1313805",
+   "title": "(Thailand) Người đàn ông bị cáo buộc xâm hại 29 bé trai dưới vỏ bọc nhà từ thiện",
+   "url": "https://voz.vn/t/thailand-nguoi-dan-ong-bi-cao-buoc-xam-hai-29-be-trai-duoi-vo-boc-nha-tu-thien.1313805/",
+   "prefix": "",
+   "op_author": "blackedge",
+   "op_created_at": "2026-12-26T09:10:21+00:00",
+   "article_url": "https://ngoisao.vnexpress.net/nha-tu-thien-bi-cao-buoc-xam-hai-29-be-trai-5153114.html",
+   "article_source": "ngoisao.vnexpress.net",
+   "article_excerpt": "Một người đàn ông 45 tuổi bị điều tra vì cáo buộc xâm hại tình dục 29 bé trai từ 4 đến 14 tuổi, sau khi tiếp cận các em dưới vỏ bọc nhà hảo tâm.\nTheo\nBangkok Post\n, nghi phạm được xác định là A, 45 tuổi, sống tại Chiang Mai, thường xuyên đến một cộng đồng vùng sâu thuộc tỉnh Tak để tặng đồ chơi và bánh kẹo cho trẻ em. Từ năm 2021 đến 2023, A tham gia một nhóm người đi xe môtô phân khối lớn đến các khu vực xa xôi để trao quà cho trẻ em. Qua những chuyến đi, ông ta dần tạo được sự tin tưởng với các em và người dân địa phương.\nÔng Phasakorn Boonyaluck, Thống đốc tỉnh Tak, trò chuyện với cha mẹ của các bé trai tố cáo bị lạm dụng. Ảnh:\nCông an tỉnh Tak\nTuy nhiên, từ năm 2023 đến cuối tháng 8 năm nay, A bắt đầu đến khu vực này một mình, với tần suất khoảng một đến hai tháng một lần. Ông thường đến vào tối thứ Sáu, dựng lều nghỉ qua đêm và rời đi vào Chủ nhật. Trong những chuyến đi, người này tiếp tục mang theo đồ chơi và bánh kẹo để tặng trẻ.\nVụ việc được phát hiện ngày 9/9, sau khi một bé trai kể với bố mẹ về những hành vi bị cáo buộc. Trước đó, người mẹ nhận thấy con có biểu hiện bất thường nên hỏi chuyện. Sau khi nghe con kể, gia đình đưa em đến bệnh viện tại huyện Tha Song Yang, tỉnh Tak, đồng thời thông báo sự việc cho cơ quan chức năng.\nCảnh sát sau đó mở cuộc điều tra và bắt giữ nghi phạm, theo\nKhaosod\n. Tuy nhiên, người này được tại ngoại với điều kiện đeo thiết bị giám sát điện tử và trình diện tại đồn cảnh sát 15 ngày một lần.\nGia đình các nạn nhân đề nghị cơ quan chức năng hủy quyết định cho tại ngoại, cho rằng nghi phạm có thể tiếp tục gây nguy hiểm cho cộng đồng. Trước sức ép này, nhà chức trách cho biết sẽ phát lệnh bắt giữ mới đối với người đàn ông.\nNơi xảy ra vụ việc là Tha Song Yang, một huyện miền núi ở Tak với nhiều cộng đồng dân cư hẻo lánh. Ảnh:\nUT\nTrong quá trình điều tra, cơ quan chức năng phát hiện nghi phạm nhiễm virus viêm gan B. Toàn bộ 29 học sinh được đưa đi kiểm tra sức khỏe và tiêm vaccine phòng bệnh. Hai em có kết quả dương tính với virus viêm gan B và đang được điều trị. Hiện chưa có bằng chứng xác định nguồn lây nhiễm của hai trường hợp này có liên quan đến nghi phạm.",
+   "status": "ok",
+   "pages_scanned": 1,
+   "replies": 1,
+   "total_reactions": 0,
+   "base_score": 1.0,
+   "hot_score": 0.237,
+   "top_comments": [],
+   "error": ""
+  }
+ ]
+}
